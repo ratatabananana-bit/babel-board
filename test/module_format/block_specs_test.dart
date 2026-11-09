@@ -594,6 +594,28 @@ void main() {
     expect(specPath('zones[0]', 'id'), 'zones[0].id');
   });
 
+  group('gallery filter and emptyText (3.4.0)', () {
+    test('parse', () {
+      final g = GallerySpec.fromJson({
+        'type': 'gallery',
+        'collection': 'cards',
+        'filter': {
+          'where': [
+            {'path': 'fighter', 'inZone': 'team'},
+          ],
+        },
+        'emptyText': 'Pick your Fighters first.',
+      }, 'tabs[0].block');
+      expect(g.filter!.where.single.inZone, 'team');
+      expect(g.emptyText, 'Pick your Fighters first.');
+    });
+    test('absent by default', () {
+      final g = GallerySpec.fromJson({'type': 'gallery', 'collection': 'cards'}, 'tabs[0].block');
+      expect(g.filter, isNull);
+      expect(g.emptyText, isNull);
+    });
+  });
+
   group('gallery groups, tileSubtitle, searchKeyboard', () {
     test('groups parse with defaults; searchKeyboard is text or number', () {
       final g = GallerySpec.fromJson({

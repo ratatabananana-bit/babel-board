@@ -1,0 +1,1692 @@
+{
+  "items": [
+    {
+      "id": "card-230-1",
+      "name": "Master of Order and Chaos",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 230,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "Activate the Trees.",
+        "THEN gain 1 Ancient Knowledge."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Activate the Trees.\nTHEN gain 1 Ancient Knowledge."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c230.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-231-1",
+      "name": "Word in the Forgotten Tongue",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 231,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Lose 1 Power :power:.",
+        "Success :success:: Activate the Trees."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Lose 1 Power :power:.\nSuccess :success:: Activate the Trees."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c231.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-231-2",
+      "name": "Word in the Forgotten Tongue",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 231,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Lose 1 Power :power:.",
+        "Success :success:: Activate the Trees."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Lose 1 Power :power:.\nSuccess :success:: Activate the Trees."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c231.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-232-1",
+      "name": "Dark Ritual",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 232,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Take 1 Direct Damage :damage:.",
+        "Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Take 1 Direct Damage :damage:.\nGain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c232.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-232-2",
+      "name": "Dark Ritual",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 232,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Take 1 Direct Damage :damage:.",
+        "Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Take 1 Direct Damage :damage:.\nGain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c232.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-233-1",
+      "name": "Student of the Ancient Knowledge",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 233,
+      "kind": "Fight card",
+      "copyLabel": "1 of 3",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Lose 1 Power :power:.",
+        "Success :success:: Gain 1 Ancient Knowledge."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Lose 1 Power :power:.\nSuccess :success:: Gain 1 Ancient Knowledge."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c233.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-233-2",
+      "name": "Student of the Ancient Knowledge",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 233,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Lose 1 Power :power:.",
+        "Success :success:: Gain 1 Ancient Knowledge."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Lose 1 Power :power:.\nSuccess :success:: Gain 1 Ancient Knowledge."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c233.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-233-3",
+      "name": "Student of the Ancient Knowledge",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 233,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Lose 1 Power :power:.",
+        "Success :success:: Gain 1 Ancient Knowledge."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Lose 1 Power :power:.\nSuccess :success:: Gain 1 Ancient Knowledge."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c233.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-234-1",
+      "name": "The Standing Stones",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 234,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Your Partner :partner: Loses 1 Power :power:.",
+        "Success :success:: Activate the Trees."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Your Partner :partner: Loses 1 Power :power:.\nSuccess :success:: Activate the Trees."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c234.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-234-2",
+      "name": "The Standing Stones",
+      "fighter": "merlin",
+      "fighterName": "Merlin",
+      "fighterSymbol": "f_merlin",
+      "cardNo": 234,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Your Partner :partner: Loses 1 Power :power:.",
+        "Success :success:: Activate the Trees."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_merlin",
+          "text": "Your Partner :partner: Loses 1 Power :power:.\nSuccess :success:: Activate the Trees."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c234.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-210-1",
+      "name": "My Eyes See All",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 210,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "If your Opponent plays their Starting card: Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "If your Opponent plays their Starting card: Gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c210.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-211-1",
+      "name": "Deadly Diversion",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 211,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Cancel :cancel: your Opponent's card."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "Attack :attack:.\nSuccess :success:: Cancel :cancel: your Opponent's card."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c211.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-212-1",
+      "name": "Channel Power",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 212,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Your Partner :partner: gains 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Your Partner :partner: gains 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c212.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-212-2",
+      "name": "Channel Power",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 212,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Your Partner :partner: gains 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Your Partner :partner: gains 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c212.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-213-1",
+      "name": "The Enchantress",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 213,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block",
+        "damage"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Your Opponents Attack :attack: each other.",
+        "Failure: You take 3 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Your Opponents Attack :attack: each other.\nFailure: You take 3 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c213.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-214-1",
+      "name": "Magical Mirror",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 214,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If your Opponents gain Power :power:: You also gain that much Power :power: and Attack :attack: with your new Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "If your Opponents gain Power :power:: You also gain that much Power :power: and Attack :attack: with your new Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c214.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-214-2",
+      "name": "Magical Mirror",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 214,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If your Opponents gain Power :power:: You also gain that much Power :power: and Attack :attack: with your new Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "If your Opponents gain Power :power:: You also gain that much Power :power: and Attack :attack: with your new Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c214.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-215-1",
+      "name": "Spiral of Life",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 215,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "If your Opponents Heal :heal:, you Heal :heal: yourself and your Partner :partner: for that amount instead."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "If your Opponents Heal :heal:, you Heal :heal: yourself and your Partner :partner: for that amount instead."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c215.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-215-2",
+      "name": "Spiral of Life",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 215,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "If your Opponents Heal :heal:, you Heal :heal: yourself and your Partner :partner: for that amount instead."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "If your Opponents Heal :heal:, you Heal :heal: yourself and your Partner :partner: for that amount instead."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c215.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-216-1",
+      "name": "Crowsclaw Charm",
+      "fighter": "morgan",
+      "fighterName": "Morgan",
+      "fighterSymbol": "f_morgan",
+      "cardNo": 216,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Your Partner :partner: Heals 2 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_morgan",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Your Partner :partner: Heals 2 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c216.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-200-1",
+      "name": "Sword of Destiny",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 200,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Transfer 1 Power :power: to your Partner :partner:. If you cannot: Gain 1 Power :power:.",
+        "When Broken: Your Partner :partner: also takes 3 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Transfer 1 Power :power: to your Partner :partner:. If you cannot: Gain 1 Power :power:.\nWhen Broken: Your Partner :partner: also takes 3 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c200.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-201-1",
+      "name": "Unstable Aura",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 201,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 3 HP :heal:.",
+        "When Broken: You also Deflect any Attack :attack: onto your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Your Partner :partner: Heals 3 HP :heal:.\nWhen Broken: You also Deflect any Attack :attack: onto your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c201.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-201-2",
+      "name": "Unstable Aura",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 201,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 3 HP :heal:.",
+        "When Broken: You also Deflect any Attack :attack: onto your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Your Partner :partner: Heals 3 HP :heal:.\nWhen Broken: You also Deflect any Attack :attack: onto your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c201.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-202-1",
+      "name": "“What Should Not Have Been Broken...”",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 202,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal",
+        "damage"
+      ],
+      "text": [
+        "Heal 1 HP :heal:.",
+        "When Broken: All other Fighters take 2 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Heal 1 HP :heal:.\nWhen Broken: All other Fighters take 2 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c202.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-203-1",
+      "name": "Pendragon’s Wrath",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 203,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "damage"
+      ],
+      "text": [
+        "Your Partner Attacks :partner: :attack:.",
+        "When Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Your Partner Attacks :partner: :attack:.\nWhen Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c203.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-203-2",
+      "name": "Pendragon’s Wrath",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 203,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "damage"
+      ],
+      "text": [
+        "Your Partner Attacks :partner: :attack:.",
+        "When Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Your Partner Attacks :partner: :attack:.\nWhen Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c203.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-204-1",
+      "name": "Unleashed!",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 204,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "Your Partner :partner: takes 2 Direct Damage :damage:.",
+        "When Broken: Your Partner :partner: also performs an Unblockable Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Your Partner :partner: takes 2 Direct Damage :damage:.\nWhen Broken: Your Partner :partner: also performs an Unblockable Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c204.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-205-1",
+      "name": "Enchanted Scabbard",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 205,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "damage"
+      ],
+      "text": [
+        "Deflect your Opponents' attacks.",
+        "When Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Deflect your Opponents' attacks.\nWhen Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c205.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-206-1",
+      "name": "Steel on Steel",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 206,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Gain 1 Power :power:.",
+        "When Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Gain 1 Power :power:.\nWhen Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c206.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-206-2",
+      "name": "Steel on Steel",
+      "fighter": "excalibur",
+      "fighterName": "Excalibur",
+      "fighterSymbol": "f_excalibur",
+      "cardNo": 206,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Gain 1 Power :power:.",
+        "When Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_excalibur",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Gain 1 Power :power:.\nWhen Broken: Your Partner :partner: also takes 2 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c206.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-220-1",
+      "name": "The Greenwood Sap",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 220,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "Ignore All HP loss to you this Turn.",
+        "Move the Greenwood Mask down one space.",
+        "THEN move your Health marker to your new Max HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "Ignore All HP loss to you this Turn.\nMove the Greenwood Mask down one space.\nTHEN move your Health marker to your new Max HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c220.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-221-1",
+      "name": "The Mighty Battleaxe",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 221,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "You take 2 Direct Damage :damage: plus any other HP :hp: lost this Turn.",
+        "Attack :attack: with your Health marker :hp: in its new space."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "You take 2 Direct Damage :damage: plus any other HP :hp: lost this Turn.\nAttack :attack: with your Health marker :hp: in its new space."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c221.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-221-2",
+      "name": "The Mighty Battleaxe",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 221,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "You take 2 Direct Damage :damage: plus any other HP :hp: lost this Turn.",
+        "Attack :attack: with your Health marker :hp: in its new space."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "You take 2 Direct Damage :damage: plus any other HP :hp: lost this Turn.\nAttack :attack: with your Health marker :hp: in its new space."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c221.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-222-1",
+      "name": "A Blow For a Blow",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 222,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If your Opponent Attacked: Resolve their card, lose the HP :hp: and Attack :attack: with your Health marker :hp: in its new space."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "If your Opponent Attacked: Resolve their card, lose the HP :hp: and Attack :attack: with your Health marker :hp: in its new space."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c222.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-222-2",
+      "name": "A Blow For a Blow",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 222,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If your Opponent Attacked: Resolve their card, lose the HP :hp: and Attack :attack: with your Health marker :hp: in its new space."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "If your Opponent Attacked: Resolve their card, lose the HP :hp: and Attack :attack: with your Health marker :hp: in its new space."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c222.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-223-1",
+      "name": "The Green Chapel",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 223,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "If none of your Opponents Attack :attack:: Your Partner :partner: Heals 4 HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "If none of your Opponents Attack :attack:: Your Partner :partner: Heals 4 HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c223.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-223-2",
+      "name": "The Green Chapel",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 223,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "If none of your Opponents Attack :attack:: Your Partner :partner: Heals 4 HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "If none of your Opponents Attack :attack:: Your Partner :partner: Heals 4 HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c223.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-224-1",
+      "name": "The Might of the Greenwood",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 224,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Move the Greenwood Mask down one space."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "Attack :attack:.\nSuccess :success:: Move the Greenwood Mask down one space."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c224.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-225-1",
+      "name": "Donning the Greenwood Mask",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 225,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Move the Greenwood Mask down one space.",
+        "You and your Partner :partner: gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "Move the Greenwood Mask down one space.\nYou and your Partner :partner: gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c225.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-225-2",
+      "name": "Donning the Greenwood Mask",
+      "fighter": "green-knight",
+      "fighterName": "The Green Knight",
+      "fighterSymbol": "f_green_knight",
+      "cardNo": 225,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Move the Greenwood Mask down one space.",
+        "You and your Partner :partner: gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_green_knight",
+          "text": "Move the Greenwood Mask down one space.\nYou and your Partner :partner: gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c225.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-240-1",
+      "name": "The Questing Knight",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 240,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "attack",
+        "block"
+      ],
+      "text": [
+        "Attack :attack: and Block :block: your Opponents' Attacks."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "Attack :attack: and Block :block: your Opponents' Attacks."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c240.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-241-1",
+      "name": "Quest for the Holy Grail",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 241,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Counts as 2 Perceval cards."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "Counts as 2 Perceval cards."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c241.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-242-1",
+      "name": "Act of Chivalry",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 242,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: You and your Partner :partner: Heal as many HP :hp: as the number of Perceval cards played so far this Round."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: You and your Partner :partner: Heal as many HP :hp: as the number of Perceval cards played so far this Round."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c242.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-242-2",
+      "name": "Act of Chivalry",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 242,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: You and your Partner :partner: Heal as many HP :hp: as the number of Perceval cards played so far this Round."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: You and your Partner :partner: Heal as many HP :hp: as the number of Perceval cards played so far this Round."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c242.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-243-1",
+      "name": "Vision of the Grail",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 243,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "All Fighters gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "All Fighters gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c243.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-244-1",
+      "name": "The Bleeding Lance",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 244,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c244.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-245-1",
+      "name": "The Quest Begins",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 245,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "If this is the first Perceval card played this Round, Attack :attack:.",
+        "If not, Heal 2 HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "If this is the first Perceval card played this Round, Attack :attack:.\nIf not, Heal 2 HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c245.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-245-2",
+      "name": "The Quest Begins",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 245,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "If this is the first Perceval card played this Round, Attack :attack:.",
+        "If not, Heal 2 HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "If this is the first Perceval card played this Round, Attack :attack:.\nIf not, Heal 2 HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c245.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-246-1",
+      "name": "Coup De Grâce",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 246,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If the 2 previous cards were your Partner's :partner:: Attack :attack: your Opponent with the lowest HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "If the 2 previous cards were your Partner's :partner:: Attack :attack: your Opponent with the lowest HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c246.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-246-2",
+      "name": "Coup De Grâce",
+      "fighter": "perceval",
+      "fighterName": "Perceval",
+      "fighterSymbol": "f_perceval",
+      "cardNo": 246,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If the 2 previous cards were your Partner's :partner:: Attack :attack: your Opponent with the lowest HP :hp:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_perceval",
+          "text": "If the 2 previous cards were your Partner's :partner:: Attack :attack: your Opponent with the lowest HP :hp:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c246.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-250-1",
+      "name": "Hide of Iron",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 250,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "Gain 1 Scale :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Gain 1 Scale :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c250.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-251-1",
+      "name": "Tail Slash",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 251,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Gain 1 Scale :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Attack :attack:.\nSuccess :success:: Gain 1 Scale :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c251.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-251-2",
+      "name": "Tail Slash",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 251,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Gain 1 Scale :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Attack :attack:.\nSuccess :success:: Gain 1 Scale :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c251.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-252-1",
+      "name": "Soul of the Wyrm",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 252,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "If you have 0 Scales :scale:: You gain 1 Power :power:.",
+        "If you have 1-5 Scales :scale:: Your Partner :partner: gains 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "If you have 0 Scales :scale:: You gain 1 Power :power:.\nIf you have 1-5 Scales :scale:: Your Partner :partner: gains 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c252.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-252-2",
+      "name": "Soul of the Wyrm",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 252,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "If you have 0 Scales :scale:: You gain 1 Power :power:.",
+        "If you have 1-5 Scales :scale:: Your Partner :partner: gains 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "If you have 0 Scales :scale:: You gain 1 Power :power:.\nIf you have 1-5 Scales :scale:: Your Partner :partner: gains 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c252.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-253-1",
+      "name": "Under my Wing",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 253,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Heal your Partner :partner: the amount of Scales :scale: you had at the beginning of the Turn."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Heal your Partner :partner: the amount of Scales :scale: you had at the beginning of the Turn."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c253.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-254-1",
+      "name": "In the Heart of the Mountain",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 254,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Gain 1 Scale :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Gain 1 Scale :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c254.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-254-2",
+      "name": "In the Heart of the Mountain",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 254,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Gain 1 Scale :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Gain 1 Scale :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c254.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-255-1",
+      "name": "Dragonfire",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 255,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Your Attack's Power is increased by 1 per Scale :scale:.",
+        "THEN Discard All Scales :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Attack :attack:.\nYour Attack's Power is increased by 1 per Scale :scale:.\nTHEN Discard All Scales :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c255.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-255-2",
+      "name": "Dragonfire",
+      "fighter": "dragon",
+      "fighterName": "The Dragon",
+      "fighterSymbol": "f_dragon",
+      "cardNo": 255,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Your Attack's Power is increased by 1 per Scale :scale:.",
+        "THEN Discard All Scales :scale:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_dragon",
+          "text": "Attack :attack:.\nYour Attack's Power is increased by 1 per Scale :scale:.\nTHEN Discard All Scales :scale:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c255.webp",
+      "back": "images/cards/back.webp"
+    }
+  ]
+}

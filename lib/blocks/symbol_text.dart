@@ -5,9 +5,23 @@ import 'package:provider/provider.dart';
 import '../modules/loaded_module.dart';
 import 'item_picture.dart';
 
-/// `*text*` (italics, no line break inside), `:name:` (a symbol) or `:name#3:` (a symbol
-/// with a number drawn on it).
-final _marker = RegExp(r'\*([^*\n]+)\*|:([A-Za-z0-9_-]+)(#[^:\s#]+)?:');
+/// `**text**` (bold, 3.4.0), `*text*` (italics; neither spans a line break), `:name:` (a
+/// symbol) or `:name#3:` (a symbol with a number drawn on it).
+final _marker = RegExp(r'\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|:([A-Za-z0-9_-]+)(#[^:\s#]+)?:');
+
+/// A run of parts drawn in bold: `**Attack:**`. Since 3.4.0.
+@immutable
+class Strong {
+  const Strong(this.parts);
+  final List<Object> parts;
+
+  @override
+  bool operator ==(Object other) => other is Strong && listEquals(other.parts, parts);
+  @override
+  int get hashCode => Object.hashAll(parts);
+  @override
+  String toString() => 'Strong($parts)';
+}
 
 /// A run of parts drawn in italics: `*+1 Clank!*`. Since 3.3.3.
 @immutable
@@ -32,11 +46,13 @@ List<Object> parseSymbols(String text, Set<String> known) {
   var last = 0;
   for (final m in _marker.allMatches(text)) {
     final Object part;
-    if (m.group(2) != null) {
-      if (!known.contains(m.group(2))) continue;
-      part = Symbol(m.group(2)! + (m.group(3) ?? ''));
+    if (m.group(3) != null) {
+      if (!known.contains(m.group(3))) continue;
+      part = Symbol(m.group(3)! + (m.group(4) ?? ''));
+    } else if (m.group(1) != null) {
+      part = Strong(parseSymbols(m.group(1)!, known));
     } else {
-      part = Emph(parseSymbols(m.group(1)!, known));
+      part = Emph(parseSymbols(m.group(2)!, known));
     }
     if (m.start > last) out.add(text.substring(last, m.start));
     out.add(part);
@@ -54,7 +70,7 @@ String _nameOf(Symbol s) {
 /// Module text with inline symbol pictures: `Earn 2 :stone_red:` shows the red stone.
 /// Like the fan wiki, each picture is as tall as one line of the text around it and sits on
 /// the line's middle, with the text's own spaces around it, so lines don't spread apart.
-/// `*…*` draws its run in italics (a printed "+1 Clank!").
+/// `*…*` draws its run in italics (a printed "+1 Clank!"); `**…**` in bold (a keyword).
 class SymbolText extends StatelessWidget {
   const SymbolText(this.text, {super.key, this.style, this.maxLines, this.overflow, this.textAlign});
 
@@ -82,6 +98,11 @@ class SymbolText extends StatelessWidget {
     );
   }
 
+  /// A styled run: plain text when it holds only text, nested spans when symbols sit inside.
+  TextSpan _run(List<Object> parts, TextStyle style, double size) => parts.every((q) => q is String)
+      ? TextSpan(text: parts.join(), style: style)
+      : TextSpan(style: style, children: _spans(parts, size));
+
   List<InlineSpan> _spans(List<Object> parts, double size) => [
     for (final p in parts)
       if (p is Symbol)
@@ -94,15 +115,9 @@ class SymbolText extends StatelessWidget {
           ),
         )
       else if (p is Emph)
-        p.parts.every((q) => q is String)
-            ? TextSpan(
-                text: p.parts.join(),
-                style: const TextStyle(fontStyle: FontStyle.italic),
-              )
-            : TextSpan(
-                style: const TextStyle(fontStyle: FontStyle.italic),
-                children: _spans(p.parts, size),
-              )
+        _run(p.parts, const TextStyle(fontStyle: FontStyle.italic), size)
+      else if (p is Strong)
+        _run(p.parts, const TextStyle(fontWeight: FontWeight.w700), size)
       else
         TextSpan(text: p as String),
   ];

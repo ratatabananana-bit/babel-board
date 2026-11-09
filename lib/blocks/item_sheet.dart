@@ -11,6 +11,7 @@ import '../modules/loaded_module.dart';
 import '../modules/module_state.dart';
 import 'icons.dart';
 import 'item_picture.dart';
+import 'picture_viewer.dart';
 import 'symbol_text.dart';
 
 /// Item detail as a bottom sheet over the current screen. Swipe down or tap outside to close.
@@ -270,16 +271,17 @@ class ItemSheet extends StatelessWidget {
     if (values.isEmpty) return const [];
     return [
       Text(s.label.toUpperCase(), style: T.caption.copyWith(color: p.text2, letterSpacing: 1)),
-      const SizedBox(height: 4),
+      const SizedBox(height: 6),
+      // 3.4.0: each value is its own paragraph, with a clear gap before the next.
       for (final v in values)
         Padding(
-          padding: const EdgeInsets.only(bottom: 10),
+          padding: const EdgeInsets.only(bottom: 14),
           child: SymbolText(
             v,
-            style: T.effect.copyWith(color: p.text, fontStyle: s.italic ? FontStyle.italic : null),
+            style: T.effect.copyWith(color: p.text, height: 1.4, fontStyle: s.italic ? FontStyle.italic : null),
           ),
         ),
-      const SizedBox(height: 6),
+      const SizedBox(height: 10),
     ];
   }
 }
@@ -623,7 +625,8 @@ class _SheetGesturesState extends State<_SheetGestures> with TickerProviderState
   );
 }
 
-/// The sheet's picture: tap to zoom; with a back picture, a button turns it over.
+/// The sheet's picture: tap (or the corner button) opens it full screen; with a back picture, a
+/// button turns it over, and the full-screen view opens on the side showing here.
 class _Thumb extends StatefulWidget {
   const _Thumb({required this.item, required this.collection});
   final Item item;
@@ -643,11 +646,7 @@ class _ThumbState extends State<_Thumb> {
     final item = widget.item;
     final collection = widget.collection;
     return GestureDetector(
-      onTap: () => showDialog<void>(
-        context: context,
-        barrierColor: Colors.black87,
-        builder: (d) => _Zoomed(item: item, collection: collection, back: _back, flips: _flips),
-      ),
+      onTap: () => showPictureViewer(context, items: [item], collection: collection, back: _back),
       child: SizedBox(
         width: 88,
         child: Stack(
@@ -662,51 +661,8 @@ class _ThumbState extends State<_Thumb> {
                   : ItemPicture(item, collection, radius: 8),
             ),
             if (_flips) Positioned(right: 4, top: 4, child: _FlipButton(onFlip: () => setState(() => _back = !_back))),
-            const Positioned(right: 4, bottom: 4, child: _RoundBadge(icon: Icons.open_in_full_rounded)),
+            const Positioned(right: 4, bottom: 4, child: _RoundBadge(icon: Icons.open_in_full_rounded, size: 30)),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-/// The zoomed picture: opens on the side the sheet shows; it can flip too. Tap to close.
-class _Zoomed extends StatefulWidget {
-  const _Zoomed({required this.item, required this.collection, required this.back, required this.flips});
-  final Item item;
-  final CollectionSpec collection;
-  final bool back;
-  final bool flips;
-
-  @override
-  State<_Zoomed> createState() => _ZoomedState();
-}
-
-class _ZoomedState extends State<_Zoomed> {
-  late bool _back = widget.back;
-
-  @override
-  Widget build(BuildContext context) {
-    final picture = widget.flips
-        ? _FlippingPicture(widget.item, widget.collection, back: _back, radius: 14)
-        : ItemPicture(widget.item, widget.collection, radius: 14);
-    return GestureDetector(
-      onTap: () => Navigator.pop(context),
-      child: Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Flexible(
-                child: InteractiveViewer(maxScale: 4, child: SizedBox(width: 300, child: picture)),
-              ),
-              if (widget.flips) ...[
-                const SizedBox(height: 16),
-                _FlipButton(onFlip: () => setState(() => _back = !_back), size: 44),
-              ],
-            ],
-          ),
         ),
       ),
     );
@@ -731,9 +687,9 @@ class _FlippingPicture extends StatelessWidget {
 }
 
 class _FlipButton extends StatelessWidget {
-  const _FlipButton({required this.onFlip, this.size = 26});
+  const _FlipButton({required this.onFlip});
   final VoidCallback onFlip;
-  final double size;
+  static const size = 26.0;
 
   @override
   Widget build(BuildContext context) => Semantics(

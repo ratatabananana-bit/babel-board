@@ -59,7 +59,7 @@ An image value is either an `https://…` link or a relative path inside the mod
 | `format` | Always `1`. |
 | `id` | Lowercase letters, digits, `-`, `_`, `.`. Saved progress is kept per id: never change it. |
 | `name`, `version` | Shown in the Library. Raise `version` (`1.0.1`, `1.1.0`…) for every update. |
-| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`. |
+| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs. |
 | `icon` | Round game icon (square picture works best). |
 | `players`, `source` | Free text. |
 | `collections` | Lists of items, see below. |
@@ -88,7 +88,8 @@ Add `"verified": false` to any item whose text you couldn't confirm, and set the
 
 ### The item sheet (`sheet`)
 
-Tapping an item opens its sheet: picture, name, subtitle, then:
+Tapping an item opens its sheet: picture (tap it, or its corner button, for the full-screen
+viewer: pinch to zoom, flip button for a back picture), name, subtitle, then:
 
 ```json
 "sheet": {
@@ -153,6 +154,9 @@ Tapping an item opens its sheet: picture, name, subtitle, then:
   does the same from a field; a missing field hides the chip.
 - **Italics** (3.3.3): `*…*` in the same texts draws the run in italics, symbols inside it
   included, e.g. `"Draw a card. *+1 Clank!*"`. A lone `*` is shown as written.
+- **Bold** (3.4.0): `**…**` draws the run in bold. Use it for the keyword before a colon in rules
+  prose (`"**Attack :attack::** the other player's Active Fighter loses…"`) so a reader can tell
+  the term from its explanation.
 - **Filter**: `{"zone": "field", "where": [{"path": "effects.type", "has": "active"}]}`.
   `zone` (optional) keeps items currently in that zone. Each `where` rule needs `has` (any
   value at the path equals it), `equals` (exactly one value, equal to it) or `inZone` (3.2.0:
@@ -211,6 +215,15 @@ A searchable grid of item pictures with a 4/3/2-per-row toggle. Tap opens the it
 - `sections`: group by a field with sticky headers (`{value}` in the label). `rail` adds a
   number rail on the right to jump (tap or press and slide); `railRange` lists every number
   from first to last, dimming absent ones.
+- `filter` (needs `minAppVersion` `"3.4.0"`): a fixed filter (same shape as a `cardList` filter) every
+  shown item must pass, applied before the search box, the docks and the groups. With an `inZone`
+  rule the grid follows what the player tracks: `{"where": [{"path": "fighter", "inZone": "team"}]}`
+  shows the cards of the Fighters in the Team zone. `emptyText` (3.4.0) replaces the grid while
+  nothing passes the filter and the search box is empty ("Pick your Fighters first.").
+- `opens` (3.4.0): `"sheet"` (default) or `"picture"`. With `picture`, tapping a tile opens the
+  full-screen picture viewer straight away (swipe left or right for the grid's other items,
+  pinch or double-tap to zoom, flip button when the collection has a back picture) instead of
+  the item sheet: rulebook pages, player aids, reference cards whose text is on the picture.
 - `groups` (needs `minAppVersion` `"3.2.0"`): drill-down for big sets.
   `"groups": {"path": "class", "by": "classes", "noun": "classes"}` shows one tile per item of
   the `classes` collection first (its picture and name); tapping one shows the cards whose

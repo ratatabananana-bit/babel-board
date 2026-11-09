@@ -62,6 +62,7 @@ the field with a second picture, e.g. a card back or a tile's other side; the sh
 - Inline symbols: write `:name:` in any text to show that symbol (declared in `symbols`) inside the line, e.g. `"Earn 2 :stone_red:"`. Use it wherever the printed card shows an icon.
 - Numbered symbols: `:gold#3:` draws the gold symbol with a 3 on it; in chips `{"symbol": "cost#{cost}"}` (needs `minAppVersion` "3.3.3"). Use it where the card prints the number inside the icon.
 - Italics: `*…*` in any text draws that run in italics (needs `minAppVersion` "3.3.3"), e.g. `"*+1 Clank!*"` where the card prints it in a different style.
+- Bold: `**…**` draws that run in bold (needs `minAppVersion` "3.4.0"). In rules text, bold the keyword before a colon: `"**Block:** negates all Attacks…"`.
 - Filter: `{"zone": "field", "where": [{"path": "effects.type", "has": "active"}]}`. `zone`
   optional; each rule uses `has` (any value equals), `equals` (exactly one value equals) or, from
   3.2.0, `inZone` (any value is the id of an item tracked in that zone: "cards of the monster types
@@ -88,6 +89,7 @@ Every block: `{"type": "<type>", …settings, "children": [...]}`.
   "filters": [{"path": "family", "label": "Family", "position": "bottom", "allLabel": "All", "options": [{"value": "fire", "label": "Fire", "symbol": "fire"}]}],
   "sections": {"path": "cost", "label": "COST {value}", "onlyWhenFiltered": true, "rail": true, "railRange": [0, 12]}}`
   Filters and sections are optional. `tileName: false` when the name is on the picture. A filter with more than 8 options becomes a searchable picker button.
+  3.4.0 extras (set `minAppVersion` "3.4.0"): `"filter": {"where": [{"path": "fighter", "inZone": "team"}]}` keeps only items passing a fixed filter (a grid of "the cards of my tracked fighters"); `"emptyText": "Pick your Fighters first."` shows while nothing passes it; `"opens": "picture"` makes a tile open the full-screen picture viewer (swipe between items, pinch to zoom) instead of the sheet: use it for rulebook pages and player aids.
   3.2.0 extras (set `minAppVersion` "3.2.0"): `"groups": {"path": "class", "by": "classes", "noun": "classes"}` shows one tile per item of the `classes` collection first, tap to drill down (use it for 10+ classes or monster types); `"tileSubtitle": "{initiative}"` puts a number under each tile; `"searchKeyboard": "number"` opens the number keypad.
 - `board`: lanes of tracked items with drag between them.
   `{"type": "board", "title": "My cards", "countLabel": "{count} tracked", "children": [<zone>, …]}`.

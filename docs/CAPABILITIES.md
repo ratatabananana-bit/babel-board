@@ -6,7 +6,7 @@ features. The authoritative format is `modules/MODULE_SPEC.md`; the code map is
 `docs/ARCHITECTURE.md`. **Keep this file current: any change to blocks, sheet settings,
 saved state, zones, filters, limits or tools must be reflected here in the same commit.**
 
-Last synced with: app 3.3.6, module format 1, 2026-11-02.
+Last synced with: app 3.4.0, module format 1, 2026-11-09.
 
 ## 1. Data model
 
@@ -14,14 +14,14 @@ Last synced with: app 3.3.6, module format 1, 2026-11-02.
 |---|---|---|
 | Collections | Any number, each a flat list of JSON objects with free fields and a unique text `id`. Per collection: title, subtitle, image field, `imageShape` card/square, one `cardAspect`, one `sheet`; a second picture per item (`backImageField`: a card back, a tile's other side). | Nested collections, relations between items (an item that *refers* to another), per-item aspect, more than two pictures per item. |
 | Item ids | Unique within a collection. | Zone state is keyed by item id **without** the collection name, so two collections sharing an id share a zone slot. Keep ids unique across the whole module. |
-| Symbols | Named small pictures. `:name:` in any player-facing text draws them inline, one line tall; `*…*` draws a run in italics; `:name#3:` draws the symbol with a number centred on it, also from a chip template `cost#{cost}` (3.3.3). Used by chips, filters, effects, checklists, text blocks. | Larger diagrams inline (hex patterns, grids): rendered one line tall only. |
+| Symbols | Named small pictures. `:name:` in any player-facing text draws them inline, one line tall; `*…*` draws a run in italics, `**…**` in bold (3.4.0); `:name#3:` draws the symbol with a number centred on it, also from a chip template `cost#{cost}` (3.3.3). Used by chips, filters, effects, checklists, text blocks. | Larger diagrams inline (hex patterns, grids): rendered one line tall only. |
 | Images | `https` links (downloaded once at install) or files in the zip (`.webp .png .jpg .jpeg`). Missing picture → text-only card. Installed pictures carry `.nomedia`, so they stay out of the phone's gallery. | SVG, animated, remote-at-runtime. |
 | Size limits | Zip 250 MB, unpacked 600 MB, one file 15 MB. Zips install from disk entry by entry, so a big module never sits in memory. | Anything bigger must be split into several modules. |
 | Text | English, `:symbol:` inline, lists of strings for multi-paragraph. Any length. | Rich text (bold, links, tables), images inside text. |
 
 ## 2. Item sheet (tap a card)
 
-Picture (tap to zoom; with a back picture, a flip button turns it over, here and zoomed), name, subtitle, then in order:
+Picture (tap it or its corner button for the full-screen viewer: pinch or double-tap to zoom; with a back picture, a flip button turns it over, on the sheet and full screen), name, subtitle, then in order:
 
 - `chips`: pill facts. `symbol` + `text` templates, `symbols` path (row of icons), `label`. A chip with a label but no value for this item is hidden; chip text longer than the sheet ends in "…" (one line).
 - `effects`: list of `{type, text}` with per-type label, symbol and one-line help. Also what list rows show.
@@ -46,10 +46,10 @@ Cannot: counters on an item (HP, uses, charges), per-item notes, remembering whi
 
 | Block | Draws | Settings | Limits |
 |---|---|---|---|
-| `gallery` | Searchable picture grid, 4/3/2 per row, grouped or flowing layout; optional drill-down (group tiles first). | One `collection`; `search` paths; `tileName`; `tileSubtitle` template (a second line, e.g. the printed number); `searchKeyboard` `text`/`number`; `filters` (single-select docks, each `path` + `options` with symbol; more than 8 options become a picker button opening a searchable sheet); `sections` by one field with sticky headers and optional number `rail` (`railRange` needs integer values); `groups` (`path`, `by` collection, `noun`): one tile per `by` item, tap to see its items, a bar with the way back; a typed search spans every group. | One collection per gallery. No multi-select, no range filter, no sort control. Group tiles come from a second collection, so each group needs an item there (the validator warns about items whose group value names none). Pictures decode at tile size. Lazy above 120 shown items (`kReflowLimit`): only tiles near the viewport are built and nothing glides; at or below, the gliding `ReflowGrid`. The flowing layout is only used at or below the limit. |
+| `gallery` | Searchable picture grid, 4/3/2 per row, grouped or flowing layout; optional drill-down (group tiles first). | One `collection`; a fixed `filter` (3.4.0; same rules as `cardList`, so `inZone` makes the grid follow tracking: "the cards of my fighters") with an `emptyText` for when nothing passes; `opens` `sheet`/`picture` (3.4.0: a tile opens the full-screen viewer, the grid's other items a swipe away: rulebook pages); `search` paths; `tileName`; `tileSubtitle` template (a second line, e.g. the printed number); `searchKeyboard` `text`/`number`; `filters` (single-select docks, each `path` + `options` with symbol; more than 8 options become a picker button opening a searchable sheet); `sections` by one field with sticky headers and optional number `rail` (`railRange` needs integer values); `groups` (`path`, `by` collection, `noun`): one tile per `by` item, tap to see its items, a bar with the way back; a typed search spans every group. | One collection per gallery. No multi-select, no range filter, no sort control. Group tiles come from a second collection, so each group needs an item there (the validator warns about items whose group value names none). Pictures decode at tile size. Lazy above 120 shown items (`kReflowLimit`): only tiles near the viewport are built and nothing glides; at or below, the gliding `ReflowGrid`. The flowing layout is only used at or below the limit. |
 | `board` | One coloured lane per zone; drag between lanes, before a card, or to Remove; ⋮ clears. | `title`, `countLabel`, children = `zone` blocks each with a `cardList` style. | One zone → plain list, no dragging. Lanes show only items of that lane's `cardList.collection`. |
 | `zone` | A single lane (a one-zone board as a tab). | `zone`, `list`. | — |
-| `cardList` | Items matching a `filter` (zone and/or `where` rules). Styles `mini` (columns), `rows`, `thumbs`; `removable` ✕. | | Filter rules are `has`, `equals` and `inZone`, all must match; no OR, no numeric comparison. |
+| `cardList` | Items matching a `filter` (zone and/or `where` rules). Styles `mini` (columns), `rows`, `thumbs`; `removable` ✕. | | Filter rules are `has`, `equals` and `inZone`, all must match; no OR, no numeric comparison. Rows of an item with no `effects` show its first section (with `:symbol:` and `*italics*` since 3.4.0). A standalone `cardList` ignores `columns` and `emptyText`. |
 | `flow` | Round/turn tracker: step bar, parchment checklist, "How this phase works", Next (nags on unticked), Rules sheet (`reminders`), ⋮ Setup and New game. | `cyclic`, `setup` step, `children` = `step`. | Several flows per module (each with an `id`; the first in tab order keeps the legacy saved keys). Linear steps only. New game resets every flow. |
 | `step` | One phase. | `title/short/tag/summary/how`, fixed `checklist` rows (`id/text/sub/action/actionLabel`) **or** `cardChecklist` (tracked items matching a filter, with a `sub` template). | Actions: `clearZone`, `newGame`, `moveZone` (from zones → to zone), `clearZones`. No branching, no counters, no dice, no random draw, no timers, no per-player rows, no conditional rows. |
 | `text` | Title, paragraphs, bullets. | | No headings inside, no images, no collapsible sections, no search. |
@@ -124,6 +124,7 @@ branching scripts. Those still need new block types or a bigger state model.
 
 ## 9. Change log of capabilities
 
+- 3.4.0: gallery `filter` (a fixed filter, `inZone` included, applied before search, docks and groups) and `emptyText`, so a tab can be "the cards of the Fighters I tracked" as a picture grid (Tag Team's My cards / Their cards). List rows draw `:symbol:` and `*italics*` in plain sections too. A standalone `cardList` still ignores `columns`/`emptyText`. Also 3.4.0: `**bold**` runs in any text; a full-screen picture viewer (swipe between items, pinch/double-tap zoom, flip) replaces the zoom dialog, opened from the sheet's picture or straight from a gallery with `opens: picture`; wider gaps between paragraphs in `text` blocks and sheet sections.
 - 3.3.6: the store writes `.nomedia` in its folder and every module folder (existing installs too, on next launch); `tool/pack.dart` adds one to each zip and lists at least `minAppVersion` 3.3.6 in the index, because older apps refuse a zip holding that file.
 - 3.3.5: board lane rows (`mini` and `rows`) lead each effect with its type label ("Defeat: ") when the type has no `typeSymbols` entry, so a tracked card's lines stay readable without the sheet.
 - 3.3.4: chip `text` goes through the symbol renderer, so `"text": "{points}"` shows `:points#5:` as the gem and a chip can mix words and symbols.

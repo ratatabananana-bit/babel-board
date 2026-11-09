@@ -118,6 +118,10 @@ class GroupsSpec {
 
 const kSearchKeyboards = {'text', 'number'};
 
+/// What tapping a gallery tile opens: the item sheet, or (3.4.0) the full-screen picture
+/// viewer straight away, paging through the grid (rulebook pages, reference cards).
+const kGalleryOpens = {'sheet', 'picture'};
+
 /// `gallery`: `{collection, search?: [path], tileName?, tileSubtitle?, searchKeyboard?,
 /// filters?: [...], sections?: {...}, groups?: {...}, noun?, searchHint?}`.
 class GallerySpec extends BlockSpec {
@@ -133,11 +137,26 @@ class GallerySpec extends BlockSpec {
     this.filters = const [],
     this.sections,
     this.groups,
+    this.filter,
+    this.emptyText,
+    this.opens = 'sheet',
     this.noun = 'cards',
     String? searchHint,
   }) : searchHint = searchHint ?? 'Search $noun';
 
+  /// `sheet` (default) or `picture` (3.4.0): a tile opens the item sheet, or the full-screen
+  /// picture viewer on that item with the grid's other items a swipe away.
+  final String opens;
+
   final String collection;
+
+  /// 3.4.0: a fixed filter every shown item must pass (before search, docks and groups), e.g.
+  /// `{"where": [{"path": "fighter", "inZone": "team"}]}` for "the cards of my fighters".
+  final ItemFilter? filter;
+
+  /// 3.4.0: shown instead of the grid when nothing passes [filter] and the search box is
+  /// empty ("Pick your Fighters first").
+  final String? emptyText;
   final List<String> search;
   final bool tileName;
 
@@ -160,7 +179,13 @@ class GallerySpec extends BlockSpec {
     final groups = f.optObject('groups');
     final keyboard = f.optText('searchKeyboard') ?? 'text';
     if (!kSearchKeyboards.contains(keyboard)) f.fail('searchKeyboard', 'Should be "text" or "number"');
+    final filter = f.optObject('filter');
+    final opens = f.optText('opens') ?? 'sheet';
+    if (!kGalleryOpens.contains(opens)) f.fail('opens', 'Should be "sheet" or "picture"');
     return GallerySpec(
+      filter: filter == null ? null : ItemFilter.fromJson(filter.json, filter.where),
+      emptyText: f.optText('emptyText'),
+      opens: opens,
       collection: f.text('collection'),
       search: f.optTextList('search') ?? const ['name'],
       tileName: f.optBool('tileName') ?? true,

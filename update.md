@@ -1,6 +1,6 @@
-# Updates: Clank! Catacombs module, app 3.3.3 to 3.3.6
+# Updates: Tag Team modules, app 3.4.0
 
-What changed between 2026-10-26 and 2026-11-02, newest last. App releases are at
+What changed between 2026-10-26 and 2026-11-09, newest last. App releases are at
 https://github.com/ratatabananana-bit/babel-board/releases and modules at
 https://github.com/ratatabananana-bit/babel-board-modules. The previous round (expansions,
 Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
@@ -9,12 +9,14 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 
 | Thing | Version | Where |
 |---|---|---|
-| Babel Board app | 3.3.6 (Latest release, arm64 and arm32 APKs) | `babel-board` master, tag `v3.3.6` |
+| Babel Board app | 3.4.0 (Latest release, arm64 and arm32 APKs) | `babel-board` master, tag `v3.4.0` |
 | Clank! Catacombs | 1.1.1 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity | 2.1.2 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity: Curse | 1.0.5 (repository lists app 3.3.6) | modules repository |
 | Magical Athlete | 1.0.1 (repository lists app 3.3.6) | modules repository |
-| Tests | 377 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
+| Tag Team | 1.0.0 (needs app 3.4.0) | modules repository |
+| Tag Team: Arthur's Legacy | 1.0.0 (expansion, needs app 3.4.0) | modules repository |
+| Tests | 383 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
 
 ## App 3.3.3
 
@@ -111,6 +113,46 @@ clean renders with sharp text and symbols, 430 x 600. Every card was checked aga
 picture before the swap. The workshop item also has a third 28-card sheet (Duduri King,
 Rockscale, Taweret…) that no module covers yet. Script: `Workshop Item/vale-src/cards.js`
 (gitignored), which stages the crops and writes old-vs-new contact sheets before `--apply`.
+
+## App 3.4.0 and the Tag Team modules (2026-11-09)
+
+App 3.4.0:
+- A gallery takes a fixed `filter` (same rules as a cardList filter, `inZone` included, applied
+  before search, docks and groups) and an `emptyText`.
+- A gallery with `opens: "picture"` sends a tap straight to the full-screen picture viewer.
+- The picture viewer (`lib/blocks/picture_viewer.dart`) replaces the zoom dialog: a PageView of
+  the grid's items (swipe left/right), pinch or double-tap zoom (the page lock releases when
+  zoomed out), flip button for a back picture, name and "n of m" at the bottom, ✕ or a tap to
+  close. The sheet's picture and its corner button open it on that one item.
+- `**bold**` runs in any text (SymbolText `Strong`), for the keyword before a colon in rules prose.
+- List rows draw `:symbol:` and `*italics*` in plain sections; wider gaps between paragraphs in
+  `text` blocks and sheet sections (owner: "too close together").
+Spec, schema, AI_INSTRUCTIONS and CAPABILITIES updated; tests `gallery_filter_test.dart`,
+`picture_viewer_test.dart`, bold cases in `symbol_text_test.dart`, parse cases in `block_specs_test.dart`.
+
+Two modules in `modules/`, built by `Workshop Item/tag-team-src/scripts/build.js` (gitignored;
+`node build.js`, `--images` re-encodes every picture). Sources: the owner's asset pull from the
+Board Game Arena adaptation (`E:\AI\Vale of Eternity Helper\tagteam`), the Fight Rules and the
+Fighters' Guide PDFs (EN, 22 Apr 2026; pages rendered at scale 4 in `tag-team-src/pages`). Card
+text was read from the English card pictures (`tag-team-src/transcribe/*.json`). The Golem's board
+file in the pull was cut off; the complete file was fetched from the same CDN address on 2026-11-09.
+
+- `tag-team` (base, 12 Fighters, 120 card copies). Tabs: Fighters (boards; flip = the board's
+  other side, else that Fighter's Fighters' Guide column), My cards and Their cards (picture grids
+  of the cards of the Fighters tracked in My team / Their team, grouped by Fighter, action dock),
+  Rules (hub: Round guide flow, the Fighters' Guide as its 11 pages and the Fight Rules as its 16
+  pages, both opening full screen with swipe and pinch, 7 rule texts with the keyword before each
+  colon in bold, All cards grouped by Fighter, Tokens and markers). Fighter sheet: Special, Setup and Board visible;
+  Gameplay and FAQ under the drag-up. One item per printed copy; a starting card printed xN with a
+  star-less twin counts 1 star + N-1 twins (every deck sums to 10). Card text is an `effects`
+  entry led by the Fighter's avatar. No `verified` flags: the card text is read from English
+  pictures, and the owner's physical cards are Chinese, so the warning meant nothing here.
+- `tag-team-arthurs-legacy` (expansion, 6 Fighters, 60 copies, Scale token, Magick Tree board):
+  no guide for these Fighters; flip side = Draft card (Excalibur: the Broken Blade side).
+- The 7 placeholder Fighters found in the BGA assets (Samurai, Hunter, Brawler, the Brothers,
+  Combo Master, Ninja, The Cursed) were dropped on the owner's request; their transcriptions stay
+  in `tag-team-src/transcribe/D.json` and `E.json`.
+- Open: inline symbols cropped from cards (rage, ship, divine voice, partner icons) are small.
 
 ## Known limits (unchanged)
 

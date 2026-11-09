@@ -37,12 +37,13 @@ class TextBlock extends StatelessWidget {
             children: [
               for (final t in paragraphs)
                 Padding(
-                  padding: const EdgeInsets.only(bottom: 12),
-                  child: SymbolText(t, style: T.body.copyWith(color: p.text)),
+                  // 3.4.0: wider gaps, so a reader can tell where one point ends.
+                  padding: const EdgeInsets.only(bottom: 20),
+                  child: SymbolText(t, style: T.body.copyWith(color: p.text, height: 1.45)),
                 ),
               for (final b in bullets)
                 Padding(
-                  padding: const EdgeInsets.only(bottom: 10),
+                  padding: const EdgeInsets.only(bottom: 16),
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -55,7 +56,7 @@ class TextBlock extends StatelessWidget {
                         ),
                       ),
                       Expanded(
-                        child: SymbolText(b, style: T.body.copyWith(color: p.text)),
+                        child: SymbolText(b, style: T.body.copyWith(color: p.text, height: 1.45)),
                       ),
                     ],
                   ),

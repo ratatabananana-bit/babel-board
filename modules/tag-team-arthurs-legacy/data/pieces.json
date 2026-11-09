@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "piece-scale",
+      "name": "Scale",
+      "image": "images/pieces/scale.webp",
+      "text": [
+        "The Dragon. Gained by its cards; the board shows a 5 on the Scale icon. Dragonfire discards them all for extra Attack Power."
+      ]
+    },
+    {
+      "id": "piece-merlin-tree",
+      "name": "Magick Tree board",
+      "image": "images/pieces/merlin-tree.webp",
+      "text": [
+        "**Merlin's separate board:** the Trees (Healing and Blocks) above, the Roots (Attacks and Direct Damage) below. His cards \"Activate the Trees\" and gain \"Ancient Knowledge\"."
+      ]
+    }
+  ]
+}

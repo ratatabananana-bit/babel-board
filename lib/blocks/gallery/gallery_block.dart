@@ -9,8 +9,10 @@ import '../../core/widgets/search_top_bar.dart';
 import '../../module_format/block_specs.dart';
 import '../../module_format/path_expr.dart';
 import '../../modules/loaded_module.dart';
+import '../../modules/module_state.dart';
 import '../item_picture.dart';
 import '../item_tile.dart';
+import '../picture_viewer.dart';
 import 'filter_dock.dart';
 import 'layouts.dart';
 import 'lazy_grid.dart';
@@ -144,11 +146,13 @@ class _GalleryBlockState extends State<GalleryBlock> {
   String? _group;
 
   /// A typed search spans every group: the group only narrows while the box is empty.
-  List<Item> _shown(List<Item> all) {
+  List<Item> _shown(List<Item> all, ZoneState zones) {
     final q = _search.text.trim().toLowerCase();
     final gr = _g.groups;
     final group = _group;
+    final fixed = _g.filter;
     return all.where((it) {
+      if (fixed != null && !fixed.matches(it.data, zones.zoneOf(it.id), zoneOf: zones.zoneOf)) return false;
       for (var i = 0; i < _g.filters.length; i++) {
         final v = _selected[i];
         if (v != null && !resolvePath(it.data, _g.filters[i].path).any((x) => x == v)) return false;
@@ -181,7 +185,8 @@ class _GalleryBlockState extends State<GalleryBlock> {
     final spec = module.manifest.collections[_g.collection];
     if (spec == null) return Center(child: Text('Unknown collection "${_g.collection}"', style: T.body));
     final columns = Settings.columnsFor(context.watch<Settings>().columns, MediaQuery.sizeOf(context).width);
-    final shown = _shown(module.items(_g.collection));
+    // Watched, so a fixed `filter` with an `inZone` rule follows the tracked zones.
+    final shown = _shown(module.items(_g.collection), context.watch<ZoneState>());
     final sections = _g.sections;
     final sectioned = sections != null && (!sections.onlyWhenFiltered || _filtered);
     final keys = sectioned ? _sectionKeys(shown, sections.path) : const <Object?>[];
@@ -473,6 +478,10 @@ class _GalleryBlockState extends State<GalleryBlock> {
         showName: _g.tileName,
         subtitle: _subtitleOf(it),
         pictureWidth: ReflowGrid.tileWidth(width, columns),
+        // `opens: picture`: straight to the full-screen viewer, the rest of the grid a swipe away.
+        onTap: _g.opens == 'picture'
+            ? () => showPictureViewer(context, items: shown, collection: spec, index: shown.indexOf(it))
+            : null,
       ),
     );
     // Above the limit, tiles are built only near the viewport and do not glide.
@@ -490,11 +499,24 @@ class _GalleryBlockState extends State<GalleryBlock> {
         showName: _g.tileName,
         subtitle: _subtitleOf(it),
         pictureWidth: ReflowGrid.tileWidth(width, columns),
+        // `opens: picture`: straight to the full-screen viewer, the rest of the grid a swipe away.
+        onTap: _g.opens == 'picture'
+            ? () => showPictureViewer(context, items: shown, collection: spec, index: shown.indexOf(it))
+            : null,
       ),
     );
     if (shown.isEmpty) {
+      final q = _search.text.trim();
+      final empty = _g.emptyText;
       return Center(
-        child: Text('No ${_g.noun} match "${_search.text}".', style: T.body.copyWith(color: p.text2)),
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Text(
+            q.isEmpty && empty != null && !_filtered ? empty : 'No ${_g.noun} match "$q".',
+            textAlign: TextAlign.center,
+            style: T.body.copyWith(color: p.text2),
+          ),
+        ),
       );
     }
     _sectionOffsets.clear();

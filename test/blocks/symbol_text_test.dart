@@ -82,6 +82,23 @@ void main() {
     expect(parseSymbols('** nothing', {}), ['** nothing']);
   });
 
+  test('**text** becomes a bold part (3.4.0), symbols inside it kept', () {
+    expect(parseSymbols('**Attack:** lose HP', {}), [
+      Strong(['Attack:']),
+      ' lose HP',
+    ]);
+    expect(parseSymbols('**Block :block::** negates', {'block'}), [
+      Strong(['Block ', #block, ':']),
+      ' negates',
+    ]);
+    expect(parseSymbols('a *b* and **c**', {}), [
+      'a ',
+      Emph(['b']),
+      ' and ',
+      Strong(['c']),
+    ]);
+  });
+
   testWidgets('*text* in item text is drawn in italics, the stars hidden', (tester) async {
     await pumpModules(
       tester,

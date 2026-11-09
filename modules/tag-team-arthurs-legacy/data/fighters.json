@@ -1,0 +1,173 @@
+{
+  "items": [
+    {
+      "id": "merlin",
+      "name": "Merlin",
+      "title": "The Child of the Ancients",
+      "set": "arthur",
+      "setLabel": "Arthur's Legacy",
+      "secondary": "Arthur's Legacy · flip the picture for the Draft card",
+      "symbol": "f_merlin",
+      "basePower": 2,
+      "maxHP": 14,
+      "complexity": 5,
+      "complexityText": "●●●●● complexity",
+      "role": "Skill Tree",
+      "style": "Action Build",
+      "board": [
+        "**Health track:** 14 at top (lighter tint) down to 1, then KO. The 7 space shows a blue hand (Stop) icon instead of the number 7.",
+        "**Special:** Row of three gold-ringed circular spaces across the top of the board, each showing a +1 Power cube (between the Merlin emblem and the base Power cube).",
+        "Tree track (separate board tt-merlin-tree-track.jpg, Merlin emblem top left). Start node in the middle at ground level, split half dark green (Tree, top) / half cream (Roots, bottom), with a chain border. TREE (top half, light background, dark-green branches, cream nodes; branch ends are dark nodes with a chain border): trunk node (plain) splits left and right. LEFT branch: node +1 heal -> node +1 heal, which branches to an end node +2 heal and to a node +1 heal -> partner; that node branches to an end node +2 heal -> partner and an end node +1 heal & +1 heal -> partner. RIGHT branch: node (plain) leading to an end node with a block icon, and a chain of block nodes: node block -> node block, which branches to node block -> end node red X (cancel), and to node block -> end node with a deflect icon (shield with bent arrow). ROOTS (bottom half, brown background, cream root paths, dark nodes; ends are cream nodes with gold chain border): root node (plain) splits left and right. LEFT roots: node (plain) -> end node attack; and -> node attack, which branches to node attack -> node attack -> end node partner -> attack, and to node attack -> end node attack & attack -> opp partner. RIGHT roots: end node -1 direct damage; and node -1 direct damage -> node -2 direct damage, which branches to end node -3 direct damage, and to node -1 & -1 -> opp partner direct damage -> end node -2 & -2 -> opp partner direct damage."
+      ],
+      "special": [],
+      "setup": [
+        "Arthur's Legacy has its own guide (not in this module). The board and cards are what the module knows: see Board."
+      ],
+      "gameplay": [],
+      "faq": [],
+      "guidePages": [],
+      "image": "images/fighters/merlin.webp",
+      "back": "images/fighters/merlin-back.webp"
+    },
+    {
+      "id": "morgan",
+      "name": "Morgan",
+      "title": "The Enchantress",
+      "set": "arthur",
+      "setLabel": "Arthur's Legacy",
+      "secondary": "Arthur's Legacy · flip the picture for the Draft card",
+      "symbol": "f_morgan",
+      "basePower": 1,
+      "maxHP": 15,
+      "complexity": 3,
+      "complexityText": "●●●○○ complexity",
+      "role": "Foresight",
+      "style": "Control",
+      "board": [
+        "**Health track:** 15 at top (lighter tint) down to 1, then KO. No icons on the track.",
+        "Top right, next to the Power cube (1), there is a dark crow token disc with the number 1."
+      ],
+      "special": [],
+      "setup": [
+        "Arthur's Legacy has its own guide (not in this module). The board and cards are what the module knows: see Board."
+      ],
+      "gameplay": [],
+      "faq": [],
+      "guidePages": [],
+      "image": "images/fighters/morgan.webp",
+      "back": "images/fighters/morgan-back.webp"
+    },
+    {
+      "id": "excalibur",
+      "name": "Excalibur",
+      "title": "The Sword of Destiny",
+      "set": "arthur",
+      "setLabel": "Arthur's Legacy",
+      "secondary": "Arthur's Legacy · flip the picture for the The Broken Blade side",
+      "symbol": "f_excalibur",
+      "basePower": 0,
+      "maxHP": 7,
+      "complexity": 4,
+      "complexityText": "●●●●○ complexity",
+      "role": "Immortal",
+      "style": "Support",
+      "board": [
+        "**Health track:** 7 at top (lighter tint) down to 1; below 1 there is a dark space with a curved/circular arrow icon instead of KO.",
+        "**Other side (The Broken Blade):** No health track printed. Purple art of the broken sword; only the Excalibur emblem and the title 'THE BROKEN BLADE'. No Power cube, track or complexity strip."
+      ],
+      "special": [],
+      "setup": [
+        "Arthur's Legacy has its own guide (not in this module). The board and cards are what the module knows: see Board."
+      ],
+      "gameplay": [],
+      "faq": [],
+      "guidePages": [],
+      "image": "images/fighters/excalibur.webp",
+      "back": "images/fighters/excalibur-back.webp"
+    },
+    {
+      "id": "green-knight",
+      "name": "The Green Knight",
+      "title": "The Champion's Bane",
+      "set": "arthur",
+      "setLabel": "Arthur's Legacy",
+      "secondary": "Arthur's Legacy · flip the picture for the Draft card",
+      "symbol": "f_green_knight",
+      "basePower": 1,
+      "maxHP": 14,
+      "complexity": 3,
+      "complexityText": "●●●○○ complexity",
+      "role": "Risk/Reward",
+      "style": "Regeneration",
+      "board": [
+        "**Health track:** 14 at top (pale/highlighted space) down to 2, then the space for 1 shows a hand (Stop-like) icon instead of a number, then KO. Purple diamonds with dashed yellow borders beside spaces: 12 +1, 11 +1, 10 +1, 9 +2, 8 +2, 7 +2, 6 +3, 5 +3, 4 +3, 3 +4, 2 +4, 1 (hand) +8. Spaces 14 and 13 have no purple diamond.",
+        "**Special:** Greenwood Mask: a black tile with a white mask face sits on the track above space 14 (its start). Cards move it down one space at a time; Max HP is where the Mask is (per card 220 text)."
+      ],
+      "special": [],
+      "setup": [
+        "Arthur's Legacy has its own guide (not in this module). The board and cards are what the module knows: see Board."
+      ],
+      "gameplay": [],
+      "faq": [],
+      "guidePages": [],
+      "image": "images/fighters/green-knight.webp",
+      "back": "images/fighters/green-knight-back.webp"
+    },
+    {
+      "id": "perceval",
+      "name": "Perceval",
+      "title": "The Grail Knight",
+      "set": "arthur",
+      "setLabel": "Arthur's Legacy",
+      "secondary": "Arthur's Legacy · flip the picture for the Draft card",
+      "symbol": "f_perceval",
+      "basePower": 0,
+      "maxHP": 15,
+      "complexity": 2,
+      "complexityText": "●●○○○ complexity",
+      "role": "Card Count",
+      "style": "Aggressive",
+      "board": [
+        "**Health track:** 15 at top (pale/highlighted space) down to 1, then KO. No icons on the track.",
+        "Printed name is PERCEVAL (folder name Percival). Style word printed as \"Agressive\" (sic)."
+      ],
+      "special": [],
+      "setup": [
+        "Arthur's Legacy has its own guide (not in this module). The board and cards are what the module knows: see Board."
+      ],
+      "gameplay": [],
+      "faq": [],
+      "guidePages": [],
+      "image": "images/fighters/perceval.webp",
+      "back": "images/fighters/perceval-back.webp"
+    },
+    {
+      "id": "dragon",
+      "name": "The Dragon",
+      "title": "The Fiery Beast",
+      "set": "arthur",
+      "setLabel": "Arthur's Legacy",
+      "secondary": "Arthur's Legacy · flip the picture for the Draft card",
+      "symbol": "f_dragon",
+      "basePower": 2,
+      "maxHP": 20,
+      "complexity": 1,
+      "complexityText": "●○○○○ complexity",
+      "role": "Tank",
+      "style": "Power Surge",
+      "board": [
+        "**Health track:** 20 at top (pale/highlighted space) down to 1, then KO. No icons on the track.",
+        "**Special:** Scales: a red Scale icon with \"5\" top right next to the Power cube, and an empty shield-shaped outlined space below it (where Scale tokens go)."
+      ],
+      "special": [],
+      "setup": [
+        "Arthur's Legacy has its own guide (not in this module). The board and cards are what the module knows: see Board."
+      ],
+      "gameplay": [],
+      "faq": [],
+      "guidePages": [],
+      "image": "images/fighters/dragon.webp",
+      "back": "images/fighters/dragon-back.webp"
+    }
+  ]
+}

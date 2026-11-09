@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "id": "guide-p2",
+      "name": "Joan · The Wild Bunch",
+      "page": "Page 2",
+      "fighters": [
+        "joan",
+        "wild-bunch"
+      ],
+      "notes": [
+        "Joan: page 2, left column.",
+        "The Wild Bunch: page 2, right column."
+      ],
+      "image": "images/guide/p2.webp"
+    },
+    {
+      "id": "guide-p3",
+      "name": "Bödvar",
+      "page": "Page 3",
+      "fighters": [
+        "bodvar"
+      ],
+      "notes": [
+        "Bödvar: page 3."
+      ],
+      "image": "images/guide/p3.webp"
+    },
+    {
+      "id": "guide-p4",
+      "name": "Shango",
+      "page": "Page 4",
+      "fighters": [
+        "shango"
+      ],
+      "notes": [
+        "Shango: page 4."
+      ],
+      "image": "images/guide/p4.webp"
+    },
+    {
+      "id": "guide-p5",
+      "name": "Maman Brijit · Mephisto",
+      "page": "Page 5",
+      "fighters": [
+        "maman-brijit",
+        "mephisto"
+      ],
+      "notes": [
+        "Maman Brijit: page 5, left column.",
+        "Mephisto: page 5, right column."
+      ],
+      "image": "images/guide/p5.webp"
+    },
+    {
+      "id": "guide-p6",
+      "name": "The Fey Folk",
+      "page": "Page 6",
+      "fighters": [
+        "fey-folk"
+      ],
+      "notes": [
+        "The Fey Folk: pages 6 and 7, left column."
+      ],
+      "image": "images/guide/p6.webp"
+    },
+    {
+      "id": "guide-p7",
+      "name": "The Fey Folk · Mordred",
+      "page": "Page 7",
+      "fighters": [
+        "fey-folk",
+        "mordred"
+      ],
+      "notes": [
+        "The Fey Folk: pages 6 and 7, left column.",
+        "Mordred: page 7, right column."
+      ],
+      "image": "images/guide/p7.webp"
+    },
+    {
+      "id": "guide-p8",
+      "name": "Milady",
+      "page": "Page 8",
+      "fighters": [
+        "milady"
+      ],
+      "notes": [
+        "Milady: pages 8 and 9."
+      ],
+      "image": "images/guide/p8.webp"
+    },
+    {
+      "id": "guide-p9",
+      "name": "Milady",
+      "page": "Page 9",
+      "fighters": [
+        "milady"
+      ],
+      "notes": [
+        "Milady: pages 8 and 9."
+      ],
+      "image": "images/guide/p9.webp"
+    },
+    {
+      "id": "guide-p10",
+      "name": "The Golem",
+      "page": "Page 10",
+      "fighters": [
+        "golem"
+      ],
+      "notes": [
+        "The Golem: pages 10 and 11, left column."
+      ],
+      "image": "images/guide/p10.webp"
+    },
+    {
+      "id": "guide-p11",
+      "name": "The Golem · Wong Fei-Hung",
+      "page": "Page 11",
+      "fighters": [
+        "golem",
+        "wong-fei-hung"
+      ],
+      "notes": [
+        "The Golem: pages 10 and 11, left column.",
+        "Wong Fei-Hung: page 11, right column."
+      ],
+      "image": "images/guide/p11.webp"
+    },
+    {
+      "id": "guide-p12",
+      "name": "Ching Shih",
+      "page": "Page 12",
+      "fighters": [
+        "ching-shih"
+      ],
+      "notes": [
+        "Ching Shih: page 12."
+      ],
+      "image": "images/guide/p12.webp"
+    }
+  ]
+}

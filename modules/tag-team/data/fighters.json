@@ -1,0 +1,502 @@
+{
+  "items": [
+    {
+      "id": "joan",
+      "name": "Joan",
+      "title": "The Divine Shield",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_joan",
+      "basePower": 1,
+      "maxHP": 18,
+      "complexity": 1,
+      "complexityText": "●○○○○ complexity",
+      "role": "Support",
+      "style": "Versatile",
+      "board": [
+        "**Health track:** 18 at top (drawn lighter) down to 1, then KO. No icons on the track.",
+        "**Special:** Divine Voice ring of 4 spaces around a central halo burst: top-left halo (blank), top-right +1 Power, bottom-right halo (blank), bottom-left +1 Power -> Partner; arrows clockwise."
+      ],
+      "special": [
+        "**Special track:** Divine Voice track."
+      ],
+      "setup": [
+        "Place 1 Special marker :special: on the central Halo space of the Divine Voice track."
+      ],
+      "gameplay": [
+        "**Divine Voice:** when Joan gains a Divine Voice :divine_voice:, move the Special marker one space clockwise on the track.",
+        "When the marker lands on the top-right space, gain 1 Power :power:. When it lands on the bottom-left space, your Partner :partner: gains 1 Power."
+      ],
+      "faq": [],
+      "guidePages": [
+        "Fighters' Guide p. 2"
+      ],
+      "image": "images/fighters/joan.webp",
+      "back": "images/fighters/joan-back.webp"
+    },
+    {
+      "id": "wild-bunch",
+      "name": "The Wild Bunch",
+      "title": "The Band of Outlaws",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_wild_bunch",
+      "basePower": 1,
+      "maxHP": 5,
+      "complexity": 5,
+      "complexityText": "●●●●● complexity",
+      "role": "Precise Timing",
+      "style": "Resilient",
+      "board": [
+        "**Health track:** 5 at top (lighter/white space), then 4 spaces each showing a purple/blue raised-hand icon in place of numbers (positions 4,3,2,1), then KO.",
+        "**Top right shows:** Sheriff token with '1', Power cube '1', Power cube '1' with arrow -> Partner (blue figure)."
+      ],
+      "special": [
+        "**Special component:** Sheriff token :sheriff:. This corrupt Sheriff switches sides over the course of the Fight and may influence both teams."
+      ],
+      "setup": [
+        "Place the Sheriff token :sheriff: next to the Wild Bunch's Fighter board."
+      ],
+      "gameplay": [
+        "**Damage and Healing:** every space on the Wild Bunch's Health track is a Stop :stop:, so the Health marker only ever moves 1 space at a time.",
+        "**Healed and losing HP on the same Turn:** if they lose more HP than they Heal, move down 1 space; if they Heal more than they lose, move up 1 space."
+      ],
+      "faq": [],
+      "guidePages": [
+        "Fighters' Guide p. 2"
+      ],
+      "image": "images/fighters/wild-bunch.webp",
+      "back": "images/fighters/wild-bunch-back.webp"
+    },
+    {
+      "id": "bodvar",
+      "name": "Bödvar",
+      "title": "The Bearserker",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Berserker Bear side",
+      "symbol": "f_bodvar",
+      "basePower": 3,
+      "maxHP": 11,
+      "complexity": 2,
+      "complexityText": "●●○○○ complexity",
+      "role": "High Damage",
+      "style": "Transformation",
+      "board": [
+        "**Health track:** 11 at top (lighter tint) down to 1, then KO. The 6 space shows a +1 Power cube instead of the number 6.",
+        "**Special:** Rage track, vertical on the left: a larger red paw space at the bottom, then 6 red paw spaces going up with up-arrows between them (7 paw spaces in total), topped by a Bear portrait disc with a +3 Power cube above it.",
+        "**Other side (Berserker Bear):** 15 at top down to 1, then KO. No icons on the track. Back side has no Power cube, no Rage track and no complexity/role/style strip."
+      ],
+      "special": [
+        "**Special track:** Rage track. Double-sided Fighter board (Bödvar / Berserker Bear). Special cards with a Bödvar half and a Bear half."
+      ],
+      "setup": [
+        "Place the Fighter board with the Bödvar side up (not the Berserker Bear).",
+        "Place a Special marker :special: on the bottom space of the Rage track."
+      ],
+      "gameplay": [
+        "**Special cards:** some cards have two sections. Use only the section matching the face-up side of his Fighter board (Bödvar or Bear).",
+        "**Rage track:** when you play a card that increases Rage :rage:, move the Special marker one space up.",
+        "**Transformation:** when the marker reaches the top space, apply its effect (+3 Power :power:), then flip the board to the Berserker Bear side.",
+        "On the Turn Bödvar Transforms, he ignores ALL HP loss and Healing from all sources.",
+        "Any tokens on Bödvar (Wong Fei-Hung's Concentration token, Shango's Aflame! tokens…) move to the Berserker Bear.",
+        "The Berserker Bear's starting HP equals its Power when the board is flipped: count its Power cubes and put the Health marker on that space. Keep all Power cubes; cubes above 15 don't count for the Health marker.",
+        "**That is the Bear's starting HP, not its maximum:** it can Heal up to 15 HP."
+      ],
+      "faq": [
+        "**Bödvar takes Direct Damage when he plays Spirit Trance: does that trigger the extra Direct Damage?** No, only an Attack triggers it.",
+        "**Bödvar's Partner is Attacked when he plays Spirit Trance: does he still take 2 Direct Damage?** No, only if Bödvar himself is Attacked."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 3"
+      ],
+      "image": "images/fighters/bodvar.webp",
+      "back": "images/fighters/bodvar-back.webp"
+    },
+    {
+      "id": "shango",
+      "name": "Shango",
+      "title": "The Keeper of Fire and Thunder",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_shango",
+      "basePower": 0,
+      "maxHP": 15,
+      "complexity": 5,
+      "complexityText": "●●●●● complexity",
+      "role": "Aggressive",
+      "style": "Escalation",
+      "board": [
+        "**Health track:** 15 at top (lighter/white space) down to 1, then KO. No icons on the track.",
+        "**Special:** No special track. Top right next to the Power cube: an Aflame token printed with the number 5.",
+        "Top right shows Aflame token '5' then purple Power cube '0'."
+      ],
+      "special": [
+        "**Special component:** 5 Aflame! tokens :aflame:."
+      ],
+      "setup": [
+        "Place the 5 Aflame! tokens :aflame: next to Shango's Fighter board."
+      ],
+      "gameplay": [
+        "Aflame! Action: place an Aflame! token on the other player's Active Fighter board. If they have none yet, give them the token and also take back any Aflame! tokens from their Partner's board to Shango's board.",
+        "An Aflame! Action does no Damage on its own and is not an Attack, so it can't be Blocked.",
+        "**Incinerated:** a Fighter with 5 Aflame! tokens on their board is Incinerated and immediately loses the Fight. In a Double KO, an Incinerated Fighter still loses (not a Draw).",
+        "**Being Incinerated is not an HP loss:** Health track effects don't trigger. A Fighter with several Health tracks still loses.",
+        "**Flamepower:** whenever Shango Attacks, the target loses HP equal to Shango's Power plus 1 per Aflame! token on the target's board. Always active, even when his Attack is triggered by his Partner.",
+        "E.G. Shango (1 Power) plays Lightning Strike against Bödvar (2 Aflame! tokens), Mordred and his own Partner Milady: Power 1 against Mordred and Milady, 3 against Bödvar."
+      ],
+      "faq": [
+        "**Shango starts with 0 Power: are his unblocked Attacks still successful though they cause no HP loss?** Yes.",
+        "**Does a Block cancel the entire Lightning Strike Attack?** Yes, for all Fighters."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 4"
+      ],
+      "image": "images/fighters/shango.webp",
+      "back": "images/fighters/shango-back.webp"
+    },
+    {
+      "id": "maman-brijit",
+      "name": "Maman Brijit",
+      "title": "The Immortal Sorceress",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_maman_brijit",
+      "basePower": 2,
+      "maxHP": 16,
+      "complexity": 4,
+      "complexityText": "●●●●○ complexity",
+      "role": "Control",
+      "style": "Immortal",
+      "board": [
+        "**Health track:** 16 at top (drawn lighter) down to 1, then two KO spaces (KO, KO), then a final green space with a +1 Power cube; a curved arrow leads from that +1 Power space back up to space 4."
+      ],
+      "special": [
+        "**Health track icon:** Immortality (2 KO spaces)."
+      ],
+      "setup": [
+        "No special setup."
+      ],
+      "gameplay": [
+        "**Immortality:** Maman Brijit has 2 KO spaces. If her Health marker is on either at the end of the Turn, she is KO'd.",
+        "If her Health marker moves beyond them onto the +1 Power space, she comes back to life: she gains 1 Power :power: and moves her Health marker back to the 4 HP space at the end of the Turn.",
+        "Once her marker reaches the last space of her Health track she loses no further HP. Unassigned HP losses don't carry over once the marker is on the 4 HP space."
+      ],
+      "faq": [
+        "**Chili Pepper Rum is Blocked: does Maman Brijit still take the 1 Direct Damage?** Yes.",
+        "**She plays Eternal Youth but doesn't Heal: does she still gain 2 Power?** No, only if she successfully Heals.",
+        "**Does Eternal Youth cancel only the Heal Action, or all Actions on the Opponent's card?** Only the Heal Action.",
+        "**Joan plays Divine Vision to Heal herself and her Partner: does Eternal Youth steal both Heals?** Maman Brijit takes ALL HP gain: what the Active Fighter should have Healed plus any Healing their Partner should have received."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 5"
+      ],
+      "image": "images/fighters/maman-brijit.webp",
+      "back": "images/fighters/maman-brijit-back.webp"
+    },
+    {
+      "id": "mephisto",
+      "name": "Mephisto",
+      "title": "The Agent of Darkness",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_mephisto",
+      "basePower": 1,
+      "maxHP": 13,
+      "complexity": 3,
+      "complexityText": "●●●○○ complexity",
+      "role": "Aggressive",
+      "style": "Self-Sufficient",
+      "board": [
+        "**Health track:** 13 at top (drawn lighter) down to 1, then KO. Space 8 shows no number, only the flip Serpent Token icon.",
+        "**Top right, left of the Power cube:** a Serpent Token showing the White Serpent side with a '1' on it."
+      ],
+      "special": [
+        "**Special component:** Serpent token :white_serpent: :black_serpent: (double-sided)."
+      ],
+      "setup": [
+        "Flip the Serpent token in the air and place it, with that side showing, next to Mephisto's board."
+      ],
+      "gameplay": [
+        "**Special icon:** whenever Mephisto's Health marker lands on or passes through the Serpent space, immediately flip the Serpent token to its other side, without applying either effect.",
+        "Several cards rely on the Serpent token and change its side; the side showing decides which effects trigger."
+      ],
+      "faq": [
+        "**Do I choose which side of the Serpent token I use?** No, use the side showing when you play the card.",
+        "**If I flip the token during my Turn, do I activate that side's effect too?** No.",
+        "**Is Fury of the Damned affected by Stops, and does it trigger Health track icons?** It is Direct Damage, so yes to both.",
+        "**Mephisto is Incinerated on the Turn he plays Drag You to Hell: does he still win?** Yes.",
+        "**Mephisto's Partner is KO'd on the Turn he plays Drag You to Hell: does he still win?** Yes! If you lose the Fight in any way, you win!"
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 5"
+      ],
+      "image": "images/fighters/mephisto.webp",
+      "back": "images/fighters/mephisto-back.webp"
+    },
+    {
+      "id": "fey-folk",
+      "name": "The Fey Folk",
+      "title": "The People of the Forest",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_fey_folk",
+      "basePower": 0,
+      "maxHP": 5,
+      "complexity": 4,
+      "complexityText": "●●●●○ complexity",
+      "role": "Support",
+      "style": "Elusive",
+      "board": [
+        "**Health track:** Three separate tracks, one per character (portrait above each). Fairy (orange-haired): 3 (lighter top space) with +1 Power -> Partner icon above it, 2, 1, then a dark Spirit space '+1'. Redcap: 4 (lighter top) with +1 Power -> Partner icon above it, 3, 2, 1, then dark Spirit space '+1'. Elf lady: 5 (lighter top) with +1 Power icon above it, 4, 3, 2, 1, then dark Spirit space '+1'. No KO spaces on the tracks.",
+        "**Special:** Spirit track on the left: 4 Spirit (ghost) discs numbered 1 (bottom) to 4 (top), with up-pointing arrows between them.",
+        "maxHP given as the highest space (5, Elf lady); the three tracks are 3/4/5. Top right Power cube 0."
+      ],
+      "special": [
+        "**Special track:** Spirit track. Three Health tracks, one per Fey Folk Character."
+      ],
+      "setup": [
+        "Place a Special marker :special: on the bottom space of the Spirit track.",
+        "Place a Health marker on the Portrait space of each of the 3 Fey Folk Characters.",
+        "**Choose a Character to play first:** put their Health marker on the Start space of their Health track and apply that space's effect (gain 1 Power, or give 1 Power to your Partner)."
+      ],
+      "gameplay": [
+        "**Health tracks:** only the Character whose Health marker is on their Health track can lose HP or be Healed. Each Start-space icon is a normal Health track icon and can trigger many times.",
+        "**Spirits :spirit::** the tracks have no KO space. When a Character loses all their HP, the marker moves onto the Spirit space: that Character is now a Spirit and can no longer be Healed. The Turn continues as normal.",
+        "At the end of a Turn where a Character became a Spirit, before the next card: advance the Special marker one space on the Spirit track; choose the next Character; put their Health marker on their Start space and apply its effect.",
+        "**Special loss:** the Fey Folk are not KO'd when all become Spirits. They are KO'd only if they are all Spirits (marker on the top space of the Spirit track) when All Legends Must Pass is revealed.",
+        "**Summoning cards:** when flipped, the new Action completely replaces the old one, applies from the next time the card is played, and the card stays flipped for the rest of the Fight."
+      ],
+      "faq": [
+        "**Does the starting Spirit count for cards like Spirit Storm?** Yes: the Fey Folk begin with 1 Spirit; the first Character to fall makes 2, and so on.",
+        "**Does leftover HP loss carry over to the next Character?** No: the new Character is chosen at the end of the Turn. A doubled Attack from the Golem's Reanimation can't touch a second Character that Turn either.",
+        "**Can the Fey Folk still act when all are Spirits?** Yes, they perform their card Actions but can't Heal or lose HP.",
+        "**The last Character becomes a Spirit on the Turn All Legends Must Pass is played: KO?** No. They must all be Spirits at the start of the Turn the card is played.",
+        "**All Legends Must Pass is cancelled by Maman Brijit's Black Rooster while all are Spirits: KO?** No, the card was cancelled. They survive another Turn!",
+        "**All Legends Must Pass is removed from the Fight by Wong Fei-Hung's Crippling Touch: are the Fey Folk invincible?** Yes!",
+        "**A Character becomes a Spirit on the Turn I play Spirit Storm or Fairy Ring: does it count?** No, those cards count Spirits at the start of the Turn."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 6",
+        "Fighters' Guide p. 7"
+      ],
+      "image": "images/fighters/fey-folk.webp",
+      "back": "images/fighters/fey-folk-back.webp"
+    },
+    {
+      "id": "mordred",
+      "name": "Mordred",
+      "title": "The Black Knight",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_mordred",
+      "basePower": 0,
+      "maxHP": 19,
+      "complexity": 2,
+      "complexityText": "●●○○○ complexity",
+      "role": "Power Build",
+      "style": "Riposte",
+      "board": [
+        "**Health track:** 19 at top (drawn lighter) down to 1, then KO. No icons on the track."
+      ],
+      "special": [
+        "No special setup or components."
+      ],
+      "setup": [
+        "No special setup."
+      ],
+      "gameplay": [],
+      "faq": [
+        "**Mordred plays Hidden Dagger and his Opponent plays a Block: does he still Attack?** Yes. His Attack is Blocked, which triggers the Block's Bonus Action.",
+        "**Is Execution interrupted by Stops on the Health track?** Yes, it is Direct Damage, so it also triggers Health track icons."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 7"
+      ],
+      "image": "images/fighters/mordred.webp",
+      "back": "images/fighters/mordred-back.webp"
+    },
+    {
+      "id": "milady",
+      "name": "Milady",
+      "title": "The Cloak and Dagger",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_milady",
+      "basePower": 1,
+      "maxHP": 16,
+      "complexity": 2,
+      "complexityText": "●●○○○ complexity",
+      "role": "Unpredictable",
+      "style": "Riposte",
+      "board": [
+        "**Health track:** 16 at top (drawn lighter) down to 1, then KO. Spaces 12, 8 and 2 show no number, only the Unleash Scheme icon; space 1 shows no number, only a Stop icon (blue hand).",
+        "**Top right, left of the Power cube:** a Scheme token with '11' on it."
+      ],
+      "special": [
+        "**Special component:** 11 Scheme tokens :scheme:."
+      ],
+      "setup": [
+        "Shuffle the 11 Scheme tokens face down and put them in a pile next to Milady's Fighter board."
+      ],
+      "gameplay": [
+        "**Planting a Scheme:** put the top token of the Scheme pile face down above Milady's Fighter board. With no tokens left, she can no longer Plant Schemes.",
+        "**Unleashing a Scheme:** by card Actions, or when Milady's Health marker lands on or passes through a Scheme space on her Health track. Flip a random Planted Scheme face up, apply its effect, then remove it from play for the rest of the Fight.",
+        "Schemes Unleashed by a card Action (Checkmate, So Predictable, With a Stab and a Smile) count as that card's Action: performed at the same time as the Opponent's card.",
+        "**Health track icons:** Milady's Health track Schemes are activated after all card Actions and effects, in a mini-phase. Health markers on Stops can be moved again by Schemes.",
+        "**Several Schemes on one Turn:** flip all of them first (including Schemes unleashed by Schemes), perform all Attacks, Direct Damage, Healing and Power gains, then apply Poison last.",
+        "**Poison:** your Opponent takes Direct Damage equal to half their current HP, rounded down (11 HP → 5). A Fighter can't be KO'd by Poison. Each Poison applies to the new HP.",
+        "**Scheme tokens:** Unleash a Scheme and Attack · Attack both Opponents · Heal Partner 6 HP · ALL Fighters take 1 Direct Damage · Gain 2 Power · Your Partner gains 2 Power · Unleash a Scheme and your Partner gains 1 Power · Gain 1 Power and your Partner gains 1 Power · Poison.",
+        "E.G. Milady (Power 2) plays With a Stab and a Smile while the Golem plays Fist of Clay. Being Attacked, she unleashes a Scheme: Attack both Opponents. Her Opponent takes Power 4 (2 card + 2 Scheme), their Partner Power 2."
+      ],
+      "faq": [
+        "**Milady takes Direct Damage when she plays With a Stab and a Smile: does she Unleash a Scheme?** No, only if she is Attacked.",
+        "**Milady's Partner is Attacked when she plays With a Stab and a Smile: does she Unleash?** No, only if she herself is Attacked.",
+        "**Plant a Scheme with no Schemes left: do discarded Schemes come back?** No. Ignore the Action; Unleashed Schemes are out of the game."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 8",
+        "Fighters' Guide p. 9"
+      ],
+      "image": "images/fighters/milady.webp",
+      "back": "images/fighters/milady-back.webp"
+    },
+    {
+      "id": "golem",
+      "name": "The Golem",
+      "title": "The Colossal Protector",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_golem",
+      "basePower": 1,
+      "maxHP": 25,
+      "complexity": 1,
+      "complexityText": "●○○○○ complexity",
+      "role": "Protector",
+      "style": "Tank",
+      "board": [
+        "**Health track:** 25 at top down to 1, then KO. Spaces 20, 15 and 10 show +1 Power :power: instead of a number.",
+        "**Special:** Top right: the Golem's Presence token (×1) next to the Power cube.",
+        "Draft card big name reads 'THE GOLEM'."
+      ],
+      "special": [
+        "**Special component:** Golem's Presence token :golem_token:."
+      ],
+      "setup": [
+        "Place the Golem's Presence token next to the Golem's Fighter board."
+      ],
+      "gameplay": [
+        "If the Golem's Partner has the Golem's Presence token and is successfully Attacked (not Blocked), they lose no HP and the Golem takes the token back.",
+        "The token only protects from Attacks :attack:, not from Direct Damage :damage: or any other HP loss.",
+        "When giving the token to your Partner, put it on their Health track on the space just after the Health marker, so you won't forget it.",
+        "**Reanimation:** the next card is activated twice. The second activation is done as though a new Turn were starting for that Fighter (not for their Opponent), against the new state of that Fighter and their Opponents. Tokens assigned during the first activation count.",
+        "**A reactivated Attack is 2 separate Attacks:** if a Stop interrupted the first, the second moves the marker again. If the Opponent Blocked, both are Blocked, but the Block's Bonus Action applies once.",
+        "A reactivated Block that succeeded applies its Bonus Action again. A reactivated card that takes something from another Fighter (Eternal Youth…) takes it twice. A card that changed state (Fey Folk Summoning) uses its new state. Power gained in the first activation counts in the second.",
+        "**Reanimation and Crippling Touch:** if Crippling Touch removes Reanimation, it still doubles the next card. If it removes the doubled card, that card is still activated twice before removal. Reanimation does nothing to the card after the one removed. Crippling Touch can't be doubled (it is destroyed after use)."
+      ],
+      "faq": [
+        "**Does the token protect the Golem when the Golem has it?** No, only the Golem's Partner.",
+        "**Is an Attack that removes the token Blocked or successful?** Successful: no HP lost, but not Blocked.",
+        "**Shango plays Breath of Fire on a Fighter with the token: does the Aflame! token still go on?** Yes, tokens that come with a successful Attack are still assigned.",
+        "**Protect the Innocent is played on the Turn the Golem's Partner is Attacked: does the token protect?** No. It is assigned after the HP loss and works from the start of the next Turn.",
+        "E.G. The Golem reactivates Protect the Innocent: the first activation gave the token to its Partner, so the second activation Attacks its Opponent."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 10",
+        "Fighters' Guide p. 11"
+      ],
+      "image": "images/fighters/golem.webp",
+      "back": "images/fighters/golem-back.webp"
+    },
+    {
+      "id": "wong-fei-hung",
+      "name": "Wong Fei-Hung",
+      "title": "The Old Master",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_wong_fei_hung",
+      "basePower": 2,
+      "maxHP": 17,
+      "complexity": 4,
+      "complexityText": "●●●●○ complexity",
+      "role": "Power Manipulation",
+      "style": "Control",
+      "board": [
+        "**Health track:** 17 at top (lighter/white space) down to 1, then KO. No icons on the track.",
+        "**Special:** No special track. Top right next to the Power cube: a Concentration token printed with the number 2.",
+        "Top right shows Concentration token '2' then purple Power cube '2'."
+      ],
+      "special": [
+        "**Special component:** 2 Concentration tokens :concentration:."
+      ],
+      "setup": [
+        "Place the 2 Concentration tokens next to Wong Fei-Hung's board."
+      ],
+      "gameplay": [
+        "A Fighter with a Concentration token can be targeted by Wong Fei-Hung's \"…The Harder They Fall\"."
+      ],
+      "faq": [
+        "**His Attack with …The Harder They Fall is Blocked: does he still take back his token?** Yes.",
+        "**His Opponent has fewer Power cubes than him: does he still Attack with the lower Power with …The Harder They Fall?** Yes, even though it is less than his own.",
+        "**He plays …The Harder They Fall and Maman Brijit changes his target with You Are Mine: whose Power counts?** Still Maman Brijit's, his original target.",
+        "**His Partner has fewer Power cubes than him: does Ging Balance still change his Power to that amount?** Yes."
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 11"
+      ],
+      "image": "images/fighters/wong-fei-hung.webp",
+      "back": "images/fighters/wong-fei-hung-back.webp"
+    },
+    {
+      "id": "ching-shih",
+      "name": "Ching Shih",
+      "title": "the Pirate Queen",
+      "set": "base",
+      "setLabel": "Base game",
+      "secondary": "Base game · flip the picture for the Fighters' Guide page",
+      "symbol": "f_ching_shih",
+      "basePower": 2,
+      "maxHP": 14,
+      "complexity": 3,
+      "complexityText": "●●●○○ complexity",
+      "role": "Escalation",
+      "style": "Versatile",
+      "board": [
+        "**Health track:** 14 at top (lighter tint) down to 1, then KO. No icons on the track.",
+        "**Special:** Ship track (red circles on a gold path) at lower left: a red octagon with a junk ship icon (0 / start) bottom left, then 1-4 rightwards, up to 5, 6-9 leftwards, up to 10, 11-14 rightwards, up to 15, 16-19 leftwards, up to 20 (set slightly apart above 19). Spaces 7, 15 and 20 have a thicker gold double ring (the card thresholds 0-7 / 8-15 / 20)."
+      ],
+      "special": [
+        "**Special track:** Fleet track."
+      ],
+      "setup": [
+        "Place 1 Special marker :special: on the Ship space of the Fleet track."
+      ],
+      "gameplay": [
+        "When Ching Shih gains Ships :ship:, advance the Special marker that many spaces on the Fleet track. Ships gained after 20 are ignored.",
+        "The number of Ships on the Fleet track affects some of her cards."
+      ],
+      "faq": [
+        "**Terror of the Seas, 20 Ships effect: does it trigger Health track icons?** Yes. It is Direct Damage, so it is also unblockable.",
+        "**A Fighter with several Health tracks (Fey Folk): are all reduced to 1?** No, only the active one.",
+        "Maman Brijit plays Chili Pepper Rum on the Turn Ching Shih plays the 20 Ships effect: Maman Brijit drops to 1 HP, Attacks Ching Shih, and does not take her 1 Direct Damage.",
+        "Milady Unleashes the 1-Direct-Damage-to-all Scheme on the Turn she is reduced to 1 HP by Terror of the Seas: Milady and her Partner ignore it; Ching Shih and her Partner take 1 each. A Healing Scheme is ignored in this situation.",
+        "**Ching Shih plays Terror of the Seas with 16–19 Ships:** nothing happens. She is getting ready for her massive assault at 20!"
+      ],
+      "guidePages": [
+        "Fighters' Guide p. 12"
+      ],
+      "image": "images/fighters/ching-shih.webp",
+      "back": "images/fighters/ching-shih-back.webp"
+    }
+  ]
+}

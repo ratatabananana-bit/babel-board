@@ -684,7 +684,8 @@ List<Widget> _detailLines(BuildContext context, Item item, CollectionSpec spec, 
     for (final v in resolvePath(item.data, first.path))
       Padding(
         padding: const EdgeInsets.only(bottom: 4),
-        child: Text(
+        // 3.4.0: inline `:symbol:` and `*italics*` draw here as on the sheet.
+        child: SymbolText(
           '$v',
           style: TextStyle(fontSize: size, height: 1.35, color: p.text),
         ),

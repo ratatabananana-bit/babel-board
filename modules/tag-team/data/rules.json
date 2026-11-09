@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "id": "rules-p1",
+      "name": "Cover",
+      "page": "Page 1",
+      "image": "images/rules/p1.webp"
+    },
+    {
+      "id": "rules-p2",
+      "name": "What kind of game · Overview · Contents",
+      "page": "Page 2",
+      "image": "images/rules/p2.webp"
+    },
+    {
+      "id": "rules-p3",
+      "name": "Pick your Fighters: team building",
+      "page": "Page 3",
+      "image": "images/rules/p3.webp"
+    },
+    {
+      "id": "rules-p4",
+      "name": "Setup 1 to 6",
+      "page": "Page 4",
+      "image": "images/rules/p4.webp"
+    },
+    {
+      "id": "rules-p5",
+      "name": "Setup 7 to 9: Fight deck, Build deck",
+      "page": "Page 5",
+      "image": "images/rules/p5.webp"
+    },
+    {
+      "id": "rules-p6",
+      "name": "Anatomy of a Fight card · Gameplay",
+      "page": "Page 6",
+      "image": "images/rules/p6.webp"
+    },
+    {
+      "id": "rules-p7",
+      "name": "Turns",
+      "page": "Page 7",
+      "image": "images/rules/p7.webp"
+    },
+    {
+      "id": "rules-p8",
+      "name": "Build! step",
+      "page": "Page 8",
+      "image": "images/rules/p8.webp"
+    },
+    {
+      "id": "rules-p9",
+      "name": "Instant Bonus · End of game",
+      "page": "Page 9",
+      "image": "images/rules/p9.webp"
+    },
+    {
+      "id": "rules-p10",
+      "name": "Active Fighter and Partner",
+      "page": "Page 10",
+      "image": "images/rules/p10.webp"
+    },
+    {
+      "id": "rules-p11",
+      "name": "Health and Power",
+      "page": "Page 11",
+      "image": "images/rules/p11.webp"
+    },
+    {
+      "id": "rules-p12",
+      "name": "Actions: Attack, Block, Heal",
+      "page": "Page 12",
+      "image": "images/rules/p12.webp"
+    },
+    {
+      "id": "rules-p13",
+      "name": "Direct Damage · Partner icons · Power gain/loss",
+      "page": "Page 13",
+      "image": "images/rules/p13.webp"
+    },
+    {
+      "id": "rules-p14",
+      "name": "Transfer · Cancel · Success · Health track icons",
+      "page": "Page 14",
+      "image": "images/rules/p14.webp"
+    },
+    {
+      "id": "rules-p15",
+      "name": "Stop · Keywords · Golden rule",
+      "page": "Page 15",
+      "image": "images/rules/p15.webp"
+    },
+    {
+      "id": "rules-p16",
+      "name": "Resetting your decks · Credits",
+      "page": "Page 16",
+      "image": "images/rules/p16.webp"
+    }
+  ]
+}

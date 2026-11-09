@@ -1,0 +1,862 @@
+{
+  "format": 1,
+  "id": "tag-team",
+  "name": "Tag Team",
+  "version": "1.0.0",
+  "minAppVersion": "3.4.0",
+  "icon": "images/icon.webp",
+  "players": "2",
+  "source": "Tag Team Fight Rules and Fighters' Guide (Le Scorpion Masqué, EN 22 Apr 2026). Card text read from the English card pictures of the Board Game Arena adaptation (asset pull 2026-11-09). Personal use only.",
+  "collections": {
+    "fighters": {
+      "items": "data/fighters.json",
+      "titleField": "name",
+      "subtitleField": "title",
+      "imageShape": "card",
+      "cardAspect": 0.4887,
+      "backImageField": "back",
+      "sheet": {
+        "chips": [
+          {
+            "symbol": "power#{basePower}",
+            "text": "Base Power"
+          },
+          {
+            "symbol": "hp#{maxHP}",
+            "text": "Max HP"
+          },
+          {
+            "text": "{complexityText}"
+          },
+          {
+            "text": "{role}"
+          },
+          {
+            "text": "{style}"
+          }
+        ],
+        "secondary": "{secondary}",
+        "sections": [
+          {
+            "label": "Special",
+            "path": "special"
+          },
+          {
+            "label": "Setup",
+            "path": "setup"
+          },
+          {
+            "label": "Board",
+            "path": "board"
+          }
+        ],
+        "details": {
+          "hint": "Guide",
+          "sections": [
+            {
+              "label": "Gameplay",
+              "path": "gameplay"
+            },
+            {
+              "label": "FAQ",
+              "path": "faq"
+            },
+            {
+              "label": "In the Fighters' Guide",
+              "path": "guidePages"
+            }
+          ]
+        },
+        "zones": [
+          "team",
+          "rivals"
+        ],
+        "swipe": {
+          "left": "team",
+          "right": "rivals"
+        }
+      }
+    },
+    "cards": {
+      "items": "data/cards.json",
+      "titleField": "name",
+      "subtitleField": "fighterName",
+      "imageShape": "card",
+      "cardAspect": 0.6477,
+      "backImageField": "back",
+      "sheet": {
+        "chips": [
+          {
+            "symbol": "{fighterSymbol}",
+            "text": "{fighterName}"
+          },
+          {
+            "text": "{copyLabel}"
+          }
+        ],
+        "effects": {
+          "path": "effects",
+          "typeLabels": {
+            "bonus": "Instant Bonus",
+            "f_joan": "Joan",
+            "f_wild_bunch": "The Wild Bunch",
+            "f_bodvar": "Bödvar",
+            "f_shango": "Shango",
+            "f_maman_brijit": "Maman Brijit",
+            "f_mephisto": "Mephisto",
+            "f_fey_folk": "The Fey Folk",
+            "f_mordred": "Mordred",
+            "f_milady": "Milady",
+            "f_golem": "The Golem",
+            "f_wong_fei_hung": "Wong Fei-Hung",
+            "f_ching_shih": "Ching Shih"
+          },
+          "typeSymbols": {
+            "f_joan": "f_joan",
+            "f_wild_bunch": "f_wild_bunch",
+            "f_bodvar": "f_bodvar",
+            "f_shango": "f_shango",
+            "f_maman_brijit": "f_maman_brijit",
+            "f_mephisto": "f_mephisto",
+            "f_fey_folk": "f_fey_folk",
+            "f_mordred": "f_mordred",
+            "f_milady": "f_milady",
+            "f_golem": "f_golem",
+            "f_wong_fei_hung": "f_wong_fei_hung",
+            "f_ching_shih": "f_ching_shih"
+          },
+          "typeHelp": {
+            "bonus": "When you add this card to your Fight deck: after both players added theirs, announce it and apply it."
+          }
+        },
+        "details": {
+          "hint": "Rulings",
+          "sections": [
+            {
+              "label": "Rulings",
+              "path": "rulings"
+            }
+          ]
+        }
+      }
+    },
+    "pieces": {
+      "items": "data/pieces.json",
+      "titleField": "name",
+      "imageShape": "square",
+      "backImageField": "back",
+      "sheet": {
+        "sections": [
+          {
+            "label": "Use",
+            "path": "text"
+          }
+        ]
+      }
+    },
+    "guide": {
+      "items": "data/guide.json",
+      "titleField": "name",
+      "subtitleField": "page",
+      "imageShape": "card",
+      "cardAspect": 0.6997,
+      "sheet": {
+        "sections": [
+          {
+            "label": "On this page",
+            "path": "notes"
+          }
+        ]
+      }
+    },
+    "rules": {
+      "items": "data/rules.json",
+      "titleField": "name",
+      "subtitleField": "page",
+      "imageShape": "card",
+      "cardAspect": 0.6997,
+      "sheet": {}
+    }
+  },
+  "symbols": {
+    "attack": "images/symbols/attack.webp",
+    "block": "images/symbols/block.webp",
+    "damage": "images/symbols/damage.webp",
+    "heal": "images/symbols/heal.webp",
+    "hp": "images/symbols/hp.webp",
+    "stop": "images/symbols/stop.webp",
+    "success": "images/symbols/success.webp",
+    "power": "images/symbols/power.webp",
+    "health": "images/symbols/health.webp",
+    "special": "images/symbols/special.webp",
+    "aflame": "images/symbols/aflame.webp",
+    "concentration": "images/symbols/concentration.webp",
+    "golem_token": "images/symbols/golem_token.webp",
+    "sheriff": "images/symbols/sheriff.webp",
+    "white_serpent": "images/symbols/white_serpent.webp",
+    "black_serpent": "images/symbols/black_serpent.webp",
+    "scheme": "images/symbols/scheme.webp",
+    "spirit": "images/symbols/spirit.webp",
+    "partner": "images/symbols/partner.webp",
+    "opp_partner": "images/symbols/opp_partner.webp",
+    "cancel": "images/symbols/cancel.webp",
+    "bodvar": "images/symbols/bodvar.webp",
+    "bear": "images/symbols/bear.webp",
+    "rage": "images/symbols/rage.webp",
+    "ship": "images/symbols/ship.webp",
+    "divine_voice": "images/symbols/divine_voice.webp",
+    "f_joan": "images/avatars/joan.webp",
+    "f_wild_bunch": "images/avatars/wild-bunch.webp",
+    "f_bodvar": "images/avatars/bodvar.webp",
+    "f_shango": "images/avatars/shango.webp",
+    "f_maman_brijit": "images/avatars/maman-brijit.webp",
+    "f_mephisto": "images/avatars/mephisto.webp",
+    "f_fey_folk": "images/avatars/fey-folk.webp",
+    "f_mordred": "images/avatars/mordred.webp",
+    "f_milady": "images/avatars/milady.webp",
+    "f_golem": "images/avatars/golem.webp",
+    "f_wong_fei_hung": "images/avatars/wong-fei-hung.webp",
+    "f_ching_shih": "images/avatars/ching-shih.webp"
+  },
+  "zones": [
+    {
+      "id": "team",
+      "label": "My team",
+      "phrase": "my team",
+      "icon": "star",
+      "accent": "mint",
+      "hint": "Your 2 Fighters",
+      "band": "Mine"
+    },
+    {
+      "id": "rivals",
+      "label": "Their team",
+      "phrase": "their team",
+      "icon": "flag",
+      "accent": "amber",
+      "hint": "Their 2 Fighters",
+      "band": "Theirs"
+    }
+  ],
+  "tabs": [
+    {
+      "id": "fighters",
+      "label": "Fighters",
+      "icon": "star",
+      "block": {
+        "type": "gallery",
+        "collection": "fighters",
+        "search": [
+          "name",
+          "title",
+          "role",
+          "style",
+          "special",
+          "gameplay",
+          "board"
+        ],
+        "tileName": false,
+        "noun": "fighters",
+        "tileSubtitle": "{role}",
+        "searchHint": "Search name, role or rule"
+      }
+    },
+    {
+      "id": "mine",
+      "label": "My cards",
+      "icon": "hand",
+      "block": {
+        "type": "gallery",
+        "collection": "cards",
+        "search": [
+          "name",
+          "fighterName",
+          "text",
+          "bonus"
+        ],
+        "tileName": false,
+        "noun": "cards",
+        "tileSubtitle": "{copyLabel}",
+        "searchHint": "Search card name or text",
+        "filter": {
+          "where": [
+            {
+              "path": "fighter",
+              "inZone": "team"
+            }
+          ]
+        },
+        "emptyText": "Your Fighters' cards show here.\nIn Fighters, swipe left on each of your 2 Fighters (or open one and tap My team).",
+        "sections": {
+          "path": "fighterName",
+          "label": "{value}"
+        },
+        "filters": [
+          {
+            "path": "actions",
+            "label": "Action",
+            "position": "bottom",
+            "allLabel": "All actions",
+            "options": [
+              {
+                "value": "attack",
+                "label": "Attack",
+                "symbol": "attack"
+              },
+              {
+                "value": "block",
+                "label": "Block",
+                "symbol": "block"
+              },
+              {
+                "value": "heal",
+                "label": "Heal",
+                "symbol": "heal"
+              },
+              {
+                "value": "power",
+                "label": "Power",
+                "symbol": "power"
+              },
+              {
+                "value": "damage",
+                "label": "Direct Damage",
+                "symbol": "damage"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "theirs",
+      "label": "Their cards",
+      "icon": "table",
+      "block": {
+        "type": "gallery",
+        "collection": "cards",
+        "search": [
+          "name",
+          "fighterName",
+          "text",
+          "bonus"
+        ],
+        "tileName": false,
+        "noun": "cards",
+        "tileSubtitle": "{copyLabel}",
+        "searchHint": "Search card name or text",
+        "filter": {
+          "where": [
+            {
+              "path": "fighter",
+              "inZone": "rivals"
+            }
+          ]
+        },
+        "emptyText": "Their Fighters' cards show here.\nIn Fighters, swipe right on each of their 2 Fighters (or open one and tap Their team).",
+        "sections": {
+          "path": "fighterName",
+          "label": "{value}"
+        },
+        "filters": [
+          {
+            "path": "actions",
+            "label": "Action",
+            "position": "bottom",
+            "allLabel": "All actions",
+            "options": [
+              {
+                "value": "attack",
+                "label": "Attack",
+                "symbol": "attack"
+              },
+              {
+                "value": "block",
+                "label": "Block",
+                "symbol": "block"
+              },
+              {
+                "value": "heal",
+                "label": "Heal",
+                "symbol": "heal"
+              },
+              {
+                "value": "power",
+                "label": "Power",
+                "symbol": "power"
+              },
+              {
+                "value": "damage",
+                "label": "Direct Damage",
+                "symbol": "damage"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rules",
+      "label": "Rules",
+      "icon": "book",
+      "block": {
+        "type": "hub",
+        "title": "Rules",
+        "children": [
+          {
+            "type": "entry",
+            "label": "Round guide",
+            "icon": "flag",
+            "summary": "Setup, Fight! and Build! as a checklist",
+            "block": {
+              "type": "flow",
+              "id": "round",
+              "title": "Round",
+              "cyclic": true,
+              "reminders": [
+                "All Actions are simultaneous and mandatory.",
+                "Attack Power = Power cubes at the START of the Turn.",
+                "Block negates Attacks, not Direct Damage. Its Bonus Action happens once per Turn.",
+                "Direct Damage + Attack add up; Healing is subtracted.",
+                "Stops halt any Health marker movement, up or down.",
+                "Health and Special track icons trigger after all card Actions.",
+                "KO is checked at the end of the Turn. Opposing KOs on the same Turn = Draw.",
+                "Never shuffle or reorder your Fight deck."
+              ],
+              "newGameText": "Clears both teams and both Fight decks and goes back to Fight!.",
+              "setup": {
+                "id": "setup",
+                "title": "Setup",
+                "summary": "Before the first Round.",
+                "listTitle": "Setup",
+                "how": [
+                  "**First game:** Joan + Ching Shih against Bödvar + Wong Fei-Hung. Base Power: 1 for Joan, 2 for Ching Shih, 2 for Wong Fei-Hung, 3 for Bödvar."
+                ],
+                "checklist": [
+                  {
+                    "id": "setup.app",
+                    "text": "New game in the app",
+                    "sub": "Clears teams and Fight decks",
+                    "action": {
+                      "type": "newGame"
+                    }
+                  },
+                  {
+                    "id": "setup.team",
+                    "text": "Pick your team (draft or choose)",
+                    "sub": "In the app: swipe left on your 2 Fighters, right on theirs"
+                  },
+                  {
+                    "id": "setup.seats",
+                    "text": "Sit on opposite sides of the table"
+                  },
+                  {
+                    "id": "setup.boards",
+                    "text": "Your 2 Fighter boards in front of you",
+                    "sub": "Bödvar: Bödvar side up, not the Berserker Bear"
+                  },
+                  {
+                    "id": "setup.health",
+                    "text": "Health marker :health: on each Start space",
+                    "sub": "The top space of each Health track"
+                  },
+                  {
+                    "id": "setup.power",
+                    "text": "Base Power cubes :power: in each Power Supply",
+                    "sub": "The number on the board's purple cube, above the board"
+                  },
+                  {
+                    "id": "setup.special",
+                    "text": "Special markers and tokens",
+                    "sub": "See each Fighter's Setup in the Fighters tab"
+                  },
+                  {
+                    "id": "setup.start",
+                    "text": "Take out both Starting cards ★",
+                    "sub": "One per Fighter; the star card"
+                  },
+                  {
+                    "id": "setup.fight",
+                    "text": "Fight deck: the 2 Starting cards, first one on top",
+                    "sub": "Face down above your boards. In the app: add both to My deck in that order"
+                  },
+                  {
+                    "id": "setup.build",
+                    "text": "Build deck: shuffle the other 18 cards",
+                    "sub": "Face down beside your boards"
+                  },
+                  {
+                    "id": "setup.read",
+                    "text": "Read your Fighters' Gameplay rules"
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "type": "step",
+                  "id": "fight",
+                  "title": "Fight!",
+                  "summary": "Reveal your Fight deck one card at a time, both players at once.",
+                  "listTitle": "Each Turn",
+                  "how": [
+                    "Flip the top card of your Fight deck at the same time. Its Fighter is your Active Fighter; the other is their Partner.",
+                    "Perform both cards' Actions at the same time, then the Health and Special track icons.",
+                    "Played cards stack on top of each other. Repeat until your Fight deck is empty.",
+                    "**A Fighter on the KO space at the end of a Turn is KO'd:** the game ends."
+                  ],
+                  "checklist": [
+                    {
+                      "id": "fight.reveal",
+                      "text": "Both flip the top card of the Fight deck"
+                    },
+                    {
+                      "id": "fight.resolve",
+                      "text": "Perform both cards' Actions at once",
+                      "sub": "Power = cubes at the start of the Turn"
+                    },
+                    {
+                      "id": "fight.icons",
+                      "text": "Then Health and Special track icons"
+                    },
+                    {
+                      "id": "fight.ko",
+                      "text": "Check for KO at the end of the Turn",
+                      "sub": "KO = game over; both teams KO'd = Draw"
+                    },
+                    {
+                      "id": "fight.log",
+                      "text": "Log their card in Their deck",
+                      "sub": "Their order repeats every Round, plus 1 new card"
+                    },
+                    {
+                      "id": "fight.repeat",
+                      "text": "Repeat until your Fight deck is empty",
+                      "sub": "Do not shuffle it"
+                    }
+                  ]
+                },
+                {
+                  "type": "step",
+                  "id": "build",
+                  "title": "Build!",
+                  "summary": "Draw 3 cards, add 1 to your Fight deck, put 2 back at the bottom.",
+                  "listTitle": "Build",
+                  "nextLabel": "Next Round",
+                  "how": [
+                    "Add the card on top, at the bottom or between two cards, never changing the order of the others.",
+                    "**Instant Bonus cards:** after both players added their card, announce the bonus and apply it.",
+                    "**Can't draw 3 cards:** the Fight is a Draw."
+                  ],
+                  "checklist": [
+                    {
+                      "id": "build.draw",
+                      "text": "Draw the top 3 cards of your Build deck",
+                      "sub": "Cards › My team's cards to read them"
+                    },
+                    {
+                      "id": "build.add",
+                      "text": "Secretly add 1 to your Fight deck",
+                      "sub": "Top, bottom or between two cards"
+                    },
+                    {
+                      "id": "build.app",
+                      "text": "Add it to My deck in the app",
+                      "sub": "Then drag it to the same place"
+                    },
+                    {
+                      "id": "build.bonus",
+                      "text": "Announce and apply Instant Bonuses",
+                      "sub": "Not which card, nor where"
+                    },
+                    {
+                      "id": "build.discard",
+                      "text": "Other 2 cards to the bottom of the Build deck",
+                      "sub": "In any order"
+                    },
+                    {
+                      "id": "build.ready",
+                      "text": "Fight deck in front of your Fighters"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Fighters' Guide",
+            "image": "images/guide-cover.webp",
+            "summary": "The guide's 11 pages: special rules and FAQ per Fighter. Tap a page, swipe for the next, pinch to zoom",
+            "block": {
+              "type": "gallery",
+              "collection": "guide",
+              "search": [
+                "name",
+                "notes"
+              ],
+              "tileName": true,
+              "noun": "pages",
+              "tileSubtitle": "{page}",
+              "searchHint": "Search a Fighter",
+              "opens": "picture"
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Fight Rules",
+            "image": "images/rules/p1.webp",
+            "summary": "The rulebook's 16 pages. Tap a page, swipe for the next, pinch to zoom",
+            "block": {
+              "type": "gallery",
+              "collection": "rules",
+              "search": [
+                "name"
+              ],
+              "tileName": true,
+              "noun": "pages",
+              "tileSubtitle": "{page}",
+              "searchHint": "Search a topic",
+              "opens": "picture"
+            }
+          },
+          {
+            "type": "entry",
+            "label": "How to play",
+            "image": "images/box.webp",
+            "summary": "Goal, Rounds, the twist",
+            "block": {
+              "type": "text",
+              "title": "How to play",
+              "paragraphs": [
+                "Tag Team is a 2-player auto battler and deckbuilder. Each player combines the decks of 2 Fighters and battles the other team over a series of Rounds.",
+                "**Goal:** Knock Out one of your adversary's Fighters by bringing their Health marker :health: to the KO space.",
+                "Each Round has two Steps. Fight!: both players reveal their Fight deck one card at a time, at the same time, and follow the cards. Build!: draw 3 cards from your Build deck and add 1 to your Fight deck.",
+                "**The twist:** you never shuffle. Your Fight deck starts with 2 cards (one Starting card per Fighter) and grows by 1 card each Round, inserted anywhere without changing the order of the cards already there. Will your Attack line up with their Block, or dodge it?"
+              ],
+              "bullets": [
+                "**Contents:** 120 Fight cards (10 per Fighter), 12 Draft cards, 12 Fighter boards, 40 Power cubes, 6 Health markers, 4 Special markers, Sheriff, Golem's Presence and Serpent tokens, 2 Concentration, 5 Aflame! and 11 Scheme tokens, the Fighters' Guide."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Team building",
+            "image": "images/avatars/wild-bunch.webp",
+            "summary": "Standard and Competitive draft",
+            "block": {
+              "type": "text",
+              "title": "Team building",
+              "paragraphs": [
+                "Before each Fight, shuffle the Draft cards and deal half to each player, face down.",
+                "**Standard draft:** pick 1 Fighter and place its Draft card face up, at the same time as the other player. Pass the rest to the other player, pick a second Fighter from the cards you receive, and reveal it at the same time.",
+                "**Competitive draft:** as Standard, but when you pick your first Fighter, also discard another card face down before passing. Neither player can pick it.",
+                "Or skip the draft and just choose your Fighters.",
+                "**Take the boards of your 2 Fighters:** this is your Tag Team. Return the Draft cards and unused boards to the box.",
+                "**First game:** Joan and Ching Shih against Bödvar and Wong Fei-Hung."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Fight! step",
+            "image": "images/symbols/attack.webp",
+            "summary": "Turns, Active Fighter, Partner",
+            "block": {
+              "type": "text",
+              "title": "Fight! step",
+              "paragraphs": [
+                "**A Turn:** both players flip the top card of their Fight deck at the same time and perform its Actions, also at the same time. Each new card goes on top of the previously played one.",
+                "**Active Fighter:** the Fighter whose card you revealed this Turn. All Actions on the card are performed by them (unless stated) and they are the default target of the other player's Active Fighter.",
+                "**Partner :partner::** the other Fighter of the same team. Your Opponent's Partner is :opp_partner:. Your Active Fighter can change every Turn or stay the same for several Turns.",
+                "Keep playing Turns until you have no cards left in your Fight deck (go to Build!, and do NOT shuffle your Fight deck) or a Fighter is KO'd (the game ends at once).",
+                "**Timing:** all Actions are simultaneous. It's a Fight! Cards that need another order say so.",
+                "A Turn starts each time a card is revealed. A Round starts with the first card of the Fight deck and ends at the end of the Build! step."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Build! step",
+            "image": "images/symbols/power.webp",
+            "summary": "Draw 3, add 1, Instant Bonus",
+            "block": {
+              "type": "text",
+              "title": "Build! step",
+              "paragraphs": [
+                "1. Draw the top 3 cards of your Build deck.",
+                "2. Choose one and SECRETLY add it to your Fight deck: on top, at the bottom or between two cards. Never change the order of the other cards.",
+                "3. Put the other two at the bottom of your Build deck, in any order.",
+                "That ends the Round. Put your Fight deck in front of your Fighters and start a new Round with Fight!.",
+                "**Instant Bonus:** a card with a bonus strip under its name gives that bonus when you add it to your Fight deck. After both players have added their cards, tell the other player the bonus and apply it. You don't say which card it is or where you put it.",
+                "**Where to add it:** your Fight deck always plays in the same order, so place the new card to counter your adversary's Attacks or exploit openings in their deck.",
+                "If you can't draw 3 cards from your Build deck, the Fight is a Draw."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Actions",
+            "image": "images/symbols/block.webp",
+            "summary": "Attack, Block, Heal, Direct Damage, Power…",
+            "block": {
+              "type": "text",
+              "title": "Actions",
+              "paragraphs": [
+                "All Actions on your card are mandatory, even if they hurt you."
+              ],
+              "bullets": [
+                "**Attack :attack::** the other player's Active Fighter loses HP equal to your Power at the beginning of the Turn. If the card targets someone else, it says so. An Attack with 0 Power is still an Attack.",
+                "**Block :block::** negates all Attacks by your Opponent and/or their Partner this Turn, single or multiple targets. It doesn't negate other effects, including Direct Damage.",
+                "**Block Bonus Action:** a Block that negates at least one Attack gives the Bonus Action shown on the card, at most once per Turn however many Attacks it blocks (an Attack with 0 Power counts).",
+                "**Heal :heal::** gain that many HP. Healed while losing HP on the same Turn: move by the difference. A Fighter on the KO space can no longer be Healed. Stops :stop: interrupt Healing too.",
+                "**Direct Damage :damage::** an HP loss that is not an Attack: Blocks and Attack effects don't touch it. Stops interrupt it and it triggers Health track icons. With an Attack on the same Turn, add it to the Attack's Power; if that Attack is Blocked, only the Attack is Blocked.",
+                "**Power gain / loss :power::** add or remove that many Power cubes. Power gained or lost this Turn doesn't change this Turn's Actions.",
+                "**Partner :partner::** your Partner is involved (+1 :power: with :partner: = your Partner gains 1 Power). :opp_partner: = your Opponent's Partner.",
+                "**Multiple Attacks:** a Fighter Attacked by several sources (their Opponent and the Opponent's Partner) takes one Attack with the total Power.",
+                "**Transfer:** move an item from one Fighter to another, as much of the amount as you can. You can't Transfer what you don't have.",
+                "**Cancel :cancel::** the opposing Fighter's card is completely ignored.",
+                "**Success :success::** a Bonus Action if the card's main Action succeeded, performed at the same time as the main Actions."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Health and Power",
+            "image": "images/symbols/health.webp",
+            "summary": "HP, Max HP, Power cubes",
+            "block": {
+              "type": "text",
+              "title": "Health and Power",
+              "paragraphs": [
+                "**Health Points (HP):** the Health marker :health: moves down when the Fighter loses HP and up when they Heal. On the KO space at the end of a Turn, the Fighter is Knocked Out and you lose.",
+                "The marker never goes below the last space; extra HP losses are ignored. A Fighter never has more than their Max HP (the highest number on the track); extra Healing is ignored.",
+                "**Power :power::** the number of cubes in the Fighter's Power Supply at the beginning of the Turn. That is how many HP an Attack takes. Cubes are not spent by Attacking; cubes added or removed during the Turn don't count for that Turn's Attack.",
+                "Base Power (the number on the board's cube) is only used at Setup. Power is never below 0. If you run out of cubes, use something else.",
+                "E.G. The Golem has 3 Power at the start of the Turn and plays Fist of Clay. It is Attacked, loses 2 HP and gains 1 Power from its Health track. Its Attack still has Power 3."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Icons and keywords",
+            "image": "images/symbols/stop.webp",
+            "summary": "Health track icons, Stop, THEN, Golden rule",
+            "block": {
+              "type": "text",
+              "title": "Icons and keywords",
+              "paragraphs": [
+                "**Health track icons:** when a Health marker lands on or passes through a space with an icon (other than Stop), do that icon's Action once all Health markers have finished moving. Several icons passed: all at once. Leaving a space you started the Turn on doesn't trigger it. Icons trigger every time the marker moves onto or through them, up or down.",
+                "**Stop :stop::** a Health marker landing on a Stop stops at once, moving up or down. It interrupts Attacks, Direct Damage and Healing.",
+                "Fighter-specific icons are explained with each Fighter (Fighters tab or Fighters' Guide).",
+                "**THEN:** the Action after THEN is always done after the earlier ones, whether they succeeded or not.",
+                "**Opponent:** the other player's Active Fighter. Opponents: their Active Fighter and their Partner. You: your Active Fighter.",
+                "**Everything at once:** all Actions are simultaneous, conditional ones too. Power is always the Power at the beginning of the Turn. Direct Damage and Attack Power are added, Healing is subtracted, and the result goes on the Health track. Health and Special track icons trigger after all card Actions.",
+                "Some cards set their own timing, e.g. Crippling Touch acts after the Opponent's card.",
+                "**Golden rule:** an effect on a card or Fighter board overrules the rulebook."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "End of the game",
+            "image": "images/ko.webp",
+            "summary": "KO, Double KO, Draw",
+            "block": {
+              "type": "text",
+              "title": "End of the game",
+              "paragraphs": [],
+              "bullets": [
+                "**KO:** a Fighter whose Health marker is on the KO space at the end of a Turn is Knocked Out; that player loses. A KO'd Fighter can no longer be Healed.",
+                "**Double KO:** at least two Fighters on opposing teams KO'd on the same Turn: the Fight is a Draw.",
+                "**Depleted Build deck:** a player who can't draw 3 cards from their Build deck: the Fight is a Draw.",
+                "**Watch out:** some Fighters are not done when KO'd (Maman Brijit, the Fey Folk) and some win or lose another way (Shango's Aflame!, Mephisto's Drag You to Hell).",
+                "To play again, sort the Fight cards back into each Fighter's deck, Starting card on top."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "All cards",
+            "image": "images/cards/back.webp",
+            "summary": "Every Fight card, by Fighter",
+            "block": {
+              "type": "gallery",
+              "collection": "cards",
+              "search": [
+                "name",
+                "fighterName",
+                "text",
+                "bonus"
+              ],
+              "tileName": false,
+              "noun": "cards",
+              "tileSubtitle": "{copyLabel}",
+              "searchHint": "Search card name or text",
+              "groups": {
+                "path": "fighter",
+                "by": "fighters",
+                "noun": "fighters"
+              },
+              "filters": [
+                {
+                  "path": "actions",
+                  "label": "Action",
+                  "position": "bottom",
+                  "allLabel": "All actions",
+                  "options": [
+                    {
+                      "value": "attack",
+                      "label": "Attack",
+                      "symbol": "attack"
+                    },
+                    {
+                      "value": "block",
+                      "label": "Block",
+                      "symbol": "block"
+                    },
+                    {
+                      "value": "heal",
+                      "label": "Heal",
+                      "symbol": "heal"
+                    },
+                    {
+                      "value": "power",
+                      "label": "Power",
+                      "symbol": "power"
+                    },
+                    {
+                      "value": "damage",
+                      "label": "Direct Damage",
+                      "symbol": "damage"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Tokens and markers",
+            "image": "images/symbols/sheriff.webp",
+            "summary": "Cubes, markers and every Fighter's tokens",
+            "block": {
+              "type": "gallery",
+              "collection": "pieces",
+              "search": [
+                "name",
+                "text"
+              ],
+              "tileName": true,
+              "noun": "pieces"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "items": [
+    {
+      "id": "piece-power",
+      "name": "Power cube",
+      "image": "images/pieces/power.webp",
+      "text": [
+        "Purple. A Fighter's Power is the number of cubes in its Power Supply at the start of the Turn. Not spent when Attacking. 40 in the box."
+      ]
+    },
+    {
+      "id": "piece-health",
+      "name": "Health marker",
+      "image": "images/pieces/health.webp",
+      "text": [
+        "Green. Marks each Fighter's HP on its Health track. 6 in the box."
+      ]
+    },
+    {
+      "id": "piece-special",
+      "name": "Special marker",
+      "image": "images/pieces/special.webp",
+      "text": [
+        "Yellow. Moves on Special tracks: Joan's Divine Voice, Bödvar's Rage, the Fey Folk's Spirits, Ching Shih's Fleet. 4 in the box."
+      ]
+    },
+    {
+      "id": "piece-sheriff",
+      "name": "Sheriff token",
+      "image": "images/pieces/sheriff.webp",
+      "text": [
+        "The Wild Bunch. This corrupt Sheriff switches sides during the Fight and can influence both teams."
+      ]
+    },
+    {
+      "id": "piece-aflame",
+      "name": "Aflame! token",
+      "image": "images/pieces/aflame.webp",
+      "text": [
+        "Shango, ×5. A Fighter with 5 Aflame! tokens is Incinerated and loses the Fight. Each one adds 1 to Shango's Attacks on that Fighter (Flamepower)."
+      ]
+    },
+    {
+      "id": "piece-concentration",
+      "name": "Concentration token",
+      "image": "images/pieces/concentration.webp",
+      "text": [
+        "Wong Fei-Hung, ×2. A Fighter with one can be targeted by \"…The Harder They Fall\"."
+      ]
+    },
+    {
+      "id": "piece-golem",
+      "name": "Golem's Presence token",
+      "image": "images/pieces/golem.webp",
+      "text": [
+        "The Golem. The Golem's Partner holding it loses no HP from a successful Attack; the Golem then takes it back. No protection from Direct Damage."
+      ]
+    },
+    {
+      "id": "piece-serpent",
+      "name": "Serpent token",
+      "image": "images/pieces/serpent.webp",
+      "text": [
+        "Mephisto. Double-sided: White Serpent :white_serpent: / Black Serpent :black_serpent:. Flip it in the air at setup. Flip the picture for the other side."
+      ],
+      "back": "images/pieces/serpent-back.webp"
+    },
+    {
+      "id": "piece-scheme-1",
+      "name": "Scheme: Attack both Opponents",
+      "image": "images/pieces/scheme-1.webp",
+      "text": [
+        "Attack both Opponents",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-2",
+      "name": "Scheme: Unleash a Scheme",
+      "image": "images/pieces/scheme-2.webp",
+      "text": [
+        "Unleash a Scheme and your Partner gains 1 Power",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-3",
+      "name": "Scheme: Heal Partner 6 HP",
+      "image": "images/pieces/scheme-3.webp",
+      "text": [
+        "Heal Partner 6 HP",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-4",
+      "name": "Scheme: Gain 2 Power",
+      "image": "images/pieces/scheme-4.webp",
+      "text": [
+        "Gain 2 Power",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-5",
+      "name": "Scheme: Your Partner gains 2 Power",
+      "image": "images/pieces/scheme-5.webp",
+      "text": [
+        "Your Partner gains 2 Power",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-6",
+      "name": "Scheme: Poison",
+      "image": "images/pieces/scheme-6.webp",
+      "text": [
+        "**Poison:** your Opponent takes Direct Damage equal to half their current HP, rounded down. A Fighter can't be KO'd by Poison.",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-7",
+      "name": "Scheme: ALL Fighters take 1 Direct Damage",
+      "image": "images/pieces/scheme-7.webp",
+      "text": [
+        "ALL Fighters take 1 Direct Damage",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-8",
+      "name": "Scheme: Gain 1 Power",
+      "image": "images/pieces/scheme-8.webp",
+      "text": [
+        "Gain 1 Power and your Partner gains 1 Power",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-scheme-9",
+      "name": "Scheme: Unleash a Scheme",
+      "image": "images/pieces/scheme-9.webp",
+      "text": [
+        "Unleash a Scheme and Attack",
+        "Milady, 11 Scheme tokens. Planted face down, Unleashed at random."
+      ],
+      "back": "images/pieces/scheme-back.webp"
+    },
+    {
+      "id": "piece-spirit",
+      "name": "Spirit",
+      "image": "images/pieces/spirit.webp",
+      "text": [
+        "The Fey Folk. A Character who lost all HP becomes a Spirit; the Fey Folk start with 1 Spirit on the Spirit track."
+      ]
+    }
+  ]
+}

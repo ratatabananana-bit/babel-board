@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "id": "tag-team-arthurs-legacy",
+  "name": "Tag Team: Arthur's Legacy",
+  "version": "1.0.0",
+  "minAppVersion": "3.4.0",
+  "icon": "images/icon.webp",
+  "players": "2",
+  "source": "Card text and boards read from the English card pictures of the Board Game Arena adaptation (asset pull 2026-11-09). The Arthur's Legacy guide is not part of this module. Personal use only.",
+  "expands": {
+    "id": "tag-team",
+    "minVersion": "1.0.0"
+  },
+  "collections": {
+    "fighters": {
+      "items": "data/fighters.json"
+    },
+    "cards": {
+      "items": "data/cards.json",
+      "sheet": {
+        "effects": {
+          "path": "effects",
+          "typeLabels": {
+            "bonus": "Instant Bonus",
+            "f_merlin": "Merlin",
+            "f_morgan": "Morgan",
+            "f_excalibur": "Excalibur",
+            "f_green_knight": "The Green Knight",
+            "f_perceval": "Perceval",
+            "f_dragon": "The Dragon"
+          },
+          "typeSymbols": {
+            "f_merlin": "f_merlin",
+            "f_morgan": "f_morgan",
+            "f_excalibur": "f_excalibur",
+            "f_green_knight": "f_green_knight",
+            "f_perceval": "f_perceval",
+            "f_dragon": "f_dragon"
+          },
+          "typeHelp": {
+            "bonus": "When you add this card to your Fight deck: after both players added theirs, announce it and apply it."
+          }
+        }
+      }
+    },
+    "pieces": {
+      "items": "data/pieces.json"
+    }
+  },
+  "symbols": {
+    "scale": "images/symbols/scale.webp",
+    "f_merlin": "images/avatars/merlin.webp",
+    "f_morgan": "images/avatars/morgan.webp",
+    "f_excalibur": "images/avatars/excalibur.webp",
+    "f_green_knight": "images/avatars/green-knight.webp",
+    "f_perceval": "images/avatars/perceval.webp",
+    "f_dragon": "images/avatars/dragon.webp"
+  }
+}

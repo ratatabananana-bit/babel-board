@@ -271,6 +271,7 @@ List<ValidationIssue> validateModule(
     switch (spec) {
       case GallerySpec g:
         requireCollection('$path.collection', g.collection);
+        checkFilter('$path.filter', g.filter);
         if (g.groups case final gr?) {
           requireCollection('$path.groups.by', gr.by);
           final bySpec = m.collections[gr.by];

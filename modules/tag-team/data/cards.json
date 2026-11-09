@@ -1,0 +1,3510 @@
+{
+  "items": [
+    {
+      "id": "card-30-1",
+      "name": "‘Dieu Premier Servi’",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 30,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "Gain 1 Divine Voice :divine_voice:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Gain 1 Divine Voice :divine_voice:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c30.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-31-1",
+      "name": "Hand of the Righteous",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 31,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Gain 1 Divine Voice :divine_voice:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Attack :attack:.\nGain 1 Divine Voice :divine_voice:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c31.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-31-2",
+      "name": "Hand of the Righteous",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 31,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Gain 1 Divine Voice :divine_voice:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Attack :attack:.\nGain 1 Divine Voice :divine_voice:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c31.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-32-1",
+      "name": "Holy Shield",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 32,
+      "kind": "Fight card",
+      "copyLabel": "1 of 3",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Divine Voice :divine_voice:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Divine Voice :divine_voice:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c32.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-32-2",
+      "name": "Holy Shield",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 32,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Divine Voice :divine_voice:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Divine Voice :divine_voice:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c32.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-32-3",
+      "name": "Holy Shield",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 32,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Divine Voice :divine_voice:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Divine Voice :divine_voice:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c32.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-33-1",
+      "name": "Divine Vision",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 33,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "You and your Partner :partner:",
+        "Heal 2 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "You and your Partner :partner:\nHeal 2 HP :heal:."
+        }
+      ],
+      "rulings": [
+        "**Joan plays Divine Vision to Heal herself and her Partner: does Eternal Youth steal both Heals?** Maman Brijit takes ALL HP gain: what the Active Fighter should have Healed plus any Healing their Partner should have received."
+      ],
+      "image": "images/cards/c33.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-33-2",
+      "name": "Divine Vision",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 33,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "You and your Partner :partner:",
+        "Heal 2 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "You and your Partner :partner:\nHeal 2 HP :heal:."
+        }
+      ],
+      "rulings": [
+        "**Joan plays Divine Vision to Heal herself and her Partner: does Eternal Youth steal both Heals?** Maman Brijit takes ALL HP gain: what the Active Fighter should have Healed plus any Healing their Partner should have received."
+      ],
+      "image": "images/cards/c33.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-34-1",
+      "name": "Sword of St.Michael",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 34,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal",
+        "power"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Heal as many HP :heal: as you have Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Attack :attack:.\nSuccess :success:: Heal as many HP :heal: as you have Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c34.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-34-2",
+      "name": "Sword of St.Michael",
+      "fighter": "joan",
+      "fighterName": "Joan",
+      "fighterSymbol": "f_joan",
+      "cardNo": 34,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal",
+        "power"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Heal as many HP :heal: as you have Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_joan",
+          "text": "Attack :attack:.\nSuccess :success:: Heal as many HP :heal: as you have Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c34.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-100-1",
+      "name": "Corrupted Lawman",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 100,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If you have the Sheriff token :sheriff:, give it to your Opponent and Attack :attack:.",
+        "If an Opponent has the token, they gain 1 Power :power:. Take back the token and gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "If you have the Sheriff token :sheriff:, give it to your Opponent and Attack :attack:.\nIf an Opponent has the token, they gain 1 Power :power:. Take back the token and gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c100.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-101-1",
+      "name": "We Ain't Here to Talk",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 101,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: your Opponent's Partner :opp_partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "Attack :attack: your Opponent's Partner :opp_partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c101.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-101-2",
+      "name": "We Ain't Here to Talk",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 101,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: your Opponent's Partner :opp_partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "Attack :attack: your Opponent's Partner :opp_partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c101.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-102-1",
+      "name": "Bribe",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 102,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Take the Sheriff token :sheriff:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Take the Sheriff token :sheriff:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c102.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-102-2",
+      "name": "Bribe",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 102,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Take the Sheriff token :sheriff:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Take the Sheriff token :sheriff:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c102.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-103-1",
+      "name": "Sheriff's Personal Gatling Gun",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 103,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "If you have the Sheriff token :sheriff:,",
+        "Attack :attack: both Opponents.",
+        "Success :success:: Take 1 Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "If you have the Sheriff token :sheriff:,\nAttack :attack: both Opponents.\nSuccess :success:: Take 1 Direct Damage :damage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c103.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-104-1",
+      "name": "Back to the Hideout",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 104,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "You and your Partner :partner: Heal 1 HP :heal:."
+      ],
+      "bonus": [
+        "After you add this card to your deck, announce it to the other player, and the Wild Bunch Heals 1 HP :heal:."
+      ],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "You and your Partner :partner: Heal 1 HP :heal:."
+        },
+        {
+          "type": "bonus",
+          "text": "After you add this card to your deck, announce it to the other player, and the Wild Bunch Heals 1 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c104.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-105-1",
+      "name": "Outlaw Doc",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 105,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 3 HP :heal:."
+      ],
+      "bonus": [
+        "After you add this card to your deck, announce it to the other player, and the Wild Bunch Heals 1 HP :heal:."
+      ],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "Your Partner :partner: Heals 3 HP :heal:."
+        },
+        {
+          "type": "bonus",
+          "text": "After you add this card to your deck, announce it to the other player, and the Wild Bunch Heals 1 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c105.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-105-2",
+      "name": "Outlaw Doc",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 105,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 3 HP :heal:."
+      ],
+      "bonus": [
+        "After you add this card to your deck, announce it to the other player, and the Wild Bunch Heals 1 HP :heal:."
+      ],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "Your Partner :partner: Heals 3 HP :heal:."
+        },
+        {
+          "type": "bonus",
+          "text": "After you add this card to your deck, announce it to the other player, and the Wild Bunch Heals 1 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c105.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-106-1",
+      "name": "Keys to the Armory",
+      "fighter": "wild-bunch",
+      "fighterName": "The Wild Bunch",
+      "fighterSymbol": "f_wild_bunch",
+      "cardNo": 106,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "The Fighter who has the Sheriff token :sheriff: gains 2 Power :power:.",
+        "THEN give the token to your Opponent."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wild_bunch",
+          "text": "The Fighter who has the Sheriff token :sheriff: gains 2 Power :power:.\nTHEN give the token to your Opponent."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c106.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-120-1",
+      "name": "Enrage",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 120,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If BÖDVAR :bodvar:: Gain 1 Rage :rage:.",
+        "If BEAR :bear:: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "If BÖDVAR :bodvar:: Gain 1 Rage :rage:.\nIf BEAR :bear:: Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c120.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-121-1",
+      "name": "Blood Ties",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 121,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "If BÖDVAR :bodvar:: Your Partner :partner: Heals 2 HP :heal:.",
+        "If BEAR :bear:: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "If BÖDVAR :bodvar:: Your Partner :partner: Heals 2 HP :heal:.\nIf BEAR :bear:: Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c121.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-121-2",
+      "name": "Blood Ties",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 121,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "heal"
+      ],
+      "text": [
+        "If BÖDVAR :bodvar:: Your Partner :partner: Heals 2 HP :heal:.",
+        "If BEAR :bear:: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "If BÖDVAR :bodvar:: Your Partner :partner: Heals 2 HP :heal:.\nIf BEAR :bear:: Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c121.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-122-1",
+      "name": "Berserk!",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 122,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If BÖDVAR :bodvar:: Attack :attack:.",
+        "If BEAR :bear:: Attack :attack: both Opponents."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "If BÖDVAR :bodvar:: Attack :attack:.\nIf BEAR :bear:: Attack :attack: both Opponents."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c122.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-122-2",
+      "name": "Berserk!",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 122,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If BÖDVAR :bodvar:: Attack :attack:.",
+        "If BEAR :bear:: Attack :attack: both Opponents."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "If BÖDVAR :bodvar:: Attack :attack:.\nIf BEAR :bear:: Attack :attack: both Opponents."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c122.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-123-1",
+      "name": "Spirit Trance",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 123,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Gain 2 Power :power:.",
+        "If you are Attacked :attack:, you take 2 additional Direct Damage :damage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "Gain 2 Power :power:.\nIf you are Attacked :attack:, you take 2 additional Direct Damage :damage:."
+        }
+      ],
+      "rulings": [
+        "**Bödvar takes Direct Damage when he plays Spirit Trance: does that trigger the extra Direct Damage?** No, only an Attack triggers it.",
+        "**Bödvar's Partner is Attacked when he plays Spirit Trance: does he still take 2 Direct Damage?** No, only if Bödvar himself is Attacked."
+      ],
+      "image": "images/cards/c123.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-124-1",
+      "name": "Rune of Strength",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 124,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c124.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-124-2",
+      "name": "Rune of Strength",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 124,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c124.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-125-1",
+      "name": "Rune of Transformation",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 125,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Rage :rage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Rage :rage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c125.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-125-2",
+      "name": "Rune of Transformation",
+      "fighter": "bodvar",
+      "fighterName": "Bödvar",
+      "fighterSymbol": "f_bodvar",
+      "cardNo": 125,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Rage :rage:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_bodvar",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Rage :rage:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c125.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-110-1",
+      "name": "Aflame!",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 110,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "Aflame! :aflame:"
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Aflame! :aflame:"
+        }
+      ],
+      "rulings": [
+        "Any tokens on Bödvar (Wong Fei-Hung's Concentration token, Shango's Aflame! tokens…) move to the Berserker Bear.",
+        "Aflame! Action: place an Aflame! token on the other player's Active Fighter board. If they have none yet, give them the token and also take back any Aflame! tokens from their Partner's board to Shango's board.",
+        "An Aflame! Action does no Damage on its own and is not an Attack, so it can't be Blocked.",
+        "**Incinerated:** a Fighter with 5 Aflame! tokens on their board is Incinerated and immediately loses the Fight. In a Double KO, an Incinerated Fighter still loses (not a Draw).",
+        "**Flamepower:** whenever Shango Attacks, the target loses HP equal to Shango's Power plus 1 per Aflame! token on the target's board. Always active, even when his Attack is triggered by his Partner.",
+        "E.G. Shango (1 Power) plays Lightning Strike against Bödvar (2 Aflame! tokens), Mordred and his own Partner Milady: Power 1 against Mordred and Milady, 3 against Bödvar.",
+        "**Shango plays Breath of Fire on a Fighter with the token: does the Aflame! token still go on?** Yes, tokens that come with a successful Attack are still assigned."
+      ],
+      "image": "images/cards/c110.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-111-1",
+      "name": "Breath of Fire",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 111,
+      "kind": "Fight card",
+      "copyLabel": "1 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: using Flamepower effect.",
+        "Success :success:: Aflame! :aflame:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Attack :attack: using Flamepower effect.\nSuccess :success:: Aflame! :aflame:."
+        }
+      ],
+      "rulings": [
+        "**Shango plays Breath of Fire on a Fighter with the token: does the Aflame! token still go on?** Yes, tokens that come with a successful Attack are still assigned."
+      ],
+      "image": "images/cards/c111.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-111-2",
+      "name": "Breath of Fire",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 111,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: using Flamepower effect.",
+        "Success :success:: Aflame! :aflame:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Attack :attack: using Flamepower effect.\nSuccess :success:: Aflame! :aflame:."
+        }
+      ],
+      "rulings": [
+        "**Shango plays Breath of Fire on a Fighter with the token: does the Aflame! token still go on?** Yes, tokens that come with a successful Attack are still assigned."
+      ],
+      "image": "images/cards/c111.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-111-3",
+      "name": "Breath of Fire",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 111,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: using Flamepower effect.",
+        "Success :success:: Aflame! :aflame:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Attack :attack: using Flamepower effect.\nSuccess :success:: Aflame! :aflame:."
+        }
+      ],
+      "rulings": [
+        "**Shango plays Breath of Fire on a Fighter with the token: does the Aflame! token still go on?** Yes, tokens that come with a successful Attack are still assigned."
+      ],
+      "image": "images/cards/c111.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-112-1",
+      "name": "Lightning Strike",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 112,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: All other Fighters, using Flamepower effect."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Attack :attack: All other Fighters, using Flamepower effect."
+        }
+      ],
+      "rulings": [
+        "E.G. Shango (1 Power) plays Lightning Strike against Bödvar (2 Aflame! tokens), Mordred and his own Partner Milady: Power 1 against Mordred and Milady, 3 against Bödvar.",
+        "**Does a Block cancel the entire Lightning Strike Attack?** Yes, for all Fighters."
+      ],
+      "image": "images/cards/c112.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-112-2",
+      "name": "Lightning Strike",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 112,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack: All other Fighters, using Flamepower effect."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Attack :attack: All other Fighters, using Flamepower effect."
+        }
+      ],
+      "rulings": [
+        "E.G. Shango (1 Power) plays Lightning Strike against Bödvar (2 Aflame! tokens), Mordred and his own Partner Milady: Power 1 against Mordred and Milady, 3 against Bödvar.",
+        "**Does a Block cancel the entire Lightning Strike Attack?** Yes, for all Fighters."
+      ],
+      "image": "images/cards/c112.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-113-1",
+      "name": "Cauterize",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 113,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 3 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Your Partner :partner: Heals 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c113.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-114-1",
+      "name": "Wall of Flame",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 114,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: You and your Partner :partner: gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: You and your Partner :partner: gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c114.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-114-2",
+      "name": "Wall of Flame",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 114,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: You and your Partner :partner: gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: You and your Partner :partner: gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c114.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-115-1",
+      "name": "Thunder Stone",
+      "fighter": "shango",
+      "fighterName": "Shango",
+      "fighterSymbol": "f_shango",
+      "cardNo": 115,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Your Partner :partner: Transfers 1 Power :power: to you."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_shango",
+          "text": "Your Partner :partner: Transfers 1 Power :power: to you."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c115.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-60-1",
+      "name": "Chili Pepper Rum",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 60,
+      "kind": "Starting card",
+      "copyLabel": "★ Start · 1 of 2",
+      "starting": true,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "Take 1 Direct Damage :damage:.",
+        "Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Take 1 Direct Damage :damage:.\nAttack :attack:."
+        }
+      ],
+      "rulings": [
+        "**Chili Pepper Rum is Blocked: does Maman Brijit still take the 1 Direct Damage?** Yes.",
+        "Maman Brijit plays Chili Pepper Rum on the Turn Ching Shih plays the 20 Ships effect: Maman Brijit drops to 1 HP, Attacks Ching Shih, and does not take her 1 Direct Damage."
+      ],
+      "image": "images/cards/c60.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-61-1",
+      "name": "Chili Pepper Rum",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 61,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "Take 1 Direct Damage :damage:.",
+        "Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Take 1 Direct Damage :damage:.\nAttack :attack:."
+        }
+      ],
+      "rulings": [
+        "**Chili Pepper Rum is Blocked: does Maman Brijit still take the 1 Direct Damage?** Yes.",
+        "Maman Brijit plays Chili Pepper Rum on the Turn Ching Shih plays the 20 Ships effect: Maman Brijit drops to 1 HP, Attacks Ching Shih, and does not take her 1 Direct Damage."
+      ],
+      "image": "images/cards/c61.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-62-1",
+      "name": "Soul Embrace",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 62,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Your Partner :partner: takes 1 Direct Damage :damage:, gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Your Partner :partner: takes 1 Direct Damage :damage:, gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c62.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-62-2",
+      "name": "Soul Embrace",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 62,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power",
+        "damage"
+      ],
+      "text": [
+        "Your Partner :partner: takes 1 Direct Damage :damage:, gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Your Partner :partner: takes 1 Direct Damage :damage:, gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c62.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-63-1",
+      "name": "Sacrifice of Love",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 63,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal",
+        "damage"
+      ],
+      "text": [
+        "Your Partner :partner: takes 1 Direct Damage :damage:, heal 4 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Your Partner :partner: takes 1 Direct Damage :damage:, heal 4 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c63.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-64-1",
+      "name": "You are Mine",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 64,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: All Attacks :attack: against you and/or your Partner target your Opponent’s Partner :opp_partner: instead."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: All Attacks :attack: against you and/or your Partner target your Opponent’s Partner :opp_partner: instead."
+        }
+      ],
+      "rulings": [
+        "**He plays …The Harder They Fall and Maman Brijit changes his target with You Are Mine: whose Power counts?** Still Maman Brijit's, his original target."
+      ],
+      "image": "images/cards/c64.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-64-2",
+      "name": "You are Mine",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 64,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: All Attacks :attack: against you and/or your Partner target your Opponent’s Partner :opp_partner: instead."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: All Attacks :attack: against you and/or your Partner target your Opponent’s Partner :opp_partner: instead."
+        }
+      ],
+      "rulings": [
+        "**He plays …The Harder They Fall and Maman Brijit changes his target with You Are Mine: whose Power counts?** Still Maman Brijit's, his original target."
+      ],
+      "image": "images/cards/c64.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-65-1",
+      "name": "The Black Rooster",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 65,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Cancel :cancel: your Opponent’s card."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Cancel :cancel: your Opponent’s card."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c65.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-65-2",
+      "name": "The Black Rooster",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 65,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Cancel :cancel: your Opponent’s card."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "Cancel :cancel: your Opponent’s card."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c65.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-66-1",
+      "name": "Eternal Youth",
+      "fighter": "maman-brijit",
+      "fighterName": "Maman Brijit",
+      "fighterSymbol": "f_maman_brijit",
+      "cardNo": 66,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal",
+        "power"
+      ],
+      "text": [
+        "If one of your Opponents (or both) Heals :heal:, it is cancelled :cancel:, and Maman Brijit Heals :heal: herself for that total amount, and gains 2 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_maman_brijit",
+          "text": "If one of your Opponents (or both) Heals :heal:, it is cancelled :cancel:, and Maman Brijit Heals :heal: herself for that total amount, and gains 2 Power :power:."
+        }
+      ],
+      "rulings": [
+        "**She plays Eternal Youth but doesn't Heal: does she still gain 2 Power?** No, only if she successfully Heals.",
+        "**Does Eternal Youth cancel only the Heal Action, or all Actions on the Opponent's card?** Only the Heal Action.",
+        "**Joan plays Divine Vision to Heal herself and her Partner: does Eternal Youth steal both Heals?** Maman Brijit takes ALL HP gain: what the Active Fighter should have Healed plus any Healing their Partner should have received.",
+        "A reactivated Block that succeeded applies its Bonus Action again. A reactivated card that takes something from another Fighter (Eternal Youth…) takes it twice. A card that changed state (Fey Folk Summoning) uses its new state. Power gained in the first activation counts in the second."
+      ],
+      "image": "images/cards/c66.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-40-1",
+      "name": "Twin Serpents",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 40,
+      "kind": "Starting card",
+      "copyLabel": "★ Start · 1 of 3",
+      "starting": true,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If Black Serpent :black_serpent: is visible: Attack :attack:.",
+        "If White Serpent :white_serpent: is visible: +1 Power :power:.",
+        "THEN flip Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If Black Serpent :black_serpent: is visible: Attack :attack:.\nIf White Serpent :white_serpent: is visible: +1 Power :power:.\nTHEN flip Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c40.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-41-1",
+      "name": "Fury of the damned",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 41,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "damage"
+      ],
+      "text": [
+        "If your Opponent plays their Starting card: Deal 4 Direct Damage :damage: to them."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If your Opponent plays their Starting card: Deal 4 Direct Damage :damage: to them."
+        }
+      ],
+      "rulings": [
+        "**Is Fury of the Damned affected by Stops, and does it trigger Health track icons?** It is Direct Damage, so yes to both."
+      ],
+      "image": "images/cards/c41.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-42-1",
+      "name": "Twin Serpents",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 42,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If Black Serpent :black_serpent: is visible: Attack :attack:.",
+        "If White Serpent :white_serpent: is visible: +1 Power :power:.",
+        "THEN flip Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If Black Serpent :black_serpent: is visible: Attack :attack:.\nIf White Serpent :white_serpent: is visible: +1 Power :power:.\nTHEN flip Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c42.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-42-2",
+      "name": "Twin Serpents",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 42,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If Black Serpent :black_serpent: is visible: Attack :attack:.",
+        "If White Serpent :white_serpent: is visible: +1 Power :power:.",
+        "THEN flip Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If Black Serpent :black_serpent: is visible: Attack :attack:.\nIf White Serpent :white_serpent: is visible: +1 Power :power:.\nTHEN flip Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c42.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-43-1",
+      "name": "Drag You to Hell",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 43,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "If your Team was to lose this Turn, for any reason, you instantly win the Fight."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If your Team was to lose this Turn, for any reason, you instantly win the Fight."
+        }
+      ],
+      "rulings": [
+        "**Mephisto is Incinerated on the Turn he plays Drag You to Hell: does he still win?** Yes.",
+        "**Mephisto's Partner is KO'd on the Turn he plays Drag You to Hell: does he still win?** Yes! If you lose the Fight in any way, you win!"
+      ],
+      "image": "images/cards/c43.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-44-1",
+      "name": "Serpent of the Pit",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 44,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "If Black Serpent :black_serpent: is visible: Attack :attack:.",
+        "If White Serpent :white_serpent: is visible: Take 1 Direct Damage :damage:.",
+        "Do not flip the Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If Black Serpent :black_serpent: is visible: Attack :attack:.\nIf White Serpent :white_serpent: is visible: Take 1 Direct Damage :damage:.\nDo not flip the Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c44.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-44-2",
+      "name": "Serpent of the Pit",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 44,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "If Black Serpent :black_serpent: is visible: Attack :attack:.",
+        "If White Serpent :white_serpent: is visible: Take 1 Direct Damage :damage:.",
+        "Do not flip the Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If Black Serpent :black_serpent: is visible: Attack :attack:.\nIf White Serpent :white_serpent: is visible: Take 1 Direct Damage :damage:.\nDo not flip the Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c44.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-45-1",
+      "name": "Soul Siphon",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 45,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Heal as many HP :heal: as your Attacking Opponents have Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Heal as many HP :heal: as your Attacking Opponents have Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c45.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-46-1",
+      "name": "Serpent of the Void",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 46,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "If White Serpent :white_serpent: is visible: Heal 3 HP :heal:.",
+        "If Black Serpent :black_serpent: is visible: Heal 1 HP :heal:.",
+        "Do not flip the Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If White Serpent :white_serpent: is visible: Heal 3 HP :heal:.\nIf Black Serpent :black_serpent: is visible: Heal 1 HP :heal:.\nDo not flip the Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c46.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-46-2",
+      "name": "Serpent of the Void",
+      "fighter": "mephisto",
+      "fighterName": "Mephisto",
+      "fighterSymbol": "f_mephisto",
+      "cardNo": 46,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "If White Serpent :white_serpent: is visible: Heal 3 HP :heal:.",
+        "If Black Serpent :black_serpent: is visible: Heal 1 HP :heal:.",
+        "Do not flip the Serpent Token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mephisto",
+          "text": "If White Serpent :white_serpent: is visible: Heal 3 HP :heal:.\nIf Black Serpent :black_serpent: is visible: Heal 1 HP :heal:.\nDo not flip the Serpent Token."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c46.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-50-1",
+      "name": "All Legends Must Pass",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 50,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "If all the Fey Folk are SPIRITS :spirit: at the start of this turn, they are KO."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "If all the Fey Folk are SPIRITS :spirit: at the start of this turn, they are KO."
+        }
+      ],
+      "rulings": [
+        "**Special loss:** the Fey Folk are not KO'd when all become Spirits. They are KO'd only if they are all Spirits (marker on the top space of the Spirit track) when All Legends Must Pass is revealed.",
+        "**The last Character becomes a Spirit on the Turn All Legends Must Pass is played: KO?** No. They must all be Spirits at the start of the Turn the card is played.",
+        "**All Legends Must Pass is cancelled by Maman Brijit's Black Rooster while all are Spirits: KO?** No, the card was cancelled. They survive another Turn!",
+        "**All Legends Must Pass is removed from the Fight by Wong Fei-Hung's Crippling Touch: are the Fey Folk invincible?** Yes!"
+      ],
+      "image": "images/cards/c50.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-51-1",
+      "name": "Spirit Storm",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 51,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Your Attack's Power is increased by 1 per Spirit :spirit:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Attack :attack:.\nYour Attack's Power is increased by 1 per Spirit :spirit:."
+        }
+      ],
+      "rulings": [
+        "**Does the starting Spirit count for cards like Spirit Storm?** Yes: the Fey Folk begin with 1 Spirit; the first Character to fall makes 2, and so on.",
+        "**A Character becomes a Spirit on the Turn I play Spirit Storm or Fairy Ring: does it count?** No, those cards count Spirits at the start of the Turn."
+      ],
+      "image": "images/cards/c51.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-51-2",
+      "name": "Spirit Storm",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 51,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Your Attack's Power is increased by 1 per Spirit :spirit:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Attack :attack:.\nYour Attack's Power is increased by 1 per Spirit :spirit:."
+        }
+      ],
+      "rulings": [
+        "**Does the starting Spirit count for cards like Spirit Storm?** Yes: the Fey Folk begin with 1 Spirit; the first Character to fall makes 2, and so on.",
+        "**A Character becomes a Spirit on the Turn I play Spirit Storm or Fairy Ring: does it count?** No, those cards count Spirits at the start of the Turn."
+      ],
+      "image": "images/cards/c51.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-52-1",
+      "name": "Fairy Ring",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 52,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 2 HP :heal: per Spirit :spirit:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Your Partner :partner: Heals 2 HP :heal: per Spirit :spirit:."
+        }
+      ],
+      "rulings": [
+        "**A Character becomes a Spirit on the Turn I play Spirit Storm or Fairy Ring: does it count?** No, those cards count Spirits at the start of the Turn."
+      ],
+      "image": "images/cards/c52.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-52-2",
+      "name": "Fairy Ring",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 52,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 2 HP :heal: per Spirit :spirit:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Your Partner :partner: Heals 2 HP :heal: per Spirit :spirit:."
+        }
+      ],
+      "rulings": [
+        "**A Character becomes a Spirit on the Turn I play Spirit Storm or Fairy Ring: does it count?** No, those cards count Spirits at the start of the Turn."
+      ],
+      "image": "images/cards/c52.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-53-1",
+      "name": "Entanglement",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 53,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Cancel :cancel: your Opponent's card."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Cancel :cancel: your Opponent's card."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c53.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-53-2",
+      "name": "Entanglement",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 53,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Cancel :cancel: your Opponent's card."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Cancel :cancel: your Opponent's card."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c53.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-54-1",
+      "name": "Summoning: Redcap",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 54,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Turn this card upside down for the rest of the Fight.",
+        "Upside down: You and your Partner :partner: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Turn this card upside down for the rest of the Fight.\nUpside down: You and your Partner :partner: Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c54.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-55-1",
+      "name": "Summoning: The Green Man",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 55,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Turn this card upside down for the rest of the Fight.",
+        "Upside down: You and your Partner :partner: Heal 3 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Turn this card upside down for the rest of the Fight.\nUpside down: You and your Partner :partner: Heal 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c55.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-56-1",
+      "name": "Summoning: Leshi",
+      "fighter": "fey-folk",
+      "fighterName": "The Fey Folk",
+      "fighterSymbol": "f_fey_folk",
+      "cardNo": 56,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Turn this card upside down for the rest of the Fight.",
+        "Upside down: You and Your Partner :partner: gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_fey_folk",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Turn this card upside down for the rest of the Fight.\nUpside down: You and Your Partner :partner: gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c56.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-20-1",
+      "name": "Dark Power",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 20,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "If you have at least 8 Power :power: when you play this card, Attack :attack:.",
+        "Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "If you have at least 8 Power :power: when you play this card, Attack :attack:.\nGain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c20.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-21-1",
+      "name": "Vicious Riposte",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 21,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c21.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-21-2",
+      "name": "Vicious Riposte",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 21,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Attack :attack:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c21.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-22-1",
+      "name": "Hidden Dagger",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 22,
+      "kind": "Fight card",
+      "copyLabel": "1 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If neither of your Opponents Attack: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "If neither of your Opponents Attack: Attack :attack:."
+        }
+      ],
+      "rulings": [
+        "**Mordred plays Hidden Dagger and his Opponent plays a Block: does he still Attack?** Yes. His Attack is Blocked, which triggers the Block's Bonus Action."
+      ],
+      "image": "images/cards/c22.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-22-2",
+      "name": "Hidden Dagger",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 22,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If neither of your Opponents Attack: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "If neither of your Opponents Attack: Attack :attack:."
+        }
+      ],
+      "rulings": [
+        "**Mordred plays Hidden Dagger and his Opponent plays a Block: does he still Attack?** Yes. His Attack is Blocked, which triggers the Block's Bonus Action."
+      ],
+      "image": "images/cards/c22.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-22-3",
+      "name": "Hidden Dagger",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 22,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "If neither of your Opponents Attack: Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "If neither of your Opponents Attack: Attack :attack:."
+        }
+      ],
+      "rulings": [
+        "**Mordred plays Hidden Dagger and his Opponent plays a Block: does he still Attack?** Yes. His Attack is Blocked, which triggers the Block's Bonus Action."
+      ],
+      "image": "images/cards/c22.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-23-1",
+      "name": "Cloak of Shadow",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 23,
+      "kind": "Fight card",
+      "copyLabel": "1 of 3",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Heal 3 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Heal 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c23.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-23-2",
+      "name": "Cloak of Shadow",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 23,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Heal 3 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Heal 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c23.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-23-3",
+      "name": "Cloak of Shadow",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 23,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "block",
+        "heal"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Heal 3 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Heal 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c23.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-24-1",
+      "name": "Execution",
+      "fighter": "mordred",
+      "fighterName": "Mordred",
+      "fighterSymbol": "f_mordred",
+      "cardNo": 24,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "damage"
+      ],
+      "text": [
+        "After your Opponent’s card is resolved, if that Fighter has 4 HP :hp: or fewer, do as much Direct Damage :damage: as they have HP :hp: remaining."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_mordred",
+          "text": "After your Opponent’s card is resolved, if that Fighter has 4 HP :hp: or fewer, do as much Direct Damage :damage: as they have HP :hp: remaining."
+        }
+      ],
+      "rulings": [
+        "**Is Execution interrupted by Stops on the Health track?** Yes, it is Direct Damage, so it also triggers Health track icons."
+      ],
+      "image": "images/cards/c24.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-90-1",
+      "name": "Dressed to Kill",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 90,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [],
+      "text": [
+        "Plant a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Plant a Scheme :scheme:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c90.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-91-1",
+      "name": "With a Stab and a Smile",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 91,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "If you are Attacked :attack:, Unleash a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Attack :attack:.\nIf you are Attacked :attack:, Unleash a Scheme :scheme:."
+        }
+      ],
+      "rulings": [
+        "Schemes Unleashed by a card Action (Checkmate, So Predictable, With a Stab and a Smile) count as that card's Action: performed at the same time as the Opponent's card.",
+        "E.G. Milady (Power 2) plays With a Stab and a Smile while the Golem plays Fist of Clay. Being Attacked, she unleashes a Scheme: Attack both Opponents. Her Opponent takes Power 4 (2 card + 2 Scheme), their Partner Power 2.",
+        "**Milady takes Direct Damage when she plays With a Stab and a Smile: does she Unleash a Scheme?** No, only if she is Attacked.",
+        "**Milady's Partner is Attacked when she plays With a Stab and a Smile: does she Unleash?** No, only if she herself is Attacked."
+      ],
+      "image": "images/cards/c91.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-92-1",
+      "name": "What Doesn’t Kill You Makes Me Stronger",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 92,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack",
+        "block",
+        "power"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "If the Attack is Blocked :block:: Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Attack :attack:.\nIf the Attack is Blocked :block:: Gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c92.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-93-1",
+      "name": "Licking My Wounds",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 93,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Heal 2 HP :heal:.",
+        "THEN if you have 16 HP :hp:: Plant a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Heal 2 HP :heal:.\nTHEN if you have 16 HP :hp:: Plant a Scheme :scheme:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c93.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-93-2",
+      "name": "Licking My Wounds",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 93,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Heal 2 HP :heal:.",
+        "THEN if you have 16 HP :hp:: Plant a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Heal 2 HP :heal:.\nTHEN if you have 16 HP :hp:: Plant a Scheme :scheme:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c93.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-94-1",
+      "name": "So Predictable",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 94,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Unleash a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Unleash a Scheme :scheme:."
+        }
+      ],
+      "rulings": [
+        "Schemes Unleashed by a card Action (Checkmate, So Predictable, With a Stab and a Smile) count as that card's Action: performed at the same time as the Opponent's card."
+      ],
+      "image": "images/cards/c94.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-94-2",
+      "name": "So Predictable",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 94,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Unleash a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Unleash a Scheme :scheme:."
+        }
+      ],
+      "rulings": [
+        "Schemes Unleashed by a card Action (Checkmate, So Predictable, With a Stab and a Smile) count as that card's Action: performed at the same time as the Opponent's card."
+      ],
+      "image": "images/cards/c94.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-95-1",
+      "name": "I Keep my Friends Close...",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 95,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal",
+        "power"
+      ],
+      "text": [
+        "Your Partner :partner: Heals as many HP :heal: as you have Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Your Partner :partner: Heals as many HP :heal: as you have Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c95.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-96-1",
+      "name": "Checkmate",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 96,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Unleash a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Unleash a Scheme :scheme:."
+        }
+      ],
+      "rulings": [
+        "Schemes Unleashed by a card Action (Checkmate, So Predictable, With a Stab and a Smile) count as that card's Action: performed at the same time as the Opponent's card."
+      ],
+      "image": "images/cards/c96.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-96-2",
+      "name": "Checkmate",
+      "fighter": "milady",
+      "fighterName": "Milady",
+      "fighterSymbol": "f_milady",
+      "cardNo": 96,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Unleash a Scheme :scheme:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_milady",
+          "text": "Unleash a Scheme :scheme:."
+        }
+      ],
+      "rulings": [
+        "Schemes Unleashed by a card Action (Checkmate, So Predictable, With a Stab and a Smile) count as that card's Action: performed at the same time as the Opponent's card."
+      ],
+      "image": "images/cards/c96.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-10-1",
+      "name": "Protect the Innocent",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 10,
+      "kind": "Starting card",
+      "copyLabel": "★ Start · 1 of 2",
+      "starting": true,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "Give the Golem token :golem_token: to your Partner :partner: and take 3 Direct Damage :damage:.",
+        "If they already have it, Attack :attack: instead."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Give the Golem token :golem_token: to your Partner :partner: and take 3 Direct Damage :damage:.\nIf they already have it, Attack :attack: instead."
+        }
+      ],
+      "rulings": [
+        "**Protect the Innocent is played on the Turn the Golem's Partner is Attacked: does the token protect?** No. It is assigned after the HP loss and works from the start of the next Turn.",
+        "E.G. The Golem reactivates Protect the Innocent: the first activation gave the token to its Partner, so the second activation Attacks its Opponent."
+      ],
+      "image": "images/cards/c10.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-11-1",
+      "name": "Fist of Clay",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 11,
+      "kind": "Fight card",
+      "copyLabel": "1 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Attack :attack:."
+        }
+      ],
+      "rulings": [
+        "E.G. Milady (Power 2) plays With a Stab and a Smile while the Golem plays Fist of Clay. Being Attacked, she unleashes a Scheme: Attack both Opponents. Her Opponent takes Power 4 (2 card + 2 Scheme), their Partner Power 2."
+      ],
+      "image": "images/cards/c11.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-11-2",
+      "name": "Fist of Clay",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 11,
+      "kind": "Fight card",
+      "copyLabel": "2 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Attack :attack:."
+        }
+      ],
+      "rulings": [
+        "E.G. Milady (Power 2) plays With a Stab and a Smile while the Golem plays Fist of Clay. Being Attacked, she unleashes a Scheme: Attack both Opponents. Her Opponent takes Power 4 (2 card + 2 Scheme), their Partner Power 2."
+      ],
+      "image": "images/cards/c11.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-11-3",
+      "name": "Fist of Clay",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 11,
+      "kind": "Fight card",
+      "copyLabel": "3 of 3",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Attack :attack:."
+        }
+      ],
+      "rulings": [
+        "E.G. Milady (Power 2) plays With a Stab and a Smile while the Golem plays Fist of Clay. Being Attacked, she unleashes a Scheme: Attack both Opponents. Her Opponent takes Power 4 (2 card + 2 Scheme), their Partner Power 2."
+      ],
+      "image": "images/cards/c11.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-12-1",
+      "name": "Self Sacrifice",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 12,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Transfer 1 Power :power: to your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Transfer 1 Power :power: to your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c12.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-12-2",
+      "name": "Self Sacrifice",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 12,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Transfer 1 Power :power: to your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Transfer 1 Power :power: to your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c12.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-13-1",
+      "name": "Heal the Wounded",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 13,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 1 HP :heal:."
+      ],
+      "bonus": [
+        "After you add this card to your deck, announce it to the other player and the Golem Heals 3 HP :heal:."
+      ],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Your Partner :partner: Heals 1 HP :heal:."
+        },
+        {
+          "type": "bonus",
+          "text": "After you add this card to your deck, announce it to the other player and the Golem Heals 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c13.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-13-2",
+      "name": "Heal the Wounded",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 13,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Your Partner :partner: Heals 1 HP :heal:."
+      ],
+      "bonus": [
+        "After you add this card to your deck, announce it to the other player and the Golem Heals 3 HP :heal:."
+      ],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Your Partner :partner: Heals 1 HP :heal:."
+        },
+        {
+          "type": "bonus",
+          "text": "After you add this card to your deck, announce it to the other player and the Golem Heals 3 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c13.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-14-1",
+      "name": "Reanimation",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 14,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Apply the effects of the card drawn on your next turn twice."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Apply the effects of the card drawn on your next turn twice."
+        }
+      ],
+      "rulings": [
+        "**Does leftover HP loss carry over to the next Character?** No: the new Character is chosen at the end of the Turn. A doubled Attack from the Golem's Reanimation can't touch a second Character that Turn either.",
+        "**Reanimation:** the next card is activated twice. The second activation is done as though a new Turn were starting for that Fighter (not for their Opponent), against the new state of that Fighter and their Opponents. Tokens assigned during the first activation count.",
+        "**Reanimation and Crippling Touch:** if Crippling Touch removes Reanimation, it still doubles the next card. If it removes the doubled card, that card is still activated twice before removal. Reanimation does nothing to the card after the one removed. Crippling Touch can't be doubled (it is destroyed after use)."
+      ],
+      "image": "images/cards/c14.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-15-1",
+      "name": "Protect the Innocent",
+      "fighter": "golem",
+      "fighterName": "The Golem",
+      "fighterSymbol": "f_golem",
+      "cardNo": 15,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "damage"
+      ],
+      "text": [
+        "Give the Golem token :golem_token: to your Partner :partner: and take 3 Direct Damage :damage:.",
+        "If they already have it, Attack :attack: instead."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_golem",
+          "text": "Give the Golem token :golem_token: to your Partner :partner: and take 3 Direct Damage :damage:.\nIf they already have it, Attack :attack: instead."
+        }
+      ],
+      "rulings": [
+        "**Protect the Innocent is played on the Turn the Golem's Partner is Attacked: does the token protect?** No. It is assigned after the HP loss and works from the start of the next Turn.",
+        "E.G. The Golem reactivates Protect the Innocent: the first activation gave the token to its Partner, so the second activation Attacks its Opponent."
+      ],
+      "image": "images/cards/c15.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-80-1",
+      "name": "...The Harder They Fall",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 80,
+      "kind": "Starting card",
+      "copyLabel": "★ Start · 1 of 2",
+      "starting": true,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "Place a Concentration token :concentration: on your Opponent.",
+        "If your Opponent already has a Concentration token :concentration:, Attack :attack: with the Power :power: of your Opponent then take back the Concentration token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Place a Concentration token :concentration: on your Opponent.\nIf your Opponent already has a Concentration token :concentration:, Attack :attack: with the Power :power: of your Opponent then take back the Concentration token."
+        }
+      ],
+      "rulings": [
+        "A Fighter with a Concentration token can be targeted by Wong Fei-Hung's \"…The Harder They Fall\".",
+        "**His Attack with …The Harder They Fall is Blocked: does he still take back his token?** Yes.",
+        "**His Opponent has fewer Power cubes than him: does he still Attack with the lower Power with …The Harder They Fall?** Yes, even though it is less than his own.",
+        "**He plays …The Harder They Fall and Maman Brijit changes his target with You Are Mine: whose Power counts?** Still Maman Brijit's, his original target."
+      ],
+      "image": "images/cards/c80.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-81-1",
+      "name": "Crippling Touch",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 81,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "After your Opponent's card is resolved, remove it from play.",
+        "THEN remove this card from play."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "After your Opponent's card is resolved, remove it from play.\nTHEN remove this card from play."
+        }
+      ],
+      "rulings": [
+        "**All Legends Must Pass is removed from the Fight by Wong Fei-Hung's Crippling Touch: are the Fey Folk invincible?** Yes!",
+        "**Reanimation and Crippling Touch:** if Crippling Touch removes Reanimation, it still doubles the next card. If it removes the doubled card, that card is still activated twice before removal. Reanimation does nothing to the card after the one removed. Crippling Touch can't be doubled (it is destroyed after use)."
+      ],
+      "image": "images/cards/c81.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-81-2",
+      "name": "Crippling Touch",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 81,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "After your Opponent's card is resolved, remove it from play.",
+        "THEN remove this card from play."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "After your Opponent's card is resolved, remove it from play.\nTHEN remove this card from play."
+        }
+      ],
+      "rulings": [
+        "**All Legends Must Pass is removed from the Fight by Wong Fei-Hung's Crippling Touch: are the Fey Folk invincible?** Yes!",
+        "**Reanimation and Crippling Touch:** if Crippling Touch removes Reanimation, it still doubles the next card. If it removes the doubled card, that card is still activated twice before removal. Reanimation does nothing to the card after the one removed. Crippling Touch can't be doubled (it is destroyed after use)."
+      ],
+      "image": "images/cards/c81.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-82-1",
+      "name": "Ging Bridge",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 82,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "Transfer 2 Power :power: to your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Transfer 2 Power :power: to your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c82.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-83-1",
+      "name": "Tiger Fist",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 83,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Transfer 1 Power :power: to your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Attack :attack:.\nSuccess :success:: Transfer 1 Power :power: to your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c83.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-83-2",
+      "name": "Tiger Fist",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 83,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Success :success:: Transfer 1 Power :power: to your Partner :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Attack :attack:.\nSuccess :success:: Transfer 1 Power :power: to your Partner :partner:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c83.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-84-1",
+      "name": "Chi Focus",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 84,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal",
+        "power"
+      ],
+      "text": [
+        "Gain 1 Power :power:.",
+        "Your Partner Heals 2 HP :heal:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Gain 1 Power :power:.\nYour Partner Heals 2 HP :heal:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c84.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-85-1",
+      "name": "Ging Balance",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 85,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Make your Power :power: equal to your Partner's :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Make your Power :power: equal to your Partner's :partner:."
+        }
+      ],
+      "rulings": [
+        "**His Partner has fewer Power cubes than him: does Ging Balance still change his Power to that amount?** Yes."
+      ],
+      "image": "images/cards/c85.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-85-2",
+      "name": "Ging Balance",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 85,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents' Attacks.",
+        "Success :success:: Make your Power :power: equal to your Partner's :partner:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Block :block: your Opponents' Attacks.\nSuccess :success:: Make your Power :power: equal to your Partner's :partner:."
+        }
+      ],
+      "rulings": [
+        "**His Partner has fewer Power cubes than him: does Ging Balance still change his Power to that amount?** Yes."
+      ],
+      "image": "images/cards/c85.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-86-1",
+      "name": "...The Harder They Fall",
+      "fighter": "wong-fei-hung",
+      "fighterName": "Wong Fei-Hung",
+      "fighterSymbol": "f_wong_fei_hung",
+      "cardNo": 86,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack",
+        "power"
+      ],
+      "text": [
+        "Place a Concentration token :concentration: on your Opponent.",
+        "If your Opponent already has a Concentration token :concentration:, Attack :attack: with the Power :power: of your Opponent then take back the Concentration token."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_wong_fei_hung",
+          "text": "Place a Concentration token :concentration: on your Opponent.\nIf your Opponent already has a Concentration token :concentration:, Attack :attack: with the Power :power: of your Opponent then take back the Concentration token."
+        }
+      ],
+      "rulings": [
+        "A Fighter with a Concentration token can be targeted by Wong Fei-Hung's \"…The Harder They Fall\".",
+        "**His Attack with …The Harder They Fall is Blocked: does he still take back his token?** Yes.",
+        "**His Opponent has fewer Power cubes than him: does he still Attack with the lower Power with …The Harder They Fall?** Yes, even though it is less than his own.",
+        "**He plays …The Harder They Fall and Maman Brijit changes his target with You Are Mine: whose Power counts?** Still Maman Brijit's, his original target."
+      ],
+      "image": "images/cards/c86.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-70-1",
+      "name": "Terror of the Seas",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 70,
+      "kind": "Starting card",
+      "copyLabel": "★ Start",
+      "starting": true,
+      "actions": [
+        "attack",
+        "heal",
+        "damage"
+      ],
+      "text": [
+        "If you have 0 to 7 Ships :ship:: Attack :attack:.",
+        "If you have 8 to 15 Ships :ship:: Heal 2 HP :heal:.",
+        "If you have 20 Ships :ship:: Do Direct Damage :damage: to both of your Opponents equal to their remaining HP minus 1; they ignore all other HP loss and Healing. Go back to 0 Ships :ship:.",
+        "THEN Gain 1 Ship :ship:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "If you have 0 to 7 Ships :ship:: Attack :attack:.\nIf you have 8 to 15 Ships :ship:: Heal 2 HP :heal:.\nIf you have 20 Ships :ship:: Do Direct Damage :damage: to both of your Opponents equal to their remaining HP minus 1; they ignore all other HP loss and Healing. Go back to 0 Ships :ship:.\nTHEN Gain 1 Ship :ship:."
+        }
+      ],
+      "rulings": [
+        "**Terror of the Seas, 20 Ships effect: does it trigger Health track icons?** Yes. It is Direct Damage, so it is also unblockable.",
+        "Milady Unleashes the 1-Direct-Damage-to-all Scheme on the Turn she is reduced to 1 HP by Terror of the Seas: Milady and her Partner ignore it; Ching Shih and her Partner take 1 each. A Healing Scheme is ignored in this situation.",
+        "**Ching Shih plays Terror of the Seas with 16–19 Ships:** nothing happens. She is getting ready for her massive assault at 20!"
+      ],
+      "image": "images/cards/c70.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-71-1",
+      "name": "Join the Fleet!",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 71,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [],
+      "text": [
+        "Gain 2 Ships :ship:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Gain 2 Ships :ship:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c71.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-72-1",
+      "name": "Secret Harbour",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 72,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 3 Ships :ship:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 3 Ships :ship:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c72.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-72-2",
+      "name": "Secret Harbour",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 72,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "block"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 3 Ships :ship:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 3 Ships :ship:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c72.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-73-1",
+      "name": "Outmaneuvered",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 73,
+      "kind": "Fight card",
+      "copyLabel": "1 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Gain 1 Ship :ship:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Attack :attack:.\nGain 1 Ship :ship:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c73.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-73-2",
+      "name": "Outmaneuvered",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 73,
+      "kind": "Fight card",
+      "copyLabel": "2 of 2",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "Gain 1 Ship :ship:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Attack :attack:.\nGain 1 Ship :ship:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c73.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-74-1",
+      "name": "Raiding Party",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 74,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "power"
+      ],
+      "text": [
+        "If you have 0 to 7 Ships :ship:, your Partner :partner: gains 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "If you have 0 to 7 Ships :ship:, your Partner :partner: gains 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c74.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-75-1",
+      "name": "Gunpowder Wine",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 75,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "heal"
+      ],
+      "text": [
+        "Heal 3 HP :heal:.",
+        "If you have 8 to 15 Ships :ship:, your Partner :partner: also Heals 3 HP :heal: too."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Heal 3 HP :heal:.\nIf you have 8 to 15 Ships :ship:, your Partner :partner: also Heals 3 HP :heal: too."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c75.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-76-1",
+      "name": "Revenge of the Red Flag Fleet",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 76,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "attack"
+      ],
+      "text": [
+        "Attack :attack:.",
+        "If you have 8 to 15 Ships :ship:, your Partner :partner: Attacks :attack: too."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Attack :attack:.\nIf you have 8 to 15 Ships :ship:, your Partner :partner: Attacks :attack: too."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c76.webp",
+      "back": "images/cards/back.webp"
+    },
+    {
+      "id": "card-77-1",
+      "name": "Spirited Defense",
+      "fighter": "ching-shih",
+      "fighterName": "Ching Shih",
+      "fighterSymbol": "f_ching_shih",
+      "cardNo": 77,
+      "kind": "Fight card",
+      "copyLabel": "only copy",
+      "starting": false,
+      "actions": [
+        "block",
+        "power"
+      ],
+      "text": [
+        "Block :block: your Opponents’ Attacks.",
+        "Success :success:: Gain 1 Power :power:."
+      ],
+      "bonus": [],
+      "effects": [
+        {
+          "type": "f_ching_shih",
+          "text": "Block :block: your Opponents’ Attacks.\nSuccess :success:: Gain 1 Power :power:."
+        }
+      ],
+      "rulings": [],
+      "image": "images/cards/c77.webp",
+      "back": "images/cards/back.webp"
+    }
+  ]
+}

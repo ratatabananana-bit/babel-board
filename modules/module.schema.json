@@ -260,6 +260,9 @@
               "tileName": { "type": "boolean" },
               "tileSubtitle": { "type": "string", "description": "Template for a second line under the tile name, e.g. \"{initiative}\"." },
               "searchKeyboard": { "enum": ["text", "number"], "default": "text" },
+              "filter": { "$ref": "#/$defs/filter", "description": "3.4.0: a fixed filter every shown item must pass, before search, docks and groups." },
+              "emptyText": { "type": "string", "description": "3.4.0: shown when nothing passes the fixed filter and the search box is empty." },
+              "opens": { "enum": ["sheet", "picture"], "default": "sheet", "description": "3.4.0: picture = a tile opens the full-screen picture viewer (swipe between the grid's items, pinch to zoom) instead of the item sheet." },
               "groups": {
                 "type": "object",
                 "required": ["path", "by"],
