@@ -59,7 +59,7 @@ An image value is either an `https://…` link or a relative path inside the mod
 | `format` | Always `1`. |
 | `id` | Lowercase letters, digits, `-`, `_`, `.`. Saved progress is kept per id: never change it. |
 | `name`, `version` | Shown in the Library. Raise `version` (`1.0.1`, `1.1.0`…) for every update. |
-| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs. |
+| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs, `"3.5.0"` for `~~small~~` runs. |
 | `icon` | Round game icon (square picture works best). |
 | `players`, `source` | Free text. |
 | `collections` | Lists of items, see below. |
@@ -157,6 +157,12 @@ viewer: pinch to zoom, flip button for a back picture), name, subtitle, then:
 - **Bold** (3.4.0): `**…**` draws the run in bold. Use it for the keyword before a colon in rules
   prose (`"**Attack :attack::** the other player's Active Fighter loses…"`) so a reader can tell
   the term from its explanation.
+- **Small** (3.5.0): `~~…~~` draws the run smaller (0.86 of the line), in regular weight and a
+  muted colour; bold, italics and symbols inside it still work. It is made for a translation set
+  on the line under its original: `"Knows every evil player.\n~~知道所有邪恶玩家。~~"`. A run never
+  spans a line break, so a two-line text glosses each line on its own. Flow `emptyText` takes the
+  same markers since 3.5.0. Plain labels (titles, chips, buttons, tab names) don't: write them
+  as `"Setup · 准备"`. *Avalon 阿瓦隆* (`avalon-zh`) is the worked example.
 - **Filter**: `{"zone": "field", "where": [{"path": "effects.type", "has": "active"}]}`.
   `zone` (optional) keeps items currently in that zone. Each `where` rule needs `has` (any
   value at the path equals it), `equals` (exactly one value, equal to it) or `inZone` (3.2.0:

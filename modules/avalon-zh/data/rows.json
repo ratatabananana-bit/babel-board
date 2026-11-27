@@ -1,0 +1,1216 @@
+{
+  "items": [
+    {
+      "id": "setup.board",
+      "step": "setup",
+      "name": "Tableau for your player count in the middle\n~~把对应人数的计分板放在桌子中间~~",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.votes",
+      "step": "setup",
+      "name": "Each player takes an Approve and a Reject token\n~~每人拿一个赞成和一个反对标记~~",
+      "sub": "Every team vote uses them.\n~~每次组队投票都用它们。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "setup.leader",
+      "step": "setup",
+      "name": "A random player takes the Leader token :leader:\n~~随机一名玩家拿队长标记 :leader:~~",
+      "sub": "The Leader usually reads the night script.\n~~通常由队长念夜晚台词。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "setup.lady",
+      "step": "setup",
+      "name": "Lady of the Lake :lady: to the player on the Leader's right\n~~湖中仙女 :lady: 交给队长右手边的玩家~~",
+      "sub": "She is first used after Quest 2.\n~~第2次任务后首次使用。~~",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "setup.lancelot1",
+      "step": "setup",
+      "name": "Lancelot Variant 1: shuffle the allegiance cards\n~~兰斯洛特变体1：洗匀忠诚卡~~",
+      "sub": "4 No Change and 2 Switch Allegiance, face down beside the tableau.\n~~4张「不变」和2张「转换阵营」，背面朝上放在计分板旁。~~",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "setup.lancelot2",
+      "step": "setup",
+      "name": "Lancelot Variant 2: deal the allegiance cards\n~~兰斯洛特变体2：发放忠诚卡~~",
+      "sub": "Shuffle 5 No Change and 2 Switch Allegiance. Deal 5 face up, one above each Quest; box the other 2.\n~~洗匀5张「不变」和2张「转换阵营」。正面朝上发5张，每个任务上方1张；其余2张放回盒中。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "setup.fill",
+      "step": "setup",
+      "name": "Fill each side with Loyal Servants and Minions\n~~用忠臣和爪牙补足双方人数~~",
+      "sub": "Good and evil counts in How this phase works below.\n~~正邪人数见下方「How this phase works」。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.deal",
+      "step": "setup",
+      "name": "Shuffle the character cards and deal one face down to each player\n~~洗匀角色牌，每人背面朝上发一张~~",
+      "sub": "One card per player.\n~~每人一张。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.look",
+      "step": "setup",
+      "name": "Everyone looks at their card in secret\n~~每人偷偷查看自己的牌~~",
+      "sub": "Then lays it face down in front of them.\n~~然后背面朝上放在面前。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/open.webp"
+    },
+    {
+      "id": "q1.target",
+      "step": "q1",
+      "name": "Targeting: the Leader also picks the Quest\n~~自选任务：队长同时选择任务~~",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q1.lancelot1",
+      "step": "q1",
+      "name": "Lancelot Variant 1: turn the top allegiance card\n~~兰斯洛特变体1：翻开顶部的忠诚卡~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.\n~~「转换阵营」：两名兰斯洛特秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q1.lancelot2",
+      "step": "q1",
+      "name": "Lancelot Variant 2: look at the card above this Quest\n~~兰斯洛特变体2：查看本任务上方的牌~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.\n~~「转换阵营」：两名兰斯洛特现在秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q1.team",
+      "step": "q1",
+      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
+      "sub": "2 players; 3 with 8 or more players. The Leader hands out the Team tokens and may pick themselves.\n~~2人；8人及以上为3人。队长分发组队标记，可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q1.talk",
+      "step": "q1",
+      "name": "Everyone discusses the team\n~~所有人讨论这支队伍~~",
+      "sub": "Claims, doubts and bluffs are all allowed.\n~~声明身份、提出怀疑、虚张声势都可以。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q1.vote",
+      "step": "q1",
+      "name": "Everyone votes at once\n~~所有人同时投票~~",
+      "sub": "Choose Approve or Reject face down, then all reveal together.\n~~背面朝下选择赞成或反对，然后一起亮出。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q1.result",
+      "step": "q1",
+      "name": "Approved or rejected?\n~~通过还是否决？~~",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n~~**通过**（超过半数玩家赞成）：继续往下。~~\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n~~**否决**（半数或更少；平票即否决）：投票轨前进一格，队长传给左手边的玩家，新队长重新组队。~~\n**5th rejection on this Quest:** Evil wins.\n~~**本次任务第5次否决：**邪恶方获胜。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q1.cards",
+      "step": "q1",
+      "name": "Each team member plays a Quest card face down\n~~每名队员背面朝下打出一张任务卡~~",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.\n~~正义方必须出 :success: 成功。邪恶方可选 :success: 成功或 :fail: 失败。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q1.lancelotcards",
+      "step": "q1",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail\n~~兰斯洛特变体2：正义兰斯洛特出成功，邪恶兰斯洛特出失败~~",
+      "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q1.reveal",
+      "step": "q1",
+      "name": "The Leader shuffles the played cards and reveals them\n~~队长洗匀打出的牌并翻开~~",
+      "sub": "Gather the unplayed cards apart, face down.\n~~没打出的牌背面朝上另外收好。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q1.score",
+      "step": "q1",
+      "name": "Did the Quest succeed?\n~~任务成功了吗？~~",
+      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Any Fail card:** red score marker.\n~~**出现任何失败：**放红色计分标记。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q1.next",
+      "step": "q1",
+      "name": "The Leader passes left; Round marker to the next Quest\n~~队长传给左手边玩家；回合标记移到下一个任务~~",
+      "sub": "The vote track goes back to its first space.\n~~投票标记回到投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q2.target",
+      "step": "q2",
+      "name": "Targeting: the Leader also picks the Quest\n~~自选任务：队长同时选择任务~~",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q2.lancelot1",
+      "step": "q2",
+      "name": "Lancelot Variant 1: turn the top allegiance card\n~~兰斯洛特变体1：翻开顶部的忠诚卡~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.\n~~「转换阵营」：两名兰斯洛特秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q2.lancelot2",
+      "step": "q2",
+      "name": "Lancelot Variant 2: look at the card above this Quest\n~~兰斯洛特变体2：查看本任务上方的牌~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.\n~~「转换阵营」：两名兰斯洛特现在秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q2.team",
+      "step": "q2",
+      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
+      "sub": "3 players; 4 with 8 or more players. The Leader hands out the Team tokens and may pick themselves.\n~~3人；8人及以上为4人。队长分发组队标记，可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q2.talk",
+      "step": "q2",
+      "name": "Everyone discusses the team\n~~所有人讨论这支队伍~~",
+      "sub": "Claims, doubts and bluffs are all allowed.\n~~声明身份、提出怀疑、虚张声势都可以。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q2.vote",
+      "step": "q2",
+      "name": "Everyone votes at once\n~~所有人同时投票~~",
+      "sub": "Choose Approve or Reject face down, then all reveal together.\n~~背面朝下选择赞成或反对，然后一起亮出。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q2.result",
+      "step": "q2",
+      "name": "Approved or rejected?\n~~通过还是否决？~~",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n~~**通过**（超过半数玩家赞成）：继续往下。~~\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n~~**否决**（半数或更少；平票即否决）：投票轨前进一格，队长传给左手边的玩家，新队长重新组队。~~\n**5th rejection on this Quest:** Evil wins.\n~~**本次任务第5次否决：**邪恶方获胜。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q2.cards",
+      "step": "q2",
+      "name": "Each team member plays a Quest card face down\n~~每名队员背面朝下打出一张任务卡~~",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.\n~~正义方必须出 :success: 成功。邪恶方可选 :success: 成功或 :fail: 失败。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q2.lancelotcards",
+      "step": "q2",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail\n~~兰斯洛特变体2：正义兰斯洛特出成功，邪恶兰斯洛特出失败~~",
+      "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q2.reveal",
+      "step": "q2",
+      "name": "The Leader shuffles the played cards and reveals them\n~~队长洗匀打出的牌并翻开~~",
+      "sub": "Gather the unplayed cards apart, face down.\n~~没打出的牌背面朝上另外收好。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q2.score",
+      "step": "q2",
+      "name": "Did the Quest succeed?\n~~任务成功了吗？~~",
+      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Any Fail card:** red score marker.\n~~**出现任何失败：**放红色计分标记。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q2.lady",
+      "step": "q2",
+      "name": "Lady of the Lake :lady:: the holder examines one player\n~~湖中仙女 :lady:：持有者查验一名玩家~~",
+      "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.\n~~该玩家交出阵营卡，然后接过湖中仙女。持有过她的人不能被查验。~~",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "q2.next",
+      "step": "q2",
+      "name": "The Leader passes left; Round marker to the next Quest\n~~队长传给左手边玩家；回合标记移到下一个任务~~",
+      "sub": "The vote track goes back to its first space.\n~~投票标记回到投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q3.target",
+      "step": "q3",
+      "name": "Targeting: the Leader also picks the Quest\n~~自选任务：队长同时选择任务~~",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q3.lancelot1",
+      "step": "q3",
+      "name": "Lancelot Variant 1: turn the top allegiance card\n~~兰斯洛特变体1：翻开顶部的忠诚卡~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.\n~~「转换阵营」：两名兰斯洛特秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q3.lancelot2",
+      "step": "q3",
+      "name": "Lancelot Variant 2: look at the card above this Quest\n~~兰斯洛特变体2：查看本任务上方的牌~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.\n~~「转换阵营」：两名兰斯洛特现在秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q3.team",
+      "step": "q3",
+      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
+      "sub": "2 with 5 players, 4 with 6, 3 with 7, 4 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.\n~~5人局2人，6人局4人，7人局3人，8至10人局4人。队长分发组队标记，可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q3.talk",
+      "step": "q3",
+      "name": "Everyone discusses the team\n~~所有人讨论这支队伍~~",
+      "sub": "Claims, doubts and bluffs are all allowed.\n~~声明身份、提出怀疑、虚张声势都可以。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q3.vote",
+      "step": "q3",
+      "name": "Everyone votes at once\n~~所有人同时投票~~",
+      "sub": "Choose Approve or Reject face down, then all reveal together.\n~~背面朝下选择赞成或反对，然后一起亮出。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q3.result",
+      "step": "q3",
+      "name": "Approved or rejected?\n~~通过还是否决？~~",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n~~**通过**（超过半数玩家赞成）：继续往下。~~\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n~~**否决**（半数或更少；平票即否决）：投票轨前进一格，队长传给左手边的玩家，新队长重新组队。~~\n**5th rejection on this Quest:** Evil wins.\n~~**本次任务第5次否决：**邪恶方获胜。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q3.cards",
+      "step": "q3",
+      "name": "Each team member plays a Quest card face down\n~~每名队员背面朝下打出一张任务卡~~",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.\n~~正义方必须出 :success: 成功。邪恶方可选 :success: 成功或 :fail: 失败。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q3.lancelotcards",
+      "step": "q3",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail\n~~兰斯洛特变体2：正义兰斯洛特出成功，邪恶兰斯洛特出失败~~",
+      "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q3.reveal",
+      "step": "q3",
+      "name": "The Leader shuffles the played cards and reveals them\n~~队长洗匀打出的牌并翻开~~",
+      "sub": "Gather the unplayed cards apart, face down.\n~~没打出的牌背面朝上另外收好。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q3.score",
+      "step": "q3",
+      "name": "Did the Quest succeed?\n~~任务成功了吗？~~",
+      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Any Fail card:** red score marker.\n~~**出现任何失败：**放红色计分标记。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q3.end",
+      "step": "q3",
+      "name": "Is the game over?\n~~游戏结束了吗？~~",
+      "sub": "**3 Fails:** Evil wins.\n~~**3次失败：**邪恶方获胜。~~\n**3 Successes:** Good wins, but with Merlin in the game go to the Merlin step first.\n~~**3次成功：**正义方获胜；但若有梅林，先进入「Merlin」刺杀步骤。~~\n**Neither yet:** carry on.\n~~**都还没有：**继续游戏。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q3.lady",
+      "step": "q3",
+      "name": "Lady of the Lake :lady:: the holder examines one player\n~~湖中仙女 :lady:：持有者查验一名玩家~~",
+      "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.\n~~该玩家交出阵营卡，然后接过湖中仙女。持有过她的人不能被查验。~~",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "q3.next",
+      "step": "q3",
+      "name": "The Leader passes left; Round marker to the next Quest\n~~队长传给左手边玩家；回合标记移到下一个任务~~",
+      "sub": "The vote track goes back to its first space.\n~~投票标记回到投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q4.target",
+      "step": "q4",
+      "name": "Targeting: the Leader also picks the Quest\n~~自选任务：队长同时选择任务~~",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q4.lancelot1",
+      "step": "q4",
+      "name": "Lancelot Variant 1: turn the top allegiance card\n~~兰斯洛特变体1：翻开顶部的忠诚卡~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.\n~~「转换阵营」：两名兰斯洛特秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q4.lancelot2",
+      "step": "q4",
+      "name": "Lancelot Variant 2: look at the card above this Quest\n~~兰斯洛特变体2：查看本任务上方的牌~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.\n~~「转换阵营」：两名兰斯洛特现在秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q4.team",
+      "step": "q4",
+      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
+      "sub": "3 with 5 or 6 players, 4 with 7, 5 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.\n~~5或6人局3人，7人局4人，8至10人局5人。队长分发组队标记，可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q4.talk",
+      "step": "q4",
+      "name": "Everyone discusses the team\n~~所有人讨论这支队伍~~",
+      "sub": "Claims, doubts and bluffs are all allowed.\n~~声明身份、提出怀疑、虚张声势都可以。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q4.vote",
+      "step": "q4",
+      "name": "Everyone votes at once\n~~所有人同时投票~~",
+      "sub": "Choose Approve or Reject face down, then all reveal together.\n~~背面朝下选择赞成或反对，然后一起亮出。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q4.result",
+      "step": "q4",
+      "name": "Approved or rejected?\n~~通过还是否决？~~",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n~~**通过**（超过半数玩家赞成）：继续往下。~~\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n~~**否决**（半数或更少；平票即否决）：投票轨前进一格，队长传给左手边的玩家，新队长重新组队。~~\n**5th rejection on this Quest:** Evil wins.\n~~**本次任务第5次否决：**邪恶方获胜。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.cards",
+      "step": "q4",
+      "name": "Each team member plays a Quest card face down\n~~每名队员背面朝下打出一张任务卡~~",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.\n~~正义方必须出 :success: 成功。邪恶方可选 :success: 成功或 :fail: 失败。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q4.lancelotcards",
+      "step": "q4",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail\n~~兰斯洛特变体2：正义兰斯洛特出成功，邪恶兰斯洛特出失败~~",
+      "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q4.reveal",
+      "step": "q4",
+      "name": "The Leader shuffles the played cards and reveals them\n~~队长洗匀打出的牌并翻开~~",
+      "sub": "Gather the unplayed cards apart, face down.\n~~没打出的牌背面朝上另外收好。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q4.score",
+      "step": "q4",
+      "name": "Did the Quest succeed?\n~~任务成功了吗？~~",
+      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Fail:** red score marker. With 7 or more players this Quest needs 2 Fail cards to fail; with 5 or 6, one is enough.\n~~**失败：**放红色计分标记。7人及以上时，本任务需2张失败才算失败；5或6人局1张即可。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.end",
+      "step": "q4",
+      "name": "Is the game over?\n~~游戏结束了吗？~~",
+      "sub": "**3 Fails:** Evil wins.\n~~**3次失败：**邪恶方获胜。~~\n**3 Successes:** Good wins, but with Merlin in the game go to the Merlin step first.\n~~**3次成功：**正义方获胜；但若有梅林，先进入「Merlin」刺杀步骤。~~\n**Neither yet:** carry on.\n~~**都还没有：**继续游戏。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.lady",
+      "step": "q4",
+      "name": "Lady of the Lake :lady:: the holder examines one player\n~~湖中仙女 :lady:：持有者查验一名玩家~~",
+      "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.\n~~该玩家交出阵营卡，然后接过湖中仙女。持有过她的人不能被查验。~~",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "q4.next",
+      "step": "q4",
+      "name": "The Leader passes left; Round marker to the next Quest\n~~队长传给左手边玩家；回合标记移到下一个任务~~",
+      "sub": "The vote track goes back to its first space.\n~~投票标记回到投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q5.target",
+      "step": "q5",
+      "name": "Targeting: the Leader also picks the Quest\n~~自选任务：队长同时选择任务~~",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q5.lancelot1",
+      "step": "q5",
+      "name": "Lancelot Variant 1: turn the top allegiance card\n~~兰斯洛特变体1：翻开顶部的忠诚卡~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.\n~~「转换阵营」：两名兰斯洛特秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q5.lancelot2",
+      "step": "q5",
+      "name": "Lancelot Variant 2: look at the card above this Quest\n~~兰斯洛特变体2：查看本任务上方的牌~~",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.\n~~「转换阵营」：两名兰斯洛特现在秘密互换阵营。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q5.team",
+      "step": "q5",
+      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
+      "sub": "3 with 5 players, 4 with 6 or 7, 5 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.\n~~5人局3人，6或7人局4人，8至10人局5人。队长分发组队标记，可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q5.talk",
+      "step": "q5",
+      "name": "Everyone discusses the team\n~~所有人讨论这支队伍~~",
+      "sub": "Claims, doubts and bluffs are all allowed.\n~~声明身份、提出怀疑、虚张声势都可以。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q5.vote",
+      "step": "q5",
+      "name": "Everyone votes at once\n~~所有人同时投票~~",
+      "sub": "Choose Approve or Reject face down, then all reveal together.\n~~背面朝下选择赞成或反对，然后一起亮出。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q5.result",
+      "step": "q5",
+      "name": "Approved or rejected?\n~~通过还是否决？~~",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n~~**通过**（超过半数玩家赞成）：继续往下。~~\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n~~**否决**（半数或更少；平票即否决）：投票轨前进一格，队长传给左手边的玩家，新队长重新组队。~~\n**5th rejection on this Quest:** Evil wins.\n~~**本次任务第5次否决：**邪恶方获胜。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q5.cards",
+      "step": "q5",
+      "name": "Each team member plays a Quest card face down\n~~每名队员背面朝下打出一张任务卡~~",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.\n~~正义方必须出 :success: 成功。邪恶方可选 :success: 成功或 :fail: 失败。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q5.lancelotcards",
+      "step": "q5",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail\n~~兰斯洛特变体2：正义兰斯洛特出成功，邪恶兰斯洛特出失败~~",
+      "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q5.reveal",
+      "step": "q5",
+      "name": "The Leader shuffles the played cards and reveals them\n~~队长洗匀打出的牌并翻开~~",
+      "sub": "Gather the unplayed cards apart, face down.\n~~没打出的牌背面朝上另外收好。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q5.score",
+      "step": "q5",
+      "name": "Did the Quest succeed?\n~~任务成功了吗？~~",
+      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Any Fail card:** red score marker.\n~~**出现任何失败：**放红色计分标记。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q5.end",
+      "step": "q5",
+      "name": "Who won?\n~~谁赢了？~~",
+      "sub": "**3 Fails:** Evil wins.\n~~**3次失败：**邪恶方获胜。~~\n**3 Successes:** Good wins, but with Merlin in the game go to the Merlin step first.\n~~**3次成功：**正义方获胜；但若有梅林，先进入「Merlin」刺杀步骤。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "merlin.talk",
+      "step": "merlin",
+      "name": "The evil players talk it over\n~~邪恶玩家一起商量~~",
+      "sub": "No character cards are shown.\n~~不展示角色牌。~~",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "merlin.name",
+      "step": "merlin",
+      "name": "The Assassin names one good player as Merlin\n~~刺客指认一名正义玩家为梅林~~",
+      "sub": "One guess only.\n~~只有一次机会。~~",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/dagger.webp"
+    },
+    {
+      "id": "merlin.result",
+      "step": "merlin",
+      "name": "Did the Assassin find Merlin?\n~~刺客找到梅林了吗？~~",
+      "sub": "**Merlin named:** Evil wins.\n~~**指认正确：**邪恶方获胜。~~\n**Missed:** Good wins.\n~~**指认错误：**正义方获胜。~~",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "merlin.reveal",
+      "step": "merlin",
+      "name": "Everyone reveals their character\n~~所有人亮出角色~~",
+      "sub": "Next game keeps the same characters.\n~~下一局保留相同的角色。~~",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/open.webp"
+    }
+  ]
+}

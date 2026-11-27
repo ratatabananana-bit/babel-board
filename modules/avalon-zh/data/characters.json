@@ -1,0 +1,421 @@
+{
+  "items": [
+    {
+      "id": "merlin",
+      "name": "Merlin",
+      "team": "good",
+      "side": "Good · 正义方",
+      "subtitle": "Core character",
+      "image": "images/roles/merlin.webp",
+      "players": "Any player count · 任意人数",
+      "box": "1 card · 1张",
+      "power": [
+        "Knows every evil player, except Mordred.\n~~知道所有邪恶玩家，莫德雷德除外。~~",
+        "**Must stay hidden:** if Good completes 3 Quests, the Assassin gets one guess at who Merlin is, and a right guess wins the game for Evil.\n~~**必须隐藏身份：**正义方完成3次任务后，刺客有一次机会指认梅林，猜中则邪恶方获胜。~~"
+      ],
+      "night": [
+        "Opens their eyes while the evil players hold a thumb up with their eyes closed, and so learns who is evil. Oberon shows a thumb too; Mordred never does.\n~~邪恶玩家闭眼竖起拇指时，梅林睁眼看到他们，从而知道谁是坏人。奥伯伦也会竖拇指；莫德雷德从不竖。~~",
+        "With Percival: holds a thumb up, eyes closed, so Percival can see who Merlin is.\n~~有派西维尔时：梅林闭眼竖起拇指，让派西维尔看到谁是梅林。~~"
+      ],
+      "pairing": [
+        "Play Merlin with the Assassin. Without the Assassin card, name another evil character to make the final guess.\n~~梅林要和刺客一起使用。没有刺客牌时，指定另一名邪恶角色做最后的指认。~~",
+        "Merlin is in most games, but the game also works without him.\n~~大多数对局都有梅林，但没有他也能玩。~~"
+      ],
+      "tips": [
+        "Steer without being obvious: vote against teams with evil players, raise doubts, let others reach the answer.\n~~暗中引导，别太明显：反对有坏人的队伍，提出疑点，让别人自己得出答案。~~",
+        "Being right every time gets you assassinated. Now and then stay quiet or back a doubtful team.\n~~每次都判断正确会被刺杀。偶尔保持沉默，或支持一支可疑的队伍。~~"
+      ],
+      "rulings": [
+        "Merlin plays only Success, like every good player.\n~~梅林和所有正义玩家一样，只能出成功。~~",
+        "Merlin learns who is evil, not which evil character each one is.\n~~梅林只知道谁是坏人，不知道每个人具体是哪个邪恶角色。~~"
+      ],
+      "verified": true,
+      "nameZh": "梅林",
+      "kind": "Core character · 基础角色"
+    },
+    {
+      "id": "percival",
+      "name": "Percival",
+      "team": "good",
+      "side": "Good · 正义方",
+      "subtitle": "Optional character",
+      "image": "images/roles/percival.webp",
+      "players": "Any player count · 任意人数",
+      "box": "1 card · 1张",
+      "power": [
+        "Knows who Merlin is.\n~~知道谁是梅林。~~",
+        "With Morgana in the game, sees two players and can't tell which one is Merlin.\n~~若有莫甘娜，会看到两名玩家，分不清哪个是梅林。~~"
+      ],
+      "night": [
+        "After Merlin closes their eyes, opens their eyes and sees the thumbs of Merlin and Morgana.\n~~梅林闭眼后，派西维尔睁眼，看到梅林和莫甘娜竖起的拇指。~~"
+      ],
+      "pairing": [
+        "Makes Good stronger. With 5 players, add Mordred or Morgana when you add Percival.\n~~增强正义方。5人局加入派西维尔时，同时加入莫德雷德或莫甘娜。~~",
+        "Morgana needs Percival in the game.\n~~使用莫甘娜时必须有派西维尔。~~"
+      ],
+      "tips": [
+        "Shield Merlin: act as if you know things, so the Assassin looks at you.\n~~保护梅林：表现得像知道内情，吸引刺客的注意。~~",
+        "With Morgana, watch both candidates: the one who keeps backing teams that fail is Morgana.\n~~有莫甘娜时，观察两名候选人：总支持失败队伍的那个是莫甘娜。~~"
+      ],
+      "verified": true,
+      "nameZh": "派西维尔",
+      "kind": "Optional character · 可选角色"
+    },
+    {
+      "id": "servant",
+      "name": "Loyal Servant of Arthur",
+      "team": "good",
+      "side": "Good · 正义方",
+      "subtitle": "Core character",
+      "image": "images/roles/servant.webp",
+      "players": "Any player count · 任意人数",
+      "box": "5 cards · 5张",
+      "power": [
+        "No special power. Starts knowing only their own side.\n~~没有特殊能力。开局只知道自己的阵营。~~"
+      ],
+      "night": [
+        "Keeps their eyes closed all night.\n~~整个夜晚都闭着眼。~~"
+      ],
+      "pairing": [
+        "Fill the good side with Loyal Servants once the special good characters are in.\n~~放入特殊正义角色后，用亚瑟的忠臣补足正义方人数。~~"
+      ],
+      "tips": [
+        "Watch the votes and the Quest results, and ask people why they voted as they did.\n~~留意投票和任务结果，问问大家为什么这样投票。~~",
+        "Rejecting a team is not proof of evil: good tables often reject 3 or more teams before agreeing.\n~~反对一支队伍不代表是坏人：好人常常否决3支以上的队伍才达成一致。~~"
+      ],
+      "verified": true,
+      "nameZh": "亚瑟的忠臣",
+      "kind": "Core character · 基础角色"
+    },
+    {
+      "id": "lancelot-good",
+      "name": "Good Lancelot",
+      "team": "good",
+      "side": "Good · 正义方",
+      "subtitle": "Optional character",
+      "image": "images/roles/lancelot-good.webp",
+      "players": "7 or more players · 7人及以上",
+      "box": "1 card (Big Box and some editions) · 1张（大盒版及部分版本）",
+      "power": [
+        "Loyal to Arthur at the start.\n~~开局效忠亚瑟。~~",
+        "With Lancelot Variant 1 or 2 he may change sides with Evil Lancelot during the game: his goal and the Quest cards he may play change with him.\n~~使用兰斯洛特变体1或2时，他可能在游戏中与邪恶兰斯洛特互换阵营：目标和可出的任务卡随之改变。~~"
+      ],
+      "night": [
+        "**Lancelots know each other:** opens their eyes at the end of the night and finds Evil Lancelot.\n~~**兰斯洛特互相认识：**夜晚结束时睁眼，找到邪恶兰斯洛特。~~",
+        "**Variants 1 and 2:** keeps their eyes closed all night.\n~~**变体1和2：**整个夜晚都闭着眼。~~"
+      ],
+      "pairing": [
+        "Always use both Lancelots, in place of one good and one evil card.\n~~两名兰斯洛特总是一起使用，替换一张正义牌和一张邪恶牌。~~",
+        "Pick how they play in Characters, Optional rules: Lancelots know each other, Variant 1 or Variant 2.\n~~在「Characters」的可选规则里选一种玩法：兰斯洛特互相认识、变体1或变体2。~~"
+      ],
+      "rulings": [
+        "The Lancelot cards are never exchanged: a switch is secret and changes only allegiance.\n~~兰斯洛特的角色牌从不交换：转换是秘密的，只改变阵营。~~"
+      ],
+      "verified": true,
+      "nameZh": "正义兰斯洛特",
+      "kind": "Optional character · 可选角色"
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "team": "evil",
+      "side": "Evil · 邪恶方",
+      "subtitle": "Core character",
+      "image": "images/roles/assassin.webp",
+      "players": "Any player count · 任意人数",
+      "box": "1 card · 1张",
+      "power": [
+        "A Minion of Mordred.\n~~莫德雷德的爪牙之一。~~",
+        "If Good completes 3 Quests, the Assassin names one good player as Merlin. A right guess wins the game for Evil.\n~~若正义方完成3次任务，刺客指认一名正义玩家为梅林。猜中则邪恶方获胜。~~"
+      ],
+      "night": [
+        "Opens their eyes with the Minions to see who else is evil.\n~~与爪牙们一起睁眼，看看还有谁是坏人。~~",
+        "Then, eyes closed again, holds a thumb up so Merlin can see that they are evil. They do not learn who Merlin is.\n~~然后再次闭眼并竖起拇指，让梅林看到自己是坏人。他们不会知道谁是梅林。~~"
+      ],
+      "pairing": [
+        "Comes with Merlin.\n~~与梅林搭配使用。~~"
+      ],
+      "tips": [
+        "During the game, note who seems to know too much and who protects whom.\n~~游戏中留意谁好像知道得太多，谁在保护谁。~~"
+      ],
+      "rulings": [
+        "Plays Success or Fail like any evil player.\n~~和其他邪恶玩家一样，可出成功或失败。~~",
+        "The guess comes only after the third successful Quest. The evil players may talk it over first; the Assassin decides.\n~~只有在第三次任务成功后才进行指认。邪恶玩家可以先商量，由刺客决定。~~"
+      ],
+      "verified": true,
+      "nameZh": "刺客",
+      "kind": "Core character · 基础角色"
+    },
+    {
+      "id": "morgana",
+      "name": "Morgana",
+      "team": "evil",
+      "side": "Evil · 邪恶方",
+      "subtitle": "Optional character",
+      "image": "images/roles/morgana.webp",
+      "players": "Any player count · 任意人数",
+      "box": "1 card · 1张",
+      "power": [
+        "Looks like Merlin to Percival: both hold a thumb up for Percival to see, and Percival can't tell them apart.\n~~在派西维尔眼中像梅林：两人都竖起拇指给派西维尔看，他分不清谁是谁。~~"
+      ],
+      "night": [
+        "Opens their eyes with the Minions to see who else is evil.\n~~与爪牙们一起睁眼，看看还有谁是坏人。~~",
+        "Then, eyes closed, holds a thumb up so Merlin can see them.\n~~然后闭眼竖起拇指，让梅林看到。~~",
+        "Holds a thumb up again, together with Merlin, so Percival sees two thumbs.\n~~之后与梅林一起再次竖起拇指，让派西维尔看到两个拇指。~~"
+      ],
+      "pairing": [
+        "Use only with Percival. Makes Evil stronger.\n~~只能与派西维尔一起使用。增强邪恶方。~~"
+      ],
+      "tips": [
+        "Play Merlin: win Percival's trust, then steer good players onto teams with evil on them.\n~~扮演梅林：赢得派西维尔的信任，再引导好人加入有坏人的队伍。~~"
+      ],
+      "verified": true,
+      "nameZh": "莫甘娜",
+      "kind": "Optional character · 可选角色"
+    },
+    {
+      "id": "mordred",
+      "name": "Mordred",
+      "team": "evil",
+      "side": "Evil · 邪恶方",
+      "subtitle": "Optional character",
+      "image": "images/roles/mordred.webp",
+      "players": "Any player count · 任意人数",
+      "box": "1 card · 1张",
+      "power": [
+        "Hidden from Merlin: the one evil player Merlin does not see.\n~~对梅林隐藏：梅林唯一看不到的邪恶玩家。~~"
+      ],
+      "night": [
+        "Opens their eyes with the Minions to see who else is evil, but keeps their thumb down when the others show theirs to Merlin.\n~~与爪牙们一起睁眼确认同伴，但其他人向梅林竖拇指时，他不竖。~~"
+      ],
+      "pairing": [
+        "Makes Evil stronger. With Percival and 5 players, add Mordred or Morgana.\n~~增强邪恶方。5人局且有派西维尔时，加入莫德雷德或莫甘娜。~~"
+      ],
+      "tips": [
+        "Merlin can't warn anyone about you, so you can afford to look like the most trustworthy player at the table.\n~~梅林无法提醒别人提防你，所以你可以扮成桌上最可信的人。~~"
+      ],
+      "rulings": [
+        "Mordred still hands over the Evil loyalty card to the Lady of the Lake.\n~~面对湖中仙女时，莫德雷德仍要交出邪恶阵营卡。~~"
+      ],
+      "verified": true,
+      "nameZh": "莫德雷德",
+      "kind": "Optional character · 可选角色"
+    },
+    {
+      "id": "oberon",
+      "name": "Oberon",
+      "team": "evil",
+      "side": "Evil · 邪恶方",
+      "subtitle": "Optional character",
+      "image": "images/roles/oberon.webp",
+      "players": "Best with 7 or more · 最适合7人及以上",
+      "box": "1 card · 1张",
+      "power": [
+        "Evil, but alone: doesn't learn the other evil players, and they don't learn Oberon.\n~~邪恶，但独来独往：不知道其他邪恶玩家，他们也不知道奥伯伦。~~",
+        "Merlin does see Oberon.\n~~梅林能看到奥伯伦。~~"
+      ],
+      "night": [
+        "Keeps their eyes closed while the Minions look around.\n~~爪牙们睁眼互认时，他保持闭眼。~~",
+        "Holds a thumb up with the other evil players, eyes closed, so Merlin sees Oberon too.\n~~与其他邪恶玩家一起闭眼竖拇指，让梅林也看到奥伯伦。~~"
+      ],
+      "pairing": [
+        "Makes Good stronger: Evil loses a player who can coordinate.\n~~增强正义方：邪恶方少了一个能配合的人。~~"
+      ],
+      "tips": [
+        "Find your partners from votes and Quest results, then signal who you are.\n~~通过投票和任务结果找到同伴，再暗示自己的身份。~~"
+      ],
+      "verified": true,
+      "nameZh": "奥伯伦",
+      "kind": "Optional character · 可选角色"
+    },
+    {
+      "id": "minion",
+      "name": "Minion of Mordred",
+      "team": "evil",
+      "side": "Evil · 邪恶方",
+      "subtitle": "Core character",
+      "image": "images/roles/minion.webp",
+      "players": "Any player count · 任意人数",
+      "box": "3 cards · 3张",
+      "power": [
+        "No special power. Knows the other evil players (except Oberon).\n~~没有特殊能力。知道其他邪恶玩家（奥伯伦除外）。~~"
+      ],
+      "night": [
+        "Opens their eyes to see the other evil players.\n~~睁眼确认其他邪恶玩家。~~",
+        "Then, eyes closed, holds a thumb up so Merlin can see them. They do not learn who Merlin is.\n~~然后闭眼竖起拇指，让梅林看到。他们不会知道谁是梅林。~~"
+      ],
+      "pairing": [
+        "Fill the evil side with Minions once the special evil characters are in.\n~~放入特殊邪恶角色后，用爪牙补足邪恶方人数。~~"
+      ],
+      "tips": [
+        "You don't have to Fail every Quest: a Success can buy trust for a later one.\n~~不必每次任务都出失败：出一次成功能为之后赢得信任。~~",
+        "On a team with another evil player, two Fail cards expose both of you.\n~~和另一名坏人同队时，两张失败会同时暴露你们俩。~~"
+      ],
+      "verified": true,
+      "nameZh": "莫德雷德的爪牙",
+      "kind": "Core character · 基础角色"
+    },
+    {
+      "id": "lancelot-evil",
+      "name": "Evil Lancelot",
+      "team": "evil",
+      "side": "Evil · 邪恶方",
+      "subtitle": "Optional character",
+      "image": "images/roles/lancelot-evil.webp",
+      "players": "7 or more players · 7人及以上",
+      "box": "1 card (Big Box and some editions) · 1张（大盒版及部分版本）",
+      "power": [
+        "A Minion of Mordred at the start.\n~~开局是莫德雷德的爪牙。~~",
+        "With Lancelot Variant 1 or 2 he may change sides with Good Lancelot during the game: his goal and the Quest cards he may play change with him.\n~~使用兰斯洛特变体1或2时，他可能在游戏中与正义兰斯洛特互换阵营：目标和可出的任务卡随之改变。~~"
+      ],
+      "night": [
+        "**Lancelots know each other:** opens their eyes with the Minions, holds a thumb up (eyes closed) so Merlin sees him, and at the end of the night finds Good Lancelot.\n~~**兰斯洛特互相认识：**与爪牙们一起睁眼，闭眼时竖拇指让梅林看到，夜晚结束时找到正义兰斯洛特。~~",
+        "**Variants 1 and 2:** keeps their eyes closed and holds a thumb up so the Minions can see who he is; he does not see them.\n~~**变体1和2：**保持闭眼并竖起拇指，让爪牙们知道他是谁；他看不到他们。~~"
+      ],
+      "pairing": [
+        "Always use both Lancelots, in place of one good and one evil card.\n~~两名兰斯洛特总是一起使用，替换一张正义牌和一张邪恶牌。~~",
+        "Pick how they play in Characters, Optional rules.\n~~在「Characters」的可选规则里选择玩法。~~"
+      ],
+      "rulings": [
+        "The rulebook's full script counts Evil Lancelot among the Minions, so this module has him hold a thumb up for Merlin to see, like them. It never says so in as many words: agree on it at your table.\n~~规则书的完整台词把邪恶兰斯洛特算作爪牙，所以本模块让他和爪牙一样向梅林竖拇指。规则书没有明说，请在开局前约定。~~"
+      ],
+      "verified": false,
+      "nameZh": "邪恶兰斯洛特",
+      "kind": "Optional character · 可选角色"
+    },
+    {
+      "id": "lady",
+      "name": "Lady of the Lake",
+      "team": "rule",
+      "side": "Optional rules · 可选规则",
+      "subtitle": "Optional rule",
+      "image": "images/roles/lady.webp",
+      "players": "Best with 7 or more · 最适合7人及以上",
+      "box": "1 token, 2 loyalty cards · 1个标记，2张阵营卡",
+      "power": [
+        "Before Quest 1, the player on the Leader's right takes the Lady.\n~~第1次任务前，队长右手边的玩家拿湖中仙女。~~",
+        "Right after Quests 2, 3 and 4, the holder picks a player to examine. That player secretly hands over the loyalty card of their side (Good or Evil).\n~~第2、3、4次任务结束后，持有者选一名玩家查验。该玩家秘密交出自己阵营的阵营卡（正义或邪恶）。~~",
+        "The holder may tell the table anything, true or not, but never shows the card.\n~~持有者可以对大家说任何话，真假皆可，但不能展示卡牌。~~",
+        "The examined player takes the Lady. Nobody who has held the Lady can be examined.\n~~被查验的玩家接过湖中仙女。持有过湖中仙女的人不能被查验。~~"
+      ],
+      "night": [
+        "No change to the night.\n~~夜晚流程不变。~~"
+      ],
+      "pairing": [
+        "Makes Good stronger.\n~~增强正义方。~~"
+      ],
+      "rulings": [
+        "Every evil character hands over the Evil card, Mordred and Oberon included.\n~~所有邪恶角色都交出邪恶阵营卡，莫德雷德和奥伯伦也一样。~~",
+        "Used 3 times at most.\n~~最多使用3次。~~",
+        "With a Lancelot variant, Lancelot shows his side at that moment (players' reading, not the rulebook's).\n~~使用兰斯洛特变体时，兰斯洛特出示他当时的阵营（玩家的理解，规则书未写明）。~~"
+      ],
+      "verified": true,
+      "nameZh": "湖中仙女",
+      "kind": "Optional rule · 可选规则"
+    },
+    {
+      "id": "lancelot-known",
+      "name": "Lancelots know each other",
+      "team": "rule",
+      "side": "Optional rules · 可选规则",
+      "subtitle": "Lancelot rule",
+      "image": "images/roles/lancelot-known.webp",
+      "players": "7 or more players · 7人及以上",
+      "box": "Both Lancelot cards · 两张兰斯洛特牌",
+      "power": [
+        "The plain Lancelot rule: no allegiance cards, nobody switches.\n~~基础兰斯洛特规则：不用忠诚卡，没人转换阵营。~~",
+        "The two Lancelots learn each other at night, and each knows which side the other is on.\n~~两名兰斯洛特在夜晚互相认识，并知道对方的阵营。~~"
+      ],
+      "night": [
+        "Evil Lancelot opens their eyes with the Minions.\n~~邪恶兰斯洛特与爪牙们一起睁眼。~~",
+        "At the end of the night, both Lancelots open their eyes and find each other.\n~~夜晚结束时，两名兰斯洛特睁眼找到对方。~~"
+      ],
+      "pairing": [
+        "Pick one Lancelot rule only, and put both Lancelot cards in the game too.\n~~只选一种兰斯洛特规则，并把两张兰斯洛特牌也加入本局。~~"
+      ],
+      "verified": true,
+      "nameZh": "兰斯洛特互相认识",
+      "kind": "Lancelot rule · 兰斯洛特规则"
+    },
+    {
+      "id": "lancelot-v1",
+      "name": "Lancelot Variant 1",
+      "team": "rule",
+      "side": "Optional rules · 可选规则",
+      "subtitle": "Lancelot rule",
+      "image": "images/roles/lancelot-v1.webp",
+      "players": "7 or more players · 7人及以上",
+      "box": "6 allegiance cards · 6张忠诚卡",
+      "power": [
+        "Allegiance deck: 4 No Change and 2 Switch Allegiance. Shuffle it beside the tableau.\n~~忠诚牌堆：4张「不变」和2张「转换阵营」。洗匀后放在计分板旁。~~",
+        "At the start of every Quest, turn the top card face up for all to see. On Switch, the two Lancelots secretly change sides: their goal and the Quest cards they may play follow the new side.\n~~每次任务开始时，翻开顶牌让所有人看到。翻到「转换阵营」时，两名兰斯洛特秘密互换阵营：目标和可出的任务卡随新阵营改变。~~",
+        "Lancelot may switch once, twice or never.\n~~兰斯洛特可能转换一次、两次或从不转换。~~"
+      ],
+      "night": [
+        "The Lancelots don't know each other.\n~~两名兰斯洛特互不认识。~~",
+        "Evil Lancelot keeps their eyes closed and holds a thumb up so the Minions can see who he is; he does not see them.\n~~邪恶兰斯洛特保持闭眼并竖起拇指，让爪牙们知道他是谁；他看不到他们。~~"
+      ],
+      "pairing": [
+        "Pick one Lancelot rule only, and put both Lancelot cards in the game too.\n~~只选一种兰斯洛特规则，并把两张兰斯洛特牌也加入本局。~~"
+      ],
+      "rulings": [
+        "The Avalon X rules keep the turned cards face up; the Big Box text says face down. Either way everyone sees each card as it is turned.\n~~Avalon X规则中翻开的牌正面朝上放置；大盒版写的是背面朝上。无论哪种，翻牌时所有人都能看到。~~"
+      ],
+      "verified": false,
+      "nameZh": "兰斯洛特变体1",
+      "kind": "Lancelot rule · 兰斯洛特规则"
+    },
+    {
+      "id": "lancelot-v2",
+      "name": "Lancelot Variant 2",
+      "team": "rule",
+      "side": "Optional rules · 可选规则",
+      "subtitle": "Lancelot rule",
+      "image": "images/roles/lancelot-v2.webp",
+      "players": "7 or more players · 7人及以上",
+      "box": "7 allegiance cards · 7张忠诚卡",
+      "power": [
+        "Allegiance deck: 5 No Change and 2 Switch Allegiance. Shuffle, deal 5 face up, one above each Quest, and box the other 2.\n~~忠诚牌堆：5张「不变」和2张「转换阵营」。洗匀后正面朝上发5张，每个任务上方1张，其余2张放回盒中。~~",
+        "Everyone knows when a switch comes: on a Switch, the Lancelots secretly change sides at the very start of that Quest.\n~~所有人都知道何时会转换：遇到「转换阵营」时，两名兰斯洛特在该任务一开始就秘密互换阵营。~~",
+        "**Good Lancelot must play Success. Evil Lancelot must play Fail.**\n~~**正义兰斯洛特必须出成功。邪恶兰斯洛特必须出失败。**~~"
+      ],
+      "night": [
+        "The Lancelots don't know each other.\n~~两名兰斯洛特互不认识。~~",
+        "Evil Lancelot keeps their eyes closed and holds a thumb up so the Minions can see who he is; he does not see them.\n~~邪恶兰斯洛特保持闭眼并竖起拇指，让爪牙们知道他是谁；他看不到他们。~~"
+      ],
+      "pairing": [
+        "Pick one Lancelot rule only, and put both Lancelot cards in the game too.\n~~只选一种兰斯洛特规则，并把两张兰斯洛特牌也加入本局。~~"
+      ],
+      "rulings": [
+        "Example: a Switch above Quest 3. The first Evil Lancelot must Fail Quests 1 and 2, then turns good; the other Lancelot turns evil and must Fail from Quest 3 on.\n~~例如：第3次任务上方是「转换阵营」。原邪恶兰斯洛特在第1、2次任务必须出失败，之后变为正义；另一名兰斯洛特变为邪恶，从第3次任务起必须出失败。~~"
+      ],
+      "verified": true,
+      "nameZh": "兰斯洛特变体2",
+      "kind": "Lancelot rule · 兰斯洛特规则"
+    },
+    {
+      "id": "targeting",
+      "name": "Targeting",
+      "team": "rule",
+      "side": "Optional rules · 可选规则",
+      "subtitle": "Optional rule",
+      "image": "images/roles/targeting.webp",
+      "players": "Any player count · 任意人数",
+      "box": "No extra pieces · 无额外配件",
+      "power": [
+        "The Leader picks the team and which Quest it attempts; the team size must fit that Quest. Move the Round marker there.\n~~队长选择队伍和要进行的任务；队伍人数必须符合该任务。把回合标记移到那里。~~",
+        "Each Quest can be attempted once. Quest 5 can't be attempted until 2 Quests have succeeded.\n~~每个任务只能进行一次。至少2次任务成功后才能进行第5次任务。~~",
+        "With 7 or more players, Quest 4 still needs 2 Fail cards.\n~~7人及以上时，第4次任务仍需2张失败才算失败。~~"
+      ],
+      "night": [
+        "No change to the night.\n~~夜晚流程不变。~~"
+      ],
+      "pairing": [
+        "In the Quests tab, open the step of the Quest the Leader picked.\n~~在「Quests」页打开队长所选任务的步骤。~~"
+      ],
+      "verified": true,
+      "nameZh": "自选任务",
+      "kind": "Optional rule · 可选规则"
+    }
+  ]
+}

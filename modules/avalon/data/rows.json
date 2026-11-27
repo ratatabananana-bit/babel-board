@@ -1,0 +1,1216 @@
+{
+  "items": [
+    {
+      "id": "setup.board",
+      "step": "setup",
+      "name": "Tableau for your player count in the middle",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.votes",
+      "step": "setup",
+      "name": "Each player takes an Approve and a Reject token",
+      "sub": "Every team vote uses them.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "setup.leader",
+      "step": "setup",
+      "name": "A random player takes the Leader token :leader:",
+      "sub": "The Leader usually reads the night script.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "setup.lady",
+      "step": "setup",
+      "name": "Lady of the Lake :lady: to the player on the Leader's right",
+      "sub": "She is first used after Quest 2.",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "setup.lancelot1",
+      "step": "setup",
+      "name": "Lancelot Variant 1: shuffle the allegiance cards",
+      "sub": "4 No Change and 2 Switch Allegiance, face down beside the tableau.",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "setup.lancelot2",
+      "step": "setup",
+      "name": "Lancelot Variant 2: deal the allegiance cards",
+      "sub": "Shuffle 5 No Change and 2 Switch Allegiance. Deal 5 face up, one above each Quest; box the other 2.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "setup.fill",
+      "step": "setup",
+      "name": "Fill each side with Loyal Servants and Minions",
+      "sub": "Good and evil counts in How this phase works below.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.deal",
+      "step": "setup",
+      "name": "Shuffle the character cards and deal one face down to each player",
+      "sub": "One card per player.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.look",
+      "step": "setup",
+      "name": "Everyone looks at their card in secret",
+      "sub": "Then lays it face down in front of them.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/open.webp"
+    },
+    {
+      "id": "q1.target",
+      "step": "q1",
+      "name": "Targeting: the Leader also picks the Quest",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q1.lancelot1",
+      "step": "q1",
+      "name": "Lancelot Variant 1: turn the top allegiance card",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q1.lancelot2",
+      "step": "q1",
+      "name": "Lancelot Variant 2: look at the card above this Quest",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q1.team",
+      "step": "q1",
+      "name": "The Leader picks the team :leader:",
+      "sub": "2 players; 3 with 8 or more players. The Leader hands out the Team tokens and may pick themselves.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q1.talk",
+      "step": "q1",
+      "name": "Everyone discusses the team",
+      "sub": "Claims, doubts and bluffs are all allowed.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q1.vote",
+      "step": "q1",
+      "name": "Everyone votes at once",
+      "sub": "Choose Approve or Reject face down, then all reveal together.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q1.result",
+      "step": "q1",
+      "name": "Approved or rejected?",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n**5th rejection on this Quest:** Evil wins.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q1.cards",
+      "step": "q1",
+      "name": "Each team member plays a Quest card face down",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q1.lancelotcards",
+      "step": "q1",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail",
+      "sub": "By the side each holds after any switch.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q1.reveal",
+      "step": "q1",
+      "name": "The Leader shuffles the played cards and reveals them",
+      "sub": "Gather the unplayed cards apart, face down.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q1.score",
+      "step": "q1",
+      "name": "Did the Quest succeed?",
+      "sub": "**All Success:** blue score marker on the Quest.\n**Any Fail card:** red score marker.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q1.next",
+      "step": "q1",
+      "name": "The Leader passes left; Round marker to the next Quest",
+      "sub": "The vote track goes back to its first space.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q2.target",
+      "step": "q2",
+      "name": "Targeting: the Leader also picks the Quest",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q2.lancelot1",
+      "step": "q2",
+      "name": "Lancelot Variant 1: turn the top allegiance card",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q2.lancelot2",
+      "step": "q2",
+      "name": "Lancelot Variant 2: look at the card above this Quest",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q2.team",
+      "step": "q2",
+      "name": "The Leader picks the team :leader:",
+      "sub": "3 players; 4 with 8 or more players. The Leader hands out the Team tokens and may pick themselves.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q2.talk",
+      "step": "q2",
+      "name": "Everyone discusses the team",
+      "sub": "Claims, doubts and bluffs are all allowed.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q2.vote",
+      "step": "q2",
+      "name": "Everyone votes at once",
+      "sub": "Choose Approve or Reject face down, then all reveal together.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q2.result",
+      "step": "q2",
+      "name": "Approved or rejected?",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n**5th rejection on this Quest:** Evil wins.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q2.cards",
+      "step": "q2",
+      "name": "Each team member plays a Quest card face down",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q2.lancelotcards",
+      "step": "q2",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail",
+      "sub": "By the side each holds after any switch.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q2.reveal",
+      "step": "q2",
+      "name": "The Leader shuffles the played cards and reveals them",
+      "sub": "Gather the unplayed cards apart, face down.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q2.score",
+      "step": "q2",
+      "name": "Did the Quest succeed?",
+      "sub": "**All Success:** blue score marker on the Quest.\n**Any Fail card:** red score marker.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q2.lady",
+      "step": "q2",
+      "name": "Lady of the Lake :lady:: the holder examines one player",
+      "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "q2.next",
+      "step": "q2",
+      "name": "The Leader passes left; Round marker to the next Quest",
+      "sub": "The vote track goes back to its first space.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q3.target",
+      "step": "q3",
+      "name": "Targeting: the Leader also picks the Quest",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q3.lancelot1",
+      "step": "q3",
+      "name": "Lancelot Variant 1: turn the top allegiance card",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q3.lancelot2",
+      "step": "q3",
+      "name": "Lancelot Variant 2: look at the card above this Quest",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q3.team",
+      "step": "q3",
+      "name": "The Leader picks the team :leader:",
+      "sub": "2 with 5 players, 4 with 6, 3 with 7, 4 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q3.talk",
+      "step": "q3",
+      "name": "Everyone discusses the team",
+      "sub": "Claims, doubts and bluffs are all allowed.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q3.vote",
+      "step": "q3",
+      "name": "Everyone votes at once",
+      "sub": "Choose Approve or Reject face down, then all reveal together.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q3.result",
+      "step": "q3",
+      "name": "Approved or rejected?",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n**5th rejection on this Quest:** Evil wins.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q3.cards",
+      "step": "q3",
+      "name": "Each team member plays a Quest card face down",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q3.lancelotcards",
+      "step": "q3",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail",
+      "sub": "By the side each holds after any switch.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q3.reveal",
+      "step": "q3",
+      "name": "The Leader shuffles the played cards and reveals them",
+      "sub": "Gather the unplayed cards apart, face down.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q3.score",
+      "step": "q3",
+      "name": "Did the Quest succeed?",
+      "sub": "**All Success:** blue score marker on the Quest.\n**Any Fail card:** red score marker.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q3.end",
+      "step": "q3",
+      "name": "Is the game over?",
+      "sub": "**3 Fails:** Evil wins.\n**3 Successes:** Good wins, but with Merlin in the game go to the Merlin step first.\n**Neither yet:** carry on.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q3.lady",
+      "step": "q3",
+      "name": "Lady of the Lake :lady:: the holder examines one player",
+      "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "q3.next",
+      "step": "q3",
+      "name": "The Leader passes left; Round marker to the next Quest",
+      "sub": "The vote track goes back to its first space.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q4.target",
+      "step": "q4",
+      "name": "Targeting: the Leader also picks the Quest",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q4.lancelot1",
+      "step": "q4",
+      "name": "Lancelot Variant 1: turn the top allegiance card",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q4.lancelot2",
+      "step": "q4",
+      "name": "Lancelot Variant 2: look at the card above this Quest",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q4.team",
+      "step": "q4",
+      "name": "The Leader picks the team :leader:",
+      "sub": "3 with 5 or 6 players, 4 with 7, 5 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q4.talk",
+      "step": "q4",
+      "name": "Everyone discusses the team",
+      "sub": "Claims, doubts and bluffs are all allowed.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q4.vote",
+      "step": "q4",
+      "name": "Everyone votes at once",
+      "sub": "Choose Approve or Reject face down, then all reveal together.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q4.result",
+      "step": "q4",
+      "name": "Approved or rejected?",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n**5th rejection on this Quest:** Evil wins.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.cards",
+      "step": "q4",
+      "name": "Each team member plays a Quest card face down",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q4.lancelotcards",
+      "step": "q4",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail",
+      "sub": "By the side each holds after any switch.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q4.reveal",
+      "step": "q4",
+      "name": "The Leader shuffles the played cards and reveals them",
+      "sub": "Gather the unplayed cards apart, face down.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q4.score",
+      "step": "q4",
+      "name": "Did the Quest succeed?",
+      "sub": "**All Success:** blue score marker on the Quest.\n**Fail:** red score marker. With 7 or more players this Quest needs 2 Fail cards to fail; with 5 or 6, one is enough.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.end",
+      "step": "q4",
+      "name": "Is the game over?",
+      "sub": "**3 Fails:** Evil wins.\n**3 Successes:** Good wins, but with Merlin in the game go to the Merlin step first.\n**Neither yet:** carry on.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.lady",
+      "step": "q4",
+      "name": "Lady of the Lake :lady:: the holder examines one player",
+      "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.",
+      "needs": [
+        "lady"
+      ],
+      "image": "images/rows/lady.webp"
+    },
+    {
+      "id": "q4.next",
+      "step": "q4",
+      "name": "The Leader passes left; Round marker to the next Quest",
+      "sub": "The vote track goes back to its first space.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/arrow.webp"
+    },
+    {
+      "id": "q5.target",
+      "step": "q5",
+      "name": "Targeting: the Leader also picks the Quest",
+      "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.",
+      "needs": [
+        "targeting"
+      ],
+      "image": "images/rows/target.webp"
+    },
+    {
+      "id": "q5.lancelot1",
+      "step": "q5",
+      "name": "Lancelot Variant 1: turn the top allegiance card",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides.",
+      "needs": [
+        "lancelot-v1"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q5.lancelot2",
+      "step": "q5",
+      "name": "Lancelot Variant 2: look at the card above this Quest",
+      "sub": "Switch Allegiance: the Lancelots secretly change sides now.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q5.team",
+      "step": "q5",
+      "name": "The Leader picks the team :leader:",
+      "sub": "3 with 5 players, 4 with 6 or 7, 5 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q5.talk",
+      "step": "q5",
+      "name": "Everyone discusses the team",
+      "sub": "Claims, doubts and bluffs are all allowed.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "q5.vote",
+      "step": "q5",
+      "name": "Everyone votes at once",
+      "sub": "Choose Approve or Reject face down, then all reveal together.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/vote.webp"
+    },
+    {
+      "id": "q5.result",
+      "step": "q5",
+      "name": "Approved or rejected?",
+      "sub": "**Approved** (more than half the players Approve): carry on below.\n**Rejected** (half or fewer; a tie rejects): vote track up one, the Leader passes left, and the new Leader picks a team again.\n**5th rejection on this Quest:** Evil wins.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q5.cards",
+      "step": "q5",
+      "name": "Each team member plays a Quest card face down",
+      "sub": "Good must play :success: Success. Evil chooses :success: Success or :fail: Fail.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "q5.lancelotcards",
+      "step": "q5",
+      "name": "Lancelot Variant 2: Good Lancelot plays Success, Evil Lancelot plays Fail",
+      "sub": "By the side each holds after any switch.",
+      "needs": [
+        "lancelot-v2"
+      ],
+      "image": "images/rows/lance.webp"
+    },
+    {
+      "id": "q5.reveal",
+      "step": "q5",
+      "name": "The Leader shuffles the played cards and reveals them",
+      "sub": "Gather the unplayed cards apart, face down.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/shuffle.webp"
+    },
+    {
+      "id": "q5.score",
+      "step": "q5",
+      "name": "Did the Quest succeed?",
+      "sub": "**All Success:** blue score marker on the Quest.\n**Any Fail card:** red score marker.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q5.end",
+      "step": "q5",
+      "name": "Who won?",
+      "sub": "**3 Fails:** Evil wins.\n**3 Successes:** Good wins, but with Merlin in the game go to the Merlin step first.",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "merlin.talk",
+      "step": "merlin",
+      "name": "The evil players talk it over",
+      "sub": "No character cards are shown.",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/talk.webp"
+    },
+    {
+      "id": "merlin.name",
+      "step": "merlin",
+      "name": "The Assassin names one good player as Merlin",
+      "sub": "One guess only.",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/dagger.webp"
+    },
+    {
+      "id": "merlin.result",
+      "step": "merlin",
+      "name": "Did the Assassin find Merlin?",
+      "sub": "**Merlin named:** Evil wins.\n**Missed:** Good wins.",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "merlin.reveal",
+      "step": "merlin",
+      "name": "Everyone reveals their character",
+      "sub": "Next game keeps the same characters.",
+      "needs": [
+        "merlin"
+      ],
+      "image": "images/rows/open.webp"
+    }
+  ]
+}

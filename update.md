@@ -1,6 +1,6 @@
-# Updates: Tag Team modules, app 3.4.0
+# Updates: Tag Team and Avalon modules, app 3.5.0
 
-What changed between 2026-10-26 and 2026-11-09, newest last. App releases are at
+What changed between 2026-10-26 and 2026-11-28, newest last. App releases are at
 https://github.com/ratatabananana-bit/babel-board/releases and modules at
 https://github.com/ratatabananana-bit/babel-board-modules. The previous round (expansions,
 Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
@@ -9,14 +9,16 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 
 | Thing | Version | Where |
 |---|---|---|
-| Babel Board app | 3.4.0 (Latest release, arm64 and arm32 APKs) | `babel-board` master, tag `v3.4.0` |
+| Babel Board app | 3.5.0 (Latest release, arm64 and arm32 APKs) | `babel-board` master, tag `v3.5.0` |
 | Clank! Catacombs | 1.1.1 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity | 2.1.2 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity: Curse | 1.0.5 (repository lists app 3.3.6) | modules repository |
 | Magical Athlete | 1.0.1 (repository lists app 3.3.6) | modules repository |
 | Tag Team | 1.0.0 (needs app 3.4.0) | modules repository |
 | Tag Team: Arthur's Legacy | 1.0.0 (expansion, needs app 3.4.0) | modules repository |
-| Tests | 383 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
+| Avalon | 1.0.0 (needs app 3.4.0); night script, Setup and Quests follow the characters and rules picked | modules repository |
+| Avalon 阿瓦隆 | 1.0.0 (needs app 3.5.0); the same with Chinese under every English line | modules repository |
+| Tests | 385 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
 
 ## App 3.3.3
 
@@ -153,6 +155,22 @@ file in the pull was cut off; the complete file was fetched from the same CDN ad
   Combo Master, Ninja, The Cursed) were dropped on the owner's request; their transcriptions stay
   in `tag-team-src/transcribe/D.json` and `E.json`.
 - Open: inline symbols cropped from cards (rage, ship, divine voice, partner icons) are small.
+
+## App 3.5.0 and the Avalon modules
+
+- **Small runs.** `~~…~~` in any marked-up text draws the run at 0.86 of its line, regular
+  weight, muted colour; symbols, bold and italics still work inside. Made for a translation on
+  the line under its original. A flow step's `emptyText` takes markers now too.
+- **Avalon 1.0.0** (`avalon`, app 3.4.0): characters and optional rules (Lady of the Lake,
+  three Lancelot rules, Targeting) picked into one zone, In this game. The night script, the
+  Setup list and every Quest list show only the lines those picks need (a `cardChecklist` with
+  an `inZone` rule). Branches (approved or rejected, Quest result, game over, the Assassin's
+  guess) are single rows with a fork icon. Pictures are emblems drawn for the module.
+- **Avalon 阿瓦隆 1.0.0** (`avalon-zh`, app 3.5.0): the same module with simplified Chinese
+  under each English line as a small run; titles and labels read "English · 中文". Both are
+  generated from `Workshop Item/avalon-src/build.js`; the Chinese is in `zh.js` there, keyed by
+  the English line, and a missing translation stops the build.
+- Research and open questions: `docs/notes/2026-11-28-avalon-module.md`.
 
 ## Known limits (unchanged)
 

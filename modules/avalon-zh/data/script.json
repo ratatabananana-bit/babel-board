@@ -1,0 +1,194 @@
+{
+  "items": [
+    {
+      "id": "n01",
+      "name": "Everyone, close your eyes and put a fist on the table in front of you.\n~~所有人闭上眼睛，握拳放在面前的桌上。~~",
+      "note": "*Wait until every eye is shut.*\n~~等所有人都闭上眼睛。~~",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ]
+    },
+    {
+      "id": "n02",
+      "name": "Evil Lancelot, keep your eyes closed and raise your thumb so the Minions can see you.\n~~邪恶兰斯洛特，保持闭眼，竖起拇指，让爪牙们看到你。~~",
+      "note": "*Lancelot variants only. He will not see them.*\n~~仅限兰斯洛特变体。他看不到爪牙们。~~",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "lancelot-v1",
+        "lancelot-v2"
+      ]
+    },
+    {
+      "id": "n03",
+      "name": "Oberon, keep your eyes closed for this part.\n~~奥伯伦，这一段请保持闭眼。~~",
+      "note": "*Oberon never learns the other evil players.*\n~~奥伯伦始终不知道其他邪恶玩家。~~",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "oberon"
+      ]
+    },
+    {
+      "id": "n04",
+      "name": "Minions of Mordred, open your eyes and look around: these are your fellow agents of evil.\n~~莫德雷德的爪牙们，睁开眼睛看看周围：这些就是你们的邪恶同伴。~~",
+      "note": "*Pause about 5 seconds.*\n~~停顿约5秒。~~",
+      "image": "images/script/open.webp",
+      "needs": [
+        "assassin",
+        "morgana",
+        "mordred",
+        "minion",
+        "lancelot-evil"
+      ]
+    },
+    {
+      "id": "n05",
+      "name": "Minions of Mordred, close your eyes.\n~~莫德雷德的爪牙们，闭上眼睛。~~",
+      "note": "*Every eye is closed again.*\n~~所有人再次闭眼。~~",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "assassin",
+        "morgana",
+        "mordred",
+        "minion",
+        "lancelot-evil"
+      ]
+    },
+    {
+      "id": "n06",
+      "name": "Evil Lancelot, lower your thumb.\n~~邪恶兰斯洛特，放下拇指。~~",
+      "note": "*Back to a fist.*\n~~恢复握拳。~~",
+      "image": "images/script/fist.webp",
+      "needs": [
+        "lancelot-v1",
+        "lancelot-v2"
+      ]
+    },
+    {
+      "id": "n07",
+      "name": "Minions of Mordred, keep your eyes closed and put your thumb up, so Merlin can see who you are.\n~~莫德雷德的爪牙们，保持闭眼，竖起拇指，让梅林看到你们是谁。~~",
+      "note": "*Every evil player except Mordred. Nobody points: a raised thumb just marks a player as evil.*\n~~除莫德雷德外的所有邪恶玩家。不用指人：竖起的拇指只表示这名玩家是坏人。~~",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "merlin"
+      ]
+    },
+    {
+      "id": "n08",
+      "name": "Mordred, keep your thumb down.\n~~莫德雷德，不要竖拇指。~~",
+      "note": "*Merlin must not see Mordred.*\n~~梅林不能看到莫德雷德。~~",
+      "image": "images/script/fist.webp",
+      "needs": [
+        "mordred"
+      ]
+    },
+    {
+      "id": "n09",
+      "name": "Oberon, your thumb goes up too.\n~~奥伯伦，你也竖起拇指。~~",
+      "note": "*Merlin sees Oberon.*\n~~梅林能看到奥伯伦。~~",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "oberon"
+      ]
+    },
+    {
+      "id": "n10",
+      "name": "Merlin, open your eyes and see the agents of evil.\n~~梅林，睁开眼睛，看清邪恶的爪牙。~~",
+      "note": "*Pause about 5 seconds.*\n~~停顿约5秒。~~",
+      "image": "images/script/open.webp",
+      "needs": [
+        "merlin"
+      ]
+    },
+    {
+      "id": "n11",
+      "name": "Merlin, close your eyes. Minions, lower your thumbs.\n~~梅林，闭上眼睛。爪牙们，放下拇指。~~",
+      "note": "*Fists again, every eye closed.*\n~~恢复握拳，所有人闭眼。~~",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "merlin"
+      ]
+    },
+    {
+      "id": "n12",
+      "name": "Merlin, keep your eyes closed and put your thumb up, so Percival can see who you are.\n~~梅林，保持闭眼，竖起拇指，让派西维尔看到你是谁。~~",
+      "note": "*Merlin does not learn who Percival is.*\n~~梅林不会知道谁是派西维尔。~~",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "percival"
+      ]
+    },
+    {
+      "id": "n13",
+      "name": "Morgana, raise your thumb too.\n~~莫甘娜，你也竖起拇指。~~",
+      "note": "*Percival will see two thumbs and can't tell which is Merlin.*\n~~派西维尔会看到两个拇指，分不清哪个是梅林。~~",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "morgana"
+      ]
+    },
+    {
+      "id": "n14",
+      "name": "Percival, open your eyes and see the raised thumbs.\n~~派西维尔，睁开眼睛，看看竖起的拇指。~~",
+      "note": "*Pause about 5 seconds.*\n~~停顿约5秒。~~",
+      "image": "images/script/open.webp",
+      "needs": [
+        "percival"
+      ]
+    },
+    {
+      "id": "n15",
+      "name": "Percival, close your eyes. Thumbs down.\n~~派西维尔，闭上眼睛。所有人放下拇指。~~",
+      "note": "*Fists again, every eye closed.*\n~~恢复握拳，所有人闭眼。~~",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "percival"
+      ]
+    },
+    {
+      "id": "n16",
+      "name": "Lancelots, open your eyes and find each other.\n~~兰斯洛特们，睁开眼睛找到对方。~~",
+      "note": "*Each learns the other and which side they are on.*\n~~双方互相认识，并知道对方的阵营。~~",
+      "image": "images/script/open.webp",
+      "needs": [
+        "lancelot-known"
+      ]
+    },
+    {
+      "id": "n17",
+      "name": "Lancelots, close your eyes.\n~~兰斯洛特们，闭上眼睛。~~",
+      "note": "*Every eye closed.*\n~~所有人闭眼。~~",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "lancelot-known"
+      ]
+    },
+    {
+      "id": "n18",
+      "name": "Everyone, open your eyes.\n~~所有人，睁开眼睛。~~",
+      "note": "*The Leader starts Quest 1.*\n~~队长开始第1次任务。~~",
+      "image": "images/script/dawn.webp",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ]
+    }
+  ]
+}

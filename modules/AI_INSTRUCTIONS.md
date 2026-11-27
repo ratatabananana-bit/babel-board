@@ -63,6 +63,7 @@ the field with a second picture, e.g. a card back or a tile's other side; the sh
 - Numbered symbols: `:gold#3:` draws the gold symbol with a 3 on it; in chips `{"symbol": "cost#{cost}"}` (needs `minAppVersion` "3.3.3"). Use it where the card prints the number inside the icon.
 - Italics: `*…*` in any text draws that run in italics (needs `minAppVersion` "3.3.3"), e.g. `"*+1 Clank!*"` where the card prints it in a different style.
 - Bold: `**…**` draws that run in bold (needs `minAppVersion` "3.4.0"). In rules text, bold the keyword before a colon: `"**Block:** negates all Attacks…"`.
+- Small: `~~…~~` draws that run smaller, regular weight and muted (needs `minAppVersion` "3.5.0"). Use it for a translation on the line under its original: `"Knows every evil player.\n~~知道所有邪恶玩家。~~"`; one run per line. Titles, chips and button labels can't take it: write `"Setup · 准备"` there.
 - Filter: `{"zone": "field", "where": [{"path": "effects.type", "has": "active"}]}`. `zone`
   optional; each rule uses `has` (any value equals), `equals` (exactly one value equals) or, from
   3.2.0, `inZone` (any value is the id of an item tracked in that zone: "cards of the monster types

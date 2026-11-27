@@ -6,7 +6,7 @@ features. The authoritative format is `modules/MODULE_SPEC.md`; the code map is
 `docs/ARCHITECTURE.md`. **Keep this file current: any change to blocks, sheet settings,
 saved state, zones, filters, limits or tools must be reflected here in the same commit.**
 
-Last synced with: app 3.4.0, module format 1, 2026-11-09.
+Last synced with: app 3.5.0, module format 1, 2026-11-28.
 
 ## 1. Data model
 
@@ -14,10 +14,10 @@ Last synced with: app 3.4.0, module format 1, 2026-11-09.
 |---|---|---|
 | Collections | Any number, each a flat list of JSON objects with free fields and a unique text `id`. Per collection: title, subtitle, image field, `imageShape` card/square, one `cardAspect`, one `sheet`; a second picture per item (`backImageField`: a card back, a tile's other side). | Nested collections, relations between items (an item that *refers* to another), per-item aspect, more than two pictures per item. |
 | Item ids | Unique within a collection. | Zone state is keyed by item id **without** the collection name, so two collections sharing an id share a zone slot. Keep ids unique across the whole module. |
-| Symbols | Named small pictures. `:name:` in any player-facing text draws them inline, one line tall; `*…*` draws a run in italics, `**…**` in bold (3.4.0); `:name#3:` draws the symbol with a number centred on it, also from a chip template `cost#{cost}` (3.3.3). Used by chips, filters, effects, checklists, text blocks. | Larger diagrams inline (hex patterns, grids): rendered one line tall only. |
+| Symbols | Named small pictures. `:name:` in any player-facing text draws them inline, one line tall; `*…*` draws a run in italics, `**…**` in bold (3.4.0), `~~…~~` smaller, regular weight and muted (3.5.0); `:name#3:` draws the symbol with a number centred on it, also from a chip template `cost#{cost}` (3.3.3). Used by chips, filters, effects, checklists, text blocks. | Larger diagrams inline (hex patterns, grids): rendered one line tall only. |
 | Images | `https` links (downloaded once at install) or files in the zip (`.webp .png .jpg .jpeg`). Missing picture → text-only card. Installed pictures carry `.nomedia`, so they stay out of the phone's gallery. | SVG, animated, remote-at-runtime. |
 | Size limits | Zip 250 MB, unpacked 600 MB, one file 15 MB. Zips install from disk entry by entry, so a big module never sits in memory. | Anything bigger must be split into several modules. |
-| Text | English, `:symbol:` inline, lists of strings for multi-paragraph. Any length. | Rich text (bold, links, tables), images inside text. |
+| Text | English, `:symbol:` inline, lists of strings for multi-paragraph. Any length. Two languages (3.5.0): each line followed by its translation as a `~~small~~` run on the next line (*Avalon 阿瓦隆*); titles, chips, buttons and tab names are plain, so they take `"Setup · 准备"`. | Links, tables, images inside text, a font size of the module's choosing, a language switch (two languages are two modules). |
 
 ## 2. Item sheet (tap a card)
 
@@ -117,6 +117,11 @@ and several flows (Scenario and Round). Gloomhaven-sized sets (1300 items) are t
 Since 3.3.0 a game's expansions fit as modules of their own (§6): new cards join the base
 gallery, a new phase slots into the base round, and each expansion can be switched off;
 two-sided tiles or cards get a flip picture. *Vale of Eternity: Curse* is the worked example.
+A social-deduction **night script** that changes with the roles in play fits too: one zone for
+"in this game", and a step whose `cardChecklist` lists script lines with
+`{"path": "needs", "inZone": "game"}`, each line naming the roles that make it appear. There
+is no NOT, so each line must read true whenever any of its roles is in. *Avalon* is the
+worked example.
 
 Poor fit when the game needs: numbers that change every turn (HP, gold, XP, elements,
 initiative), per-instance state (several monsters of one type), random draws or dice,
@@ -124,6 +129,7 @@ branching scripts. Those still need new block types or a bigger state model.
 
 ## 9. Change log of capabilities
 
+- 3.5.0: `~~…~~` small runs in any marked-up text (sheet sections, effects, checklist rows, how lines, reminders, text blocks): 0.86 of the line's size, regular weight, muted colour; symbols, bold and italics work inside. A flow step's `emptyText` now takes the same markers. Made for a translation under each line: the *Avalon 阿瓦隆* module shows Chinese under every English line.
 - 3.4.0: gallery `filter` (a fixed filter, `inZone` included, applied before search, docks and groups) and `emptyText`, so a tab can be "the cards of the Fighters I tracked" as a picture grid (Tag Team's My cards / Their cards). List rows draw `:symbol:` and `*italics*` in plain sections too. A standalone `cardList` still ignores `columns`/`emptyText`. Also 3.4.0: `**bold**` runs in any text; a full-screen picture viewer (swipe between items, pinch/double-tap zoom, flip) replaces the zoom dialog, opened from the sheet's picture or straight from a gallery with `opens: picture`; wider gaps between paragraphs in `text` blocks and sheet sections.
 - 3.3.6: the store writes `.nomedia` in its folder and every module folder (existing installs too, on next launch); `tool/pack.dart` adds one to each zip and lists at least `minAppVersion` 3.3.6 in the index, because older apps refuse a zip holding that file.
 - 3.3.5: board lane rows (`mini` and `rows`) lead each effect with its type label ("Defeat: ") when the type has no `typeSymbols` entry, so a tracked card's lines stay readable without the sheet.

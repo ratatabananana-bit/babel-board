@@ -1,0 +1,731 @@
+{
+  "format": 1,
+  "id": "avalon",
+  "name": "Avalon",
+  "version": "1.0.0",
+  "minAppVersion": "3.4.0",
+  "icon": "images/icon.webp",
+  "players": "5-10",
+  "source": "The Resistance: Avalon rulebook and the Avalon Big Box rulebook (Indie Boards & Cards), read through rulespal.com and rules.dized.com (2026-11-27). Night script and rules in our own words. Pictures drawn for this module. Personal use only.",
+  "collections": {
+    "characters": {
+      "items": "data/characters.json",
+      "titleField": "name",
+      "subtitleField": "subtitle",
+      "imageShape": "square",
+      "sheet": {
+        "chips": [
+          {
+            "symbol": "{team}",
+            "text": "{side}"
+          },
+          {
+            "text": "{players}"
+          },
+          {
+            "text": "{box}"
+          }
+        ],
+        "sections": [
+          {
+            "label": "Power",
+            "path": "power"
+          },
+          {
+            "label": "At night",
+            "path": "night"
+          },
+          {
+            "label": "Plays with",
+            "path": "pairing"
+          }
+        ],
+        "verifiedPath": "verified",
+        "details": {
+          "hint": "Tips",
+          "sections": [
+            {
+              "label": "Tips",
+              "path": "tips"
+            },
+            {
+              "label": "Rulings",
+              "path": "rulings"
+            }
+          ]
+        },
+        "zones": [
+          "game"
+        ],
+        "swipe": {
+          "left": "game"
+        }
+      }
+    },
+    "script": {
+      "items": "data/script.json",
+      "titleField": "name",
+      "imageShape": "card",
+      "cardAspect": 1,
+      "sheet": {
+        "sections": [
+          {
+            "label": "Note",
+            "path": "note"
+          }
+        ]
+      }
+    },
+    "rows": {
+      "items": "data/rows.json",
+      "titleField": "name",
+      "imageShape": "card",
+      "cardAspect": 1,
+      "sheet": {
+        "sections": [
+          {
+            "label": "Detail",
+            "path": "sub"
+          }
+        ]
+      }
+    }
+  },
+  "symbols": {
+    "good": "images/symbols/good.webp",
+    "evil": "images/symbols/evil.webp",
+    "rule": "images/symbols/rule.webp",
+    "success": "images/symbols/success.webp",
+    "fail": "images/symbols/fail.webp",
+    "leader": "images/symbols/leader.webp",
+    "lady": "images/symbols/lady.webp"
+  },
+  "zones": [
+    {
+      "id": "game",
+      "label": "In this game",
+      "phrase": "this game",
+      "icon": "star",
+      "accent": "violet",
+      "hint": "Characters and rules you play with",
+      "band": "In game"
+    }
+  ],
+  "tabs": [
+    {
+      "id": "characters",
+      "label": "Characters",
+      "icon": "star",
+      "badge": "zoneCount",
+      "block": {
+        "type": "gallery",
+        "collection": "characters",
+        "search": [
+          "name",
+          "side",
+          "subtitle",
+          "power",
+          "night"
+        ],
+        "tileName": false,
+        "noun": "items",
+        "searchHint": "Search a character or rule",
+        "sections": {
+          "path": "side",
+          "label": "{value}"
+        },
+        "filters": [
+          {
+            "path": "team",
+            "label": "Side",
+            "position": "bottom",
+            "allLabel": "All",
+            "options": [
+              {
+                "value": "good",
+                "label": "Good",
+                "symbol": "good"
+              },
+              {
+                "value": "evil",
+                "label": "Evil",
+                "symbol": "evil"
+              },
+              {
+                "value": "rule",
+                "label": "Rules",
+                "symbol": "rule"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "night",
+      "label": "Night",
+      "icon": "list",
+      "block": {
+        "type": "flow",
+        "id": "night",
+        "title": "Night",
+        "cyclic": true,
+        "newGameText": "Clears the characters you put In this game and starts the Night and the Quests over.",
+        "reminders": [
+          "Everyone keeps a fist on the table all night; only thumbs move.",
+          "Evil players hold a thumb up, eyes closed, so Merlin can see who they are; nobody points. Mordred keeps his down, Oberon puts his up.",
+          "Oberon keeps his eyes closed when the Minions look around.",
+          "Percival sees Merlin's thumb, and Morgana's when she plays."
+        ],
+        "children": [
+          {
+            "type": "step",
+            "id": "setup",
+            "title": "Setup",
+            "summary": "Lay out the board and pieces, choose the characters, and deal one to each player.",
+            "listTitle": "Before the night",
+            "how": [
+              "Good and evil by player count: 3 and 2 (5 players), 4 and 2 (6), 4 and 3 (7), 5 and 3 (8), 6 and 3 (9), 6 and 4 (10).",
+              "Add one special character at a time. Morgana needs Percival; Percival with 5 players wants Mordred or Morgana too; Lancelot and the Lady of the Lake suit 7 or more players.",
+              "The players agree on the characters in the open, so everybody knows which ones are in the game.",
+              "Optional rules (Lady of the Lake, a Lancelot rule, Targeting) go In this game too; their rows then show here and in Quests."
+            ],
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "setup"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          },
+          {
+            "type": "step",
+            "id": "script",
+            "title": "Night script",
+            "short": "Script",
+            "listTitle": "Read aloud",
+            "nextLabel": "Night done",
+            "summary": "Read each line aloud, slowly. The lines follow the characters you put In this game.",
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game).",
+            "how": [
+              "The narrator is usually the Leader, who plays too. Keep your eyes on this screen while others have theirs open, or close your eyes and recite.",
+              "Pause about 5 seconds after every \"open your eyes\".",
+              "Keep still and quiet: rustling and creaking chairs give players away.",
+              "Changed the characters? The script changes at once."
+            ],
+            "cardChecklist": {
+              "collection": "script",
+              "filter": {
+                "where": [
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{note}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "quests",
+      "label": "Quests",
+      "icon": "flag",
+      "block": {
+        "type": "flow",
+        "id": "quests",
+        "title": "Quests",
+        "cyclic": true,
+        "newGameText": "Clears the characters you put In this game and starts the Night and the Quests over.",
+        "reminders": [
+          "A team goes on more than half Approve votes; a tie rejects it.",
+          "The Leader passes left after every rejected team and after every Quest.",
+          "The 5th team rejected on one Quest: Evil wins.",
+          "Good must play :success: Success. Evil may play :success: Success or :fail: Fail.",
+          "One Fail fails a Quest; Quest 4 with 7 or more players needs two.",
+          "3 failed Quests: Evil wins. 3 successful Quests: Good wins, unless Merlin is in the game and the Assassin names him."
+        ],
+        "children": [
+          {
+            "type": "step",
+            "id": "q1",
+            "title": "Quest 1",
+            "short": "Q1",
+            "summary": "Team of 2 (5 to 7 players) or 3 (8 to 10).",
+            "listTitle": "Quest 1",
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "how": [
+              "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
+              "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
+              "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
+              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+            ],
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "q1"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          },
+          {
+            "type": "step",
+            "id": "q2",
+            "title": "Quest 2",
+            "short": "Q2",
+            "summary": "Team of 3 (5 to 7 players) or 4 (8 to 10).",
+            "listTitle": "Quest 2",
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "how": [
+              "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
+              "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
+              "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
+              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+            ],
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "q2"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          },
+          {
+            "type": "step",
+            "id": "q3",
+            "title": "Quest 3",
+            "short": "Q3",
+            "summary": "Team of 2 (5 players), 4 (6), 3 (7) or 4 (8 to 10).",
+            "listTitle": "Quest 3",
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "how": [
+              "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
+              "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
+              "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
+              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+            ],
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "q3"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          },
+          {
+            "type": "step",
+            "id": "q4",
+            "title": "Quest 4",
+            "short": "Q4",
+            "summary": "Team of 3 (5 or 6 players), 4 (7) or 5 (8 to 10). With 7 or more players it fails only on 2 Fail cards.",
+            "listTitle": "Quest 4",
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "how": [
+              "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
+              "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
+              "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
+              "**Quest 4 with 7 or more players:** it fails only if at least 2 Fail cards are revealed.",
+              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+            ],
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "q4"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          },
+          {
+            "type": "step",
+            "id": "q5",
+            "title": "Quest 5",
+            "short": "Q5",
+            "summary": "Team of 3 (5 players), 4 (6 or 7) or 5 (8 to 10).",
+            "listTitle": "Quest 5",
+            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "how": [
+              "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
+              "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
+              "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
+              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+            ],
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "q5"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          },
+          {
+            "type": "step",
+            "id": "merlin",
+            "title": "Assassination",
+            "short": "Merlin",
+            "listTitle": "Last chance for Evil",
+            "nextLabel": "Next game",
+            "summary": "Good completed 3 Quests. With Merlin in the game, Evil gets one guess at him.",
+            "emptyText": "No Merlin in this game: 3 successful Quests win for Good at once.",
+            "how": [
+              "Only after the third successful Quest. When Evil wins with 3 Fails or 5 rejected teams, there is no guess.",
+              "Without an Assassin card, the evil character you named before the game makes the guess.",
+              "Next game keeps the characters you chose; use New game in the menu to clear them."
+            ],
+            "cardChecklist": {
+              "collection": "rows",
+              "filter": {
+                "where": [
+                  {
+                    "path": "step",
+                    "equals": "merlin"
+                  },
+                  {
+                    "path": "needs",
+                    "inZone": "game"
+                  }
+                ]
+              },
+              "sub": "{sub}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rules",
+      "label": "Rules",
+      "icon": "book",
+      "block": {
+        "type": "hub",
+        "title": "Rules",
+        "children": [
+          {
+            "type": "entry",
+            "label": "How to play",
+            "summary": "Goal, sides and a round",
+            "image": "images/icon.webp",
+            "block": {
+              "type": "text",
+              "title": "How to play",
+              "paragraphs": [
+                "Avalon is a game of hidden loyalty for 5 to 10 players. The Loyal Servants of Arthur :good: try to complete 3 Quests; the Minions of Mordred :evil: try to fail 3.",
+                "The evil players know each other. The good players don't, except Merlin, who knows the evil players but must hide it.",
+                "**Each round:** the Leader :leader: proposes a team for the Quest, everyone votes on that team, and an approved team secretly plays Quest cards. One :fail: Fail fails the Quest (Quest 4 with 7 or more players needs two).",
+                "**Leadership** moves one player to the left after every rejected team and after every Quest, so evil players lead too. The 5th team rejected on one Quest wins the game for Evil.",
+                "**End:** 3 failed Quests win for Evil at once. 3 successful Quests let the Assassin name Merlin; a hit steals the win for Evil, a miss confirms it for Good.",
+                "**Talk is the game:** claim, accuse, bluff. Keep your character card hidden."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Player counts",
+            "summary": "Sides and team sizes, 5 to 10 players",
+            "image": "images/roles/servant.webp",
+            "block": {
+              "type": "text",
+              "title": "Player counts",
+              "paragraphs": [
+                "Teams are listed Quest 1 to 5. The tableau for each player count shows the same numbers."
+              ],
+              "bullets": [
+                "**5 players:** 3 good, 2 evil. Teams 2 · 3 · 2 · 3 · 3.",
+                "**6 players:** 4 good, 2 evil. Teams 2 · 3 · 4 · 3 · 4.",
+                "**7 players:** 4 good, 3 evil. Teams 2 · 3 · 3 · 4* · 4.",
+                "**8 players:** 5 good, 3 evil. Teams 3 · 4 · 4 · 5* · 5.",
+                "**9 players:** 6 good, 3 evil. Teams 3 · 4 · 4 · 5* · 5.",
+                "**10 players:** 6 good, 4 evil. Teams 3 · 4 · 4 · 5* · 5.",
+                "*With 7 or more players, Quest 4 fails only on 2 Fail cards."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Choosing characters",
+            "summary": "Which special characters to add",
+            "image": "images/roles/merlin.webp",
+            "block": {
+              "type": "text",
+              "title": "Choosing characters",
+              "paragraphs": [
+                "Each player gets one character card. Start from the special characters you want, then fill each side with Loyal Servants and Minions until the counts match your table.",
+                "**First games:** Merlin and the Assassin only. Then add one special character at a time.",
+                "**A common setup** (players' habit, not the rulebook): Merlin, Percival and Servants against the Assassin, Morgana and Minions. With more players, swap a Minion for Mordred."
+              ],
+              "bullets": [
+                "**Merlin** needs the Assassin, or another evil character named to make the final guess.",
+                "**Percival** makes Good stronger. With 5 players, add Mordred or Morgana alongside him.",
+                "**Morgana** only with Percival. Makes Evil stronger.",
+                "**Mordred** makes Evil stronger.",
+                "**Oberon** makes Good stronger.",
+                "**Lancelots** (both together), **Lady of the Lake:** 7 or more players.",
+                "**In the app:** put every character and optional rule you use In this game (swipe left on it in Characters). The night script follows them."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Full night script",
+            "summary": "Every line, with the characters it needs",
+            "image": "images/script/closed.webp",
+            "block": {
+              "type": "text",
+              "title": "Full night script",
+              "paragraphs": [
+                "The Night tab shows only the lines your characters need. Here is all of it, in order; lines in brackets are said only when that character or rule is in the game.",
+                "Everyone keeps a fist on the table the whole time, so a thumb is the only thing that moves."
+              ],
+              "bullets": [
+                "Everyone, close your eyes and put a fist on the table in front of you.",
+                "*(Lancelot Variant 1 or 2)* Evil Lancelot, keep your eyes closed and raise your thumb so the Minions can see you.",
+                "*(with Oberon)* Oberon, keep your eyes closed for this part.",
+                "Minions of Mordred, open your eyes and look around: these are your fellow agents of evil.",
+                "Minions of Mordred, close your eyes.",
+                "*(Lancelot Variant 1 or 2)* Evil Lancelot, lower your thumb.",
+                "*(with Merlin)* Minions of Mordred, keep your eyes closed and put your thumb up, so Merlin can see who you are.",
+                "*(with Mordred)* Mordred, keep your thumb down.",
+                "*(with Oberon)* Oberon, your thumb goes up too.",
+                "*(with Merlin)* Merlin, open your eyes and see the agents of evil.",
+                "*(with Merlin)* Merlin, close your eyes. Minions, lower your thumbs.",
+                "*(with Percival)* Merlin, keep your eyes closed and put your thumb up, so Percival can see who you are.",
+                "*(with Morgana)* Morgana, raise your thumb too.",
+                "*(with Percival)* Percival, open your eyes and see the raised thumbs.",
+                "*(with Percival)* Percival, close your eyes. Thumbs down.",
+                "*(Lancelots know each other)* Lancelots, open your eyes and find each other.",
+                "*(Lancelots know each other)* Lancelots, close your eyes.",
+                "Everyone, open your eyes."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Team and vote",
+            "summary": "Leader, proposal, vote, 5 rejections",
+            "image": "images/symbols/leader.webp",
+            "block": {
+              "type": "text",
+              "title": "Team and vote",
+              "paragraphs": [
+                "**The Leader** takes as many Team tokens as the Quest needs and gives them to the players they choose, themselves included if they like.",
+                "**Discussion:** everyone may talk the team over.",
+                "**The vote:** every player, the Leader too, chooses an Approve or Reject token face down. All are revealed together.",
+                "**More than half approve:** the team goes on the Quest. **A tie or more rejects:** the team is rejected, the vote track moves up, and the Leader token passes one player to the left, who proposes a new team.",
+                "**The 5th team rejected on the same Quest** ends the game: Evil wins."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Quests",
+            "summary": "Success and Fail cards",
+            "image": "images/symbols/success.webp",
+            "block": {
+              "type": "text",
+              "title": "Quests",
+              "paragraphs": [
+                "Each team member gets one :success: Success and one :fail: Fail card, chooses one in secret and plays it face down.",
+                "**Good players must play Success.** Evil players may play either.",
+                "The Leader shuffles the played cards and reveals them. One Fail fails the Quest; with 7 or more players, Quest 4 needs two.",
+                "Put a blue score marker on the Quest for a success, a red one for a fail. Move the Round marker on, and the Leader passes left."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "End of the game",
+            "summary": "Three Quests, the Assassin",
+            "image": "images/roles/assassin.webp",
+            "block": {
+              "type": "text",
+              "title": "End of the game",
+              "paragraphs": [],
+              "bullets": [
+                "**3 failed Quests:** Evil wins at once.",
+                "**5 teams rejected on one Quest:** Evil wins at once.",
+                "**3 successful Quests:** the evil players may talk it over, then the Assassin names one good player as Merlin. Right: Evil wins. Wrong: Good wins.",
+                "No character cards are shown during the guess."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Lady of the Lake",
+            "summary": "Checking a player's loyalty, 7+ players",
+            "image": "images/roles/lady.webp",
+            "block": {
+              "type": "text",
+              "title": "Lady of the Lake",
+              "paragraphs": [
+                "An optional rule that helps Good, best with 7 or more players. Put Lady of the Lake In this game so the app reminds you of it."
+              ],
+              "bullets": [
+                "Before Quest 1, the player on the Leader's right takes the Lady.",
+                "Right after Quests 2, 3 and 4, the holder picks a player to examine. That player secretly hands over the loyalty card of their side (Good or Evil).",
+                "The holder may tell the table anything, true or not, but never shows the card.",
+                "The examined player takes the Lady. Nobody who has held the Lady can be examined.",
+                "Every evil character hands over the Evil card, Mordred and Oberon included.",
+                "Used 3 times at most.",
+                "With a Lancelot variant, Lancelot shows his side at that moment (players' reading, not the rulebook's)."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Lancelot",
+            "summary": "The three ways to play the Lancelots",
+            "image": "images/roles/lancelot-good.webp",
+            "block": {
+              "type": "text",
+              "title": "Lancelot",
+              "paragraphs": [
+                "Good Lancelot and Evil Lancelot always play together, in place of one good and one evil card, best with 7 or more players. Pick one of three rules and put it In this game.",
+                "**Lancelots know each other:** no allegiance cards. Evil Lancelot opens his eyes with the Minions; at the end of the night both Lancelots open their eyes and learn each other.",
+                "**Variant 1:** 4 No Change + 2 Switch Allegiance cards, shuffled. Turn one face up at the start of every Quest; on Switch the Lancelots secretly change sides.",
+                "**Variant 2:** 5 No Change + 2 Switch Allegiance cards, shuffled; deal 5 face up, one above each Quest. A Switch above a Quest makes the Lancelots change sides at its start. Good Lancelot must play Success, Evil Lancelot must play Fail.",
+                "**In both variants** the Lancelots don't know each other: Evil Lancelot keeps his eyes closed and holds a thumb up so the Minions can see who he is.",
+                "A switch changes only allegiance: the cards are never exchanged, and the new side's goal and Quest card rules apply."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Targeting",
+            "summary": "The Leader picks the Quest",
+            "image": "images/roles/targeting.webp",
+            "block": {
+              "type": "text",
+              "title": "Targeting",
+              "paragraphs": [
+                "The Leader picks the team and which Quest it attempts; the team size must fit that Quest. Move the Round marker there.",
+                "Each Quest can be attempted once. Quest 5 can't be attempted until 2 Quests have succeeded.",
+                "With 7 or more players, Quest 4 still needs 2 Fail cards."
+              ],
+              "bullets": []
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Questions",
+            "summary": "Can the Leader be evil? and more",
+            "image": "images/roles/minion.webp",
+            "block": {
+              "type": "text",
+              "title": "Questions",
+              "paragraphs": [],
+              "bullets": [
+                "**Can the Leader be evil?** Yes: the lead moves left after every vote, so everyone leads in turn. But the Leader only proposes. The whole table votes, a tie rejects, and Good always outnumbers Evil, so Good can turn down any team. Evil's pressure is the 5th-rejection rule, and an evil Leader who picks evil players gives himself away when the Quest fails.",
+                "**Does the Leader have to be on the team?** No. The Leader may pick themselves or not, and votes like everyone else.",
+                "**Can a good player play Fail?** No. Only evil players choose.",
+                "**Can a rejected team be proposed again?** The rules don't forbid it.",
+                "**What does Mordred show the Lady of the Lake?** Evil, like every evil character.",
+                "**Does Merlin know which evil player is the Assassin?** No, only who is evil.",
+                "**Who reads the night script?** Usually the Leader, who plays too: read from the screen without looking up, or recite with your eyes closed."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Tips",
+            "summary": "For both sides",
+            "image": "images/roles/percival.webp",
+            "block": {
+              "type": "text",
+              "title": "Tips",
+              "paragraphs": [],
+              "bullets": [
+                "**Approve only teams you trust:** one evil player is enough to fail a Quest.",
+                "**Rejecting is not proof of evil:** good tables often reject 3 or more teams before agreeing.",
+                "**Watch who approves a failed team,** and ask them why.",
+                "**Merlin** can hint with votes, but Evil watches the votes too.",
+                "**Evil** doesn't have to fail every Quest; a Success can buy trust for later."
+              ]
+            }
+          },
+          {
+            "type": "entry",
+            "label": "Components",
+            "summary": "What is in the box",
+            "image": "images/symbols/rule.webp",
+            "block": {
+              "type": "text",
+              "title": "Components",
+              "paragraphs": [
+                "The base game. Lancelot cards and the allegiance deck come with some editions and the Big Box."
+              ],
+              "bullets": [
+                "14 character cards: Merlin, Percival, the Assassin, Morgana, Mordred, Oberon, 5 Loyal Servants of Arthur, 3 Minions of Mordred.",
+                "10 Quest cards: 5 Success, 5 Fail.",
+                "20 vote tokens: 10 Approve, 10 Reject.",
+                "5 Team tokens, 1 Leader token, 5 score markers (blue and red), 1 Round marker, 1 vote track marker.",
+                "3 tableaus, one side per player count (5 to 10).",
+                "Lady of the Lake token and 2 loyalty cards (Good, Evil).",
+                "Lancelot: 2 character cards (Good, Evil) and 7 allegiance cards (5 No Change, 2 Switch Allegiance)."
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

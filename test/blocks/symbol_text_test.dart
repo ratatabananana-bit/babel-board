@@ -99,6 +99,33 @@ void main() {
     ]);
   });
 
+  test('~~text~~ becomes a small part (3.5.0): a translation under its line', () {
+    expect(parseSymbols('Merlin\n~~梅林~~', {}), ['Merlin\n', Small(['梅林'])]);
+    // Bold, italics and symbols inside the small run are kept.
+    expect(parseSymbols('~~**通过：** 继续 :leader:~~', {'leader'}), [
+      Small([Strong(['通过：']), ' 继续 ', #leader]),
+    ]);
+    // Bold outside, small on its own line: each line keeps its own style.
+    expect(parseSymbols('**Approved:** go\n~~**通过：** 继续~~', {}), [
+      Strong(['Approved:']),
+      ' go\n',
+      Small([Strong(['通过：']), ' 继续']),
+    ]);
+    // Lone, empty or line-spanning tildes stay as written.
+    expect(parseSymbols('about ~5 s', {}), ['about ~5 s']);
+    expect(parseSymbols('a ~~~~ b', {}), ['a ~~~~ b']);
+    expect(parseSymbols('~~one\ntwo~~', {}), ['~~one\ntwo~~']);
+  });
+
+  test('a small run is smaller, regular weight and muted against its line', () {
+    const line = TextStyle(fontSize: 16.5, fontWeight: FontWeight.w700, color: Color(0xFF2A2118));
+    final s = SymbolText.smallStyle(line);
+    expect(s.fontSize, closeTo(16.5 * kSmallScale, 0.001));
+    expect(s.fontWeight, FontWeight.w400);
+    expect(s.color!.a, closeTo(kSmallAlpha, 0.01));
+    expect(s.color!.r, closeTo(line.color!.r, 0.001));
+  });
+
   testWidgets('*text* in item text is drawn in italics, the stars hidden', (tester) async {
     await pumpModules(
       tester,

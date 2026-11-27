@@ -521,7 +521,7 @@ class ParchmentChecklist extends StatelessWidget {
             if (items.isEmpty && emptyText != null)
               Padding(
                 padding: const EdgeInsets.all(12),
-                child: Text(emptyText!, style: const TextStyle(fontSize: 15, color: Palette.inkMuted)),
+                child: SymbolText(emptyText!, style: const TextStyle(fontSize: 15, color: Palette.inkMuted)),
               ),
             for (final i in items) _ChecklistRowView(item: i, onToggle: onToggle),
           ],

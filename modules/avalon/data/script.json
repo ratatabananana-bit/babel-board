@@ -1,0 +1,194 @@
+{
+  "items": [
+    {
+      "id": "n01",
+      "name": "Everyone, close your eyes and put a fist on the table in front of you.",
+      "note": "*Wait until every eye is shut.*",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ]
+    },
+    {
+      "id": "n02",
+      "name": "Evil Lancelot, keep your eyes closed and raise your thumb so the Minions can see you.",
+      "note": "*Lancelot variants only. He will not see them.*",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "lancelot-v1",
+        "lancelot-v2"
+      ]
+    },
+    {
+      "id": "n03",
+      "name": "Oberon, keep your eyes closed for this part.",
+      "note": "*Oberon never learns the other evil players.*",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "oberon"
+      ]
+    },
+    {
+      "id": "n04",
+      "name": "Minions of Mordred, open your eyes and look around: these are your fellow agents of evil.",
+      "note": "*Pause about 5 seconds.*",
+      "image": "images/script/open.webp",
+      "needs": [
+        "assassin",
+        "morgana",
+        "mordred",
+        "minion",
+        "lancelot-evil"
+      ]
+    },
+    {
+      "id": "n05",
+      "name": "Minions of Mordred, close your eyes.",
+      "note": "*Every eye is closed again.*",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "assassin",
+        "morgana",
+        "mordred",
+        "minion",
+        "lancelot-evil"
+      ]
+    },
+    {
+      "id": "n06",
+      "name": "Evil Lancelot, lower your thumb.",
+      "note": "*Back to a fist.*",
+      "image": "images/script/fist.webp",
+      "needs": [
+        "lancelot-v1",
+        "lancelot-v2"
+      ]
+    },
+    {
+      "id": "n07",
+      "name": "Minions of Mordred, keep your eyes closed and put your thumb up, so Merlin can see who you are.",
+      "note": "*Every evil player except Mordred. Nobody points: a raised thumb just marks a player as evil.*",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "merlin"
+      ]
+    },
+    {
+      "id": "n08",
+      "name": "Mordred, keep your thumb down.",
+      "note": "*Merlin must not see Mordred.*",
+      "image": "images/script/fist.webp",
+      "needs": [
+        "mordred"
+      ]
+    },
+    {
+      "id": "n09",
+      "name": "Oberon, your thumb goes up too.",
+      "note": "*Merlin sees Oberon.*",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "oberon"
+      ]
+    },
+    {
+      "id": "n10",
+      "name": "Merlin, open your eyes and see the agents of evil.",
+      "note": "*Pause about 5 seconds.*",
+      "image": "images/script/open.webp",
+      "needs": [
+        "merlin"
+      ]
+    },
+    {
+      "id": "n11",
+      "name": "Merlin, close your eyes. Minions, lower your thumbs.",
+      "note": "*Fists again, every eye closed.*",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "merlin"
+      ]
+    },
+    {
+      "id": "n12",
+      "name": "Merlin, keep your eyes closed and put your thumb up, so Percival can see who you are.",
+      "note": "*Merlin does not learn who Percival is.*",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "percival"
+      ]
+    },
+    {
+      "id": "n13",
+      "name": "Morgana, raise your thumb too.",
+      "note": "*Percival will see two thumbs and can't tell which is Merlin.*",
+      "image": "images/script/thumb.webp",
+      "needs": [
+        "morgana"
+      ]
+    },
+    {
+      "id": "n14",
+      "name": "Percival, open your eyes and see the raised thumbs.",
+      "note": "*Pause about 5 seconds.*",
+      "image": "images/script/open.webp",
+      "needs": [
+        "percival"
+      ]
+    },
+    {
+      "id": "n15",
+      "name": "Percival, close your eyes. Thumbs down.",
+      "note": "*Fists again, every eye closed.*",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "percival"
+      ]
+    },
+    {
+      "id": "n16",
+      "name": "Lancelots, open your eyes and find each other.",
+      "note": "*Each learns the other and which side they are on.*",
+      "image": "images/script/open.webp",
+      "needs": [
+        "lancelot-known"
+      ]
+    },
+    {
+      "id": "n17",
+      "name": "Lancelots, close your eyes.",
+      "note": "*Every eye closed.*",
+      "image": "images/script/closed.webp",
+      "needs": [
+        "lancelot-known"
+      ]
+    },
+    {
+      "id": "n18",
+      "name": "Everyone, open your eyes.",
+      "note": "*The Leader starts Quest 1.*",
+      "image": "images/script/dawn.webp",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ]
+    }
+  ]
+}

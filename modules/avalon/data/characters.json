@@ -1,0 +1,391 @@
+{
+  "items": [
+    {
+      "id": "merlin",
+      "name": "Merlin",
+      "team": "good",
+      "side": "Good",
+      "subtitle": "Core character",
+      "image": "images/roles/merlin.webp",
+      "players": "Any player count",
+      "box": "1 card",
+      "power": [
+        "Knows every evil player, except Mordred.",
+        "**Must stay hidden:** if Good completes 3 Quests, the Assassin gets one guess at who Merlin is, and a right guess wins the game for Evil."
+      ],
+      "night": [
+        "Opens their eyes while the evil players hold a thumb up with their eyes closed, and so learns who is evil. Oberon shows a thumb too; Mordred never does.",
+        "With Percival: holds a thumb up, eyes closed, so Percival can see who Merlin is."
+      ],
+      "pairing": [
+        "Play Merlin with the Assassin. Without the Assassin card, name another evil character to make the final guess.",
+        "Merlin is in most games, but the game also works without him."
+      ],
+      "tips": [
+        "Steer without being obvious: vote against teams with evil players, raise doubts, let others reach the answer.",
+        "Being right every time gets you assassinated. Now and then stay quiet or back a doubtful team."
+      ],
+      "rulings": [
+        "Merlin plays only Success, like every good player.",
+        "Merlin learns who is evil, not which evil character each one is."
+      ],
+      "verified": true
+    },
+    {
+      "id": "percival",
+      "name": "Percival",
+      "team": "good",
+      "side": "Good",
+      "subtitle": "Optional character",
+      "image": "images/roles/percival.webp",
+      "players": "Any player count",
+      "box": "1 card",
+      "power": [
+        "Knows who Merlin is.",
+        "With Morgana in the game, sees two players and can't tell which one is Merlin."
+      ],
+      "night": [
+        "After Merlin closes their eyes, opens their eyes and sees the thumbs of Merlin and Morgana."
+      ],
+      "pairing": [
+        "Makes Good stronger. With 5 players, add Mordred or Morgana when you add Percival.",
+        "Morgana needs Percival in the game."
+      ],
+      "tips": [
+        "Shield Merlin: act as if you know things, so the Assassin looks at you.",
+        "With Morgana, watch both candidates: the one who keeps backing teams that fail is Morgana."
+      ],
+      "verified": true
+    },
+    {
+      "id": "servant",
+      "name": "Loyal Servant of Arthur",
+      "team": "good",
+      "side": "Good",
+      "subtitle": "Core character",
+      "image": "images/roles/servant.webp",
+      "players": "Any player count",
+      "box": "5 cards",
+      "power": [
+        "No special power. Starts knowing only their own side."
+      ],
+      "night": [
+        "Keeps their eyes closed all night."
+      ],
+      "pairing": [
+        "Fill the good side with Loyal Servants once the special good characters are in."
+      ],
+      "tips": [
+        "Watch the votes and the Quest results, and ask people why they voted as they did.",
+        "Rejecting a team is not proof of evil: good tables often reject 3 or more teams before agreeing."
+      ],
+      "verified": true
+    },
+    {
+      "id": "lancelot-good",
+      "name": "Good Lancelot",
+      "team": "good",
+      "side": "Good",
+      "subtitle": "Optional character",
+      "image": "images/roles/lancelot-good.webp",
+      "players": "7 or more players",
+      "box": "1 card (Big Box and some editions)",
+      "power": [
+        "Loyal to Arthur at the start.",
+        "With Lancelot Variant 1 or 2 he may change sides with Evil Lancelot during the game: his goal and the Quest cards he may play change with him."
+      ],
+      "night": [
+        "**Lancelots know each other:** opens their eyes at the end of the night and finds Evil Lancelot.",
+        "**Variants 1 and 2:** keeps their eyes closed all night."
+      ],
+      "pairing": [
+        "Always use both Lancelots, in place of one good and one evil card.",
+        "Pick how they play in Characters, Optional rules: Lancelots know each other, Variant 1 or Variant 2."
+      ],
+      "rulings": [
+        "The Lancelot cards are never exchanged: a switch is secret and changes only allegiance."
+      ],
+      "verified": true
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "team": "evil",
+      "side": "Evil",
+      "subtitle": "Core character",
+      "image": "images/roles/assassin.webp",
+      "players": "Any player count",
+      "box": "1 card",
+      "power": [
+        "A Minion of Mordred.",
+        "If Good completes 3 Quests, the Assassin names one good player as Merlin. A right guess wins the game for Evil."
+      ],
+      "night": [
+        "Opens their eyes with the Minions to see who else is evil.",
+        "Then, eyes closed again, holds a thumb up so Merlin can see that they are evil. They do not learn who Merlin is."
+      ],
+      "pairing": [
+        "Comes with Merlin."
+      ],
+      "tips": [
+        "During the game, note who seems to know too much and who protects whom."
+      ],
+      "rulings": [
+        "Plays Success or Fail like any evil player.",
+        "The guess comes only after the third successful Quest. The evil players may talk it over first; the Assassin decides."
+      ],
+      "verified": true
+    },
+    {
+      "id": "morgana",
+      "name": "Morgana",
+      "team": "evil",
+      "side": "Evil",
+      "subtitle": "Optional character",
+      "image": "images/roles/morgana.webp",
+      "players": "Any player count",
+      "box": "1 card",
+      "power": [
+        "Looks like Merlin to Percival: both hold a thumb up for Percival to see, and Percival can't tell them apart."
+      ],
+      "night": [
+        "Opens their eyes with the Minions to see who else is evil.",
+        "Then, eyes closed, holds a thumb up so Merlin can see them.",
+        "Holds a thumb up again, together with Merlin, so Percival sees two thumbs."
+      ],
+      "pairing": [
+        "Use only with Percival. Makes Evil stronger."
+      ],
+      "tips": [
+        "Play Merlin: win Percival's trust, then steer good players onto teams with evil on them."
+      ],
+      "verified": true
+    },
+    {
+      "id": "mordred",
+      "name": "Mordred",
+      "team": "evil",
+      "side": "Evil",
+      "subtitle": "Optional character",
+      "image": "images/roles/mordred.webp",
+      "players": "Any player count",
+      "box": "1 card",
+      "power": [
+        "Hidden from Merlin: the one evil player Merlin does not see."
+      ],
+      "night": [
+        "Opens their eyes with the Minions to see who else is evil, but keeps their thumb down when the others show theirs to Merlin."
+      ],
+      "pairing": [
+        "Makes Evil stronger. With Percival and 5 players, add Mordred or Morgana."
+      ],
+      "tips": [
+        "Merlin can't warn anyone about you, so you can afford to look like the most trustworthy player at the table."
+      ],
+      "rulings": [
+        "Mordred still hands over the Evil loyalty card to the Lady of the Lake."
+      ],
+      "verified": true
+    },
+    {
+      "id": "oberon",
+      "name": "Oberon",
+      "team": "evil",
+      "side": "Evil",
+      "subtitle": "Optional character",
+      "image": "images/roles/oberon.webp",
+      "players": "Best with 7 or more",
+      "box": "1 card",
+      "power": [
+        "Evil, but alone: doesn't learn the other evil players, and they don't learn Oberon.",
+        "Merlin does see Oberon."
+      ],
+      "night": [
+        "Keeps their eyes closed while the Minions look around.",
+        "Holds a thumb up with the other evil players, eyes closed, so Merlin sees Oberon too."
+      ],
+      "pairing": [
+        "Makes Good stronger: Evil loses a player who can coordinate."
+      ],
+      "tips": [
+        "Find your partners from votes and Quest results, then signal who you are."
+      ],
+      "verified": true
+    },
+    {
+      "id": "minion",
+      "name": "Minion of Mordred",
+      "team": "evil",
+      "side": "Evil",
+      "subtitle": "Core character",
+      "image": "images/roles/minion.webp",
+      "players": "Any player count",
+      "box": "3 cards",
+      "power": [
+        "No special power. Knows the other evil players (except Oberon)."
+      ],
+      "night": [
+        "Opens their eyes to see the other evil players.",
+        "Then, eyes closed, holds a thumb up so Merlin can see them. They do not learn who Merlin is."
+      ],
+      "pairing": [
+        "Fill the evil side with Minions once the special evil characters are in."
+      ],
+      "tips": [
+        "You don't have to Fail every Quest: a Success can buy trust for a later one.",
+        "On a team with another evil player, two Fail cards expose both of you."
+      ],
+      "verified": true
+    },
+    {
+      "id": "lancelot-evil",
+      "name": "Evil Lancelot",
+      "team": "evil",
+      "side": "Evil",
+      "subtitle": "Optional character",
+      "image": "images/roles/lancelot-evil.webp",
+      "players": "7 or more players",
+      "box": "1 card (Big Box and some editions)",
+      "power": [
+        "A Minion of Mordred at the start.",
+        "With Lancelot Variant 1 or 2 he may change sides with Good Lancelot during the game: his goal and the Quest cards he may play change with him."
+      ],
+      "night": [
+        "**Lancelots know each other:** opens their eyes with the Minions, holds a thumb up (eyes closed) so Merlin sees him, and at the end of the night finds Good Lancelot.",
+        "**Variants 1 and 2:** keeps their eyes closed and holds a thumb up so the Minions can see who he is; he does not see them."
+      ],
+      "pairing": [
+        "Always use both Lancelots, in place of one good and one evil card.",
+        "Pick how they play in Characters, Optional rules."
+      ],
+      "rulings": [
+        "The rulebook's full script counts Evil Lancelot among the Minions, so this module has him hold a thumb up for Merlin to see, like them. It never says so in as many words: agree on it at your table."
+      ],
+      "verified": false
+    },
+    {
+      "id": "lady",
+      "name": "Lady of the Lake",
+      "team": "rule",
+      "side": "Optional rules",
+      "subtitle": "Optional rule",
+      "image": "images/roles/lady.webp",
+      "players": "Best with 7 or more",
+      "box": "1 token, 2 loyalty cards",
+      "power": [
+        "Before Quest 1, the player on the Leader's right takes the Lady.",
+        "Right after Quests 2, 3 and 4, the holder picks a player to examine. That player secretly hands over the loyalty card of their side (Good or Evil).",
+        "The holder may tell the table anything, true or not, but never shows the card.",
+        "The examined player takes the Lady. Nobody who has held the Lady can be examined."
+      ],
+      "night": [
+        "No change to the night."
+      ],
+      "pairing": [
+        "Makes Good stronger."
+      ],
+      "rulings": [
+        "Every evil character hands over the Evil card, Mordred and Oberon included.",
+        "Used 3 times at most.",
+        "With a Lancelot variant, Lancelot shows his side at that moment (players' reading, not the rulebook's)."
+      ],
+      "verified": true
+    },
+    {
+      "id": "lancelot-known",
+      "name": "Lancelots know each other",
+      "team": "rule",
+      "side": "Optional rules",
+      "subtitle": "Lancelot rule",
+      "image": "images/roles/lancelot-known.webp",
+      "players": "7 or more players",
+      "box": "Both Lancelot cards",
+      "power": [
+        "The plain Lancelot rule: no allegiance cards, nobody switches.",
+        "The two Lancelots learn each other at night, and each knows which side the other is on."
+      ],
+      "night": [
+        "Evil Lancelot opens their eyes with the Minions.",
+        "At the end of the night, both Lancelots open their eyes and find each other."
+      ],
+      "pairing": [
+        "Pick one Lancelot rule only, and put both Lancelot cards in the game too."
+      ],
+      "verified": true
+    },
+    {
+      "id": "lancelot-v1",
+      "name": "Lancelot Variant 1",
+      "team": "rule",
+      "side": "Optional rules",
+      "subtitle": "Lancelot rule",
+      "image": "images/roles/lancelot-v1.webp",
+      "players": "7 or more players",
+      "box": "6 allegiance cards",
+      "power": [
+        "Allegiance deck: 4 No Change and 2 Switch Allegiance. Shuffle it beside the tableau.",
+        "At the start of every Quest, turn the top card face up for all to see. On Switch, the two Lancelots secretly change sides: their goal and the Quest cards they may play follow the new side.",
+        "Lancelot may switch once, twice or never."
+      ],
+      "night": [
+        "The Lancelots don't know each other.",
+        "Evil Lancelot keeps their eyes closed and holds a thumb up so the Minions can see who he is; he does not see them."
+      ],
+      "pairing": [
+        "Pick one Lancelot rule only, and put both Lancelot cards in the game too."
+      ],
+      "rulings": [
+        "The Avalon X rules keep the turned cards face up; the Big Box text says face down. Either way everyone sees each card as it is turned."
+      ],
+      "verified": false
+    },
+    {
+      "id": "lancelot-v2",
+      "name": "Lancelot Variant 2",
+      "team": "rule",
+      "side": "Optional rules",
+      "subtitle": "Lancelot rule",
+      "image": "images/roles/lancelot-v2.webp",
+      "players": "7 or more players",
+      "box": "7 allegiance cards",
+      "power": [
+        "Allegiance deck: 5 No Change and 2 Switch Allegiance. Shuffle, deal 5 face up, one above each Quest, and box the other 2.",
+        "Everyone knows when a switch comes: on a Switch, the Lancelots secretly change sides at the very start of that Quest.",
+        "**Good Lancelot must play Success. Evil Lancelot must play Fail.**"
+      ],
+      "night": [
+        "The Lancelots don't know each other.",
+        "Evil Lancelot keeps their eyes closed and holds a thumb up so the Minions can see who he is; he does not see them."
+      ],
+      "pairing": [
+        "Pick one Lancelot rule only, and put both Lancelot cards in the game too."
+      ],
+      "rulings": [
+        "Example: a Switch above Quest 3. The first Evil Lancelot must Fail Quests 1 and 2, then turns good; the other Lancelot turns evil and must Fail from Quest 3 on."
+      ],
+      "verified": true
+    },
+    {
+      "id": "targeting",
+      "name": "Targeting",
+      "team": "rule",
+      "side": "Optional rules",
+      "subtitle": "Optional rule",
+      "image": "images/roles/targeting.webp",
+      "players": "Any player count",
+      "box": "No extra pieces",
+      "power": [
+        "The Leader picks the team and which Quest it attempts; the team size must fit that Quest. Move the Round marker there.",
+        "Each Quest can be attempted once. Quest 5 can't be attempted until 2 Quests have succeeded.",
+        "With 7 or more players, Quest 4 still needs 2 Fail cards."
+      ],
+      "night": [
+        "No change to the night."
+      ],
+      "pairing": [
+        "In the Quests tab, open the step of the Quest the Leader picked."
+      ],
+      "verified": true
+    }
+  ]
+}
