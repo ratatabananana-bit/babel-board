@@ -9,7 +9,7 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 
 | Thing | Version | Where |
 |---|---|---|
-| Babel Board app | 3.5.0 (Latest release, arm64 and arm32 APKs) | `babel-board` master, tag `v3.5.0` |
+| Babel Board app | 3.5.0: tag `v3.5.0` pushed, arm64 APK as `BabelBoard.apk` in the repository root; the GitHub release page still to be made from the owner's account (3.4.0 is still Latest there) | `babel-board` master |
 | Clank! Catacombs | 1.1.1 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity | 2.1.2 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity: Curse | 1.0.5 (repository lists app 3.3.6) | modules repository |
