@@ -10,7 +10,7 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 | Thing | Version | Where |
 |---|---|---|
 | Babel Board app | 3.5.0: tag `v3.5.0` pushed, arm64 APK as `BabelBoard.apk` in the repository root; the GitHub release page still to be made from the owner's account (3.4.0 is still Latest there) | `babel-board` master |
-| Clank! Catacombs | 1.1.1 (repository lists app 3.3.6) | modules repository |
+| Clank! Catacombs | 1.2.0 in `modules/`: pictures from the local TTS mod (the modules repository still has 1.1.1) | modules repository |
 | Vale of Eternity | 2.1.2 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity: Curse | 1.0.5 (repository lists app 3.3.6) | modules repository |
 | Magical Athlete | 1.0.1 (repository lists app 3.3.6) | modules repository |
@@ -101,8 +101,8 @@ counters.
 ### Open for Clank!
 
 - Skill diamond carries a printed 1; four cards overlay 2, 3 or 6 on it (owner: leave for now).
-- Copies card icon is a flat placeholder; monster and one-way tunnel icons, the Artifacts
-  stack and the single Lockpick are still rulebook crops.
+- Monster and one-way tunnel icons are still rulebook crops (the owner compared the TTS tile
+  cuts on 2026-12-05 and kept every tile picture as it was).
 - Banner icons sit small in the dock buttons (the designer's file has margins).
 - The module ships publisher scans: personal use only, like the Vale module.
 
@@ -171,6 +171,30 @@ file in the pull was cut off; the complete file was fetched from the same CDN ad
   generated from `Workshop Item/avalon-src/build.js`; the Chinese is in `zh.js` there, keyed by
   the English line, and a missing translation stops the build.
 - Research and open questions: `docs/notes/2026-11-28-avalon-module.md`.
+
+## Clank! Catacombs 1.2.0: pictures from the local TTS mod (2026-12-05)
+
+The owner bought Tabletop Simulator and loaded the Workshop mod "Clank! Catacombs [fixed] + all
+expansions" (3817637159). TTS keeps it in `Documents\My Games\Tabletop Simulator\Mods`
+(`Workshop\3817637159.json` and `Images\`, each file named after its URL). Objects inside bags
+(secrets, prisoners, Mastery) are not cached until taken out in TTS, so those came from the
+earlier download of the same links. Every picture was cut again from the mod and shown side by
+side with the module's own; the owner picked per picture.
+
+- **Cards (77):** re-cut from the TTS sheets at full size, 720 x 1000 (was 504 x 700); the
+  reserve and starter cards from their smaller sheets at 504 x 700. Same art, sharper text.
+- **Tokens (19 of 37 from TTS):** artifacts (the seven hexagon tokens, 2-3-2), chalice and
+  every round secret (circle-cut), gold (the 1 Gold coin), lockpick, blood amulet, backpack.
+  Ghost cube is a drawn white cube with shaded sides (the mod's ghost cubes are plain 3D
+  blocks). Prisoners, burglar's kit, crown, Monkey Idol and Mastery stay as they were.
+- **Symbols (3 of 23 from TTS):** copies (two dungeon card backs), rage (the Clank! board's
+  dragon cubes), clank (the card back's CLANK! star as a round badge). The owner's drawn icons
+  and the designer banners stay.
+- **Tiles and icon:** unchanged (owner's pick).
+- Pipeline (gitignored) in `Workshop Item/clank-catacombs-src/tts-local/`: `index.js` maps the
+  mod's URLs to cache files; `build_tokens.js`, `build_symbols.js`, `build_tiles.js` and
+  `build_icon.js` cut candidates into `theirs/`; `compare.js` draws the ours-vs-TTS sheets;
+  `picks.json` and `apply.js` copy the picks into the module; `build_cards.js` writes the cards.
 
 ## Known limits (unchanged)
 

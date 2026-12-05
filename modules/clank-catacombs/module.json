@@ -2,11 +2,11 @@
   "format": 1,
   "id": "clank-catacombs",
   "name": "Clank! Catacombs",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "minAppVersion": "3.3.4",
   "icon": "images/icon.webp",
   "players": "2-4",
-  "source": "Clank! Catacombs rulebook and Token Reference Guide (Dire Wolf Digital, 2022); card text read from scans of the English cards",
+  "source": "Clank! Catacombs rulebook and Token Reference Guide (Dire Wolf Digital, 2022); card text read from scans of the English cards; card and most token pictures from the Tabletop Simulator Workshop mod \"Clank! Catacombs [fixed] + all expansions\"",
   "collections": {
     "cards": {
       "items": "data/cards.json",
