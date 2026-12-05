@@ -1,6 +1,6 @@
-# Updates: Tag Team and Avalon modules, app 3.6.0
+# Updates: Tag Team, Avalon and Mindbug modules, app 3.7.0
 
-What changed between 2026-10-26 and 2026-12-05, newest last. App releases are at
+What changed between 2026-10-26 and 2026-12-06, newest last. App releases are at
 https://github.com/ratatabananana-bit/babel-board/releases and modules at
 https://github.com/ratatabananana-bit/babel-board-modules. The previous round (expansions,
 Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
@@ -9,7 +9,7 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 
 | Thing | Version | Where |
 |---|---|---|
-| Babel Board app | 3.6.0: tag `v3.6.0` pushed, arm64 APK as `BabelBoard.apk` in the repository root; GitHub release pages for 3.5.0 and 3.6.0 still to be made from the owner's account (3.4.0 is still Latest there) | `babel-board` master |
+| Babel Board app | 3.7.0: tag `v3.7.0` pushed, arm64 APK as `BabelBoard.apk` in the repository root; GitHub release pages for 3.5.0, 3.6.0 and 3.7.0 still to be made from the owner's account (3.4.0 is still Latest there) | `babel-board` master |
 | Clank! Catacombs | 1.2.0, pictures from the local TTS mod (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity | 2.1.2 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity: Curse | 1.0.5 (repository lists app 3.3.6) | modules repository |
@@ -18,7 +18,8 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 | Tag Team: Arthur's Legacy | 1.0.0 (expansion, needs app 3.4.0) | modules repository |
 | Avalon | 1.1.0 (needs app 3.6.0): TTS card art, a player-count pick that Setup and Quests follow | modules repository |
 | Avalon 阿瓦隆 | 1.1.0 (needs app 3.6.0), the same with Chinese under every English line | modules repository |
-| Tests | 386 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
+| Mindbug | 1.0.0 (needs app 3.7.0): 283 cards, nine sets from the TTS mod, set picker, evolution stages, rules with rulebook diagrams. Pushed 2026-12-06 (`971776d`) | modules repository |
+| Tests | 393 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
 
 ## App 3.3.3
 
@@ -218,3 +219,38 @@ side with the module's own; the owner picked per picture.
 
 - Gloomhaven module unwritten; Vale Artifacts expansion not done; no counters by design.
 - GitHub caches the repository index about 5 minutes after a push.
+
+## App 3.7.0 and the Mindbug module (2026-12-05 to 12-06)
+
+Mindbug 1.0.0 (`modules/mindbug`, generator in `Workshop Item/mindbug-src`, outside git;
+design in `docs/superpowers/specs/2026-12-05-mindbug-module-design.md`). Everything comes from the
+TTS mod "Mindbug: Complete Edition [Scripted]" (Workshop 3467497917) in the local cache: card
+pictures, set lists and copy counts, box pictures (tokens attached to the bags), the four rule
+PDFs. Card text (283 cards, nine sets) was read off the pictures. The mod's Lua scripts only run
+the TTS table (hand refill to 5, 1v1 / 2v2 deal buttons, life and pile counters, Octonite counters
+on Harvest cards); none knows a card's text.
+
+- **Tabs:** Games (tap the box of each set in play), Cards (only those sets, by power with a rail;
+  King of Tokyo Power cards in a last section), Table (Theirs / Mine lanes), Rules (Setup that
+  adapts to the ticked sets, then pages in the rulebooks' order with their diagrams).
+- **Card sheet:** keywords and card-specific FAQ in the drag-up; evolving creatures get an
+  I · II · III step bar that jumps to any stage and swaps it in its lane.
+- **Owner's design rule** (memory `glanceable-design`): glanceable, concise, hierarchy and
+  placement first; clutter considered twice; mock flows before building screens. Several
+  drafts were dropped for it: a set drill-down, a keyword wall, a tap-for-help popup, full
+  rulebook pages (25 MB).
+- **Gaps:** Battlefruit Galaxy's arrow-Octonite rule is not in the mod (its Battlefruit book is
+  Kingdom's); the mod's Galaxy deck has 31 creatures; Kingdom pictures are the BETA printing.
+
+App 3.7.0 (all general, documented in the spec, schema, AI instructions and CAPABILITIES):
+
+- Gallery `opens: "toggle"` + `toggleZone`: a tile tap ticks the item into a zone; long-press
+  opens the sheet.
+- Sheet `stages`: a chevron step bar over an item's stages; a tap shows that stage and, when
+  tracked, swaps it in the same lane and place.
+- `sections.otherLabel`: items with no section value in a last, named section and rail pill.
+- Text paragraphs written `![caption](images/x.webp)` are pictures with a caption; tap to zoom.
+  A titleless text page opened from a hub has no header row.
+- Landscape galleries (`cardAspect` above 1) show half as many per row.
+- A board tab's `zoneCount` badge counts only its lanes; a one-step flow has no step bar;
+  card-checklist rows of items with no picture show no thumbnail.

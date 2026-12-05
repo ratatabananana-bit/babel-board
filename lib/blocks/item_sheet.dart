@@ -54,6 +54,25 @@ class ItemSheet extends StatelessWidget {
         ? true
         : resolvePath(item.data, sheet.verifiedPath!).firstOrNull != false;
     final zoneSpecs = [for (final id in sheet.zones) ?zoneSpec(module, id)];
+    // 3.7.0: the stages this item is one of (an evolving creature's forms), in order.
+    final stagesSpec = sheet.stages;
+    final stages = stagesSpec == null
+        ? const <Item>[]
+        : [for (final id in resolvePath(item.data, stagesSpec.path)) ?module.item(collectionId, '$id')];
+    final showStages = stages.length > 1 && stages.any((s) => s.id == item.id);
+
+    // Step to another stage: in this one's place on the board when this one is tracked, else
+    // just its sheet (to look at an evolved form). The sheet then shows that stage.
+    void step(Item to) {
+      if (current != null) {
+        zones.put(to.id, current, beforeId: item.id);
+        zones.remove(item.id);
+      }
+      final nav = Navigator.of(context);
+      final outer = nav.context;
+      nav.pop();
+      showItemSheet(outer, to, collectionId);
+    }
 
     // Flick sides that have a zone in this module.
     final swipe = {for (final e in sheet.swipe.sides.entries) e.key: ?zoneSpec(module, e.value)};
@@ -142,6 +161,24 @@ class ItemSheet extends StatelessWidget {
             ),
           ),
         ),
+        if (showStages) ...[
+          const SizedBox(height: 14),
+          StageSwitcher(
+            label: stagesSpec!.label,
+            stages: [
+              for (final (i, s) in stages.indexed)
+                (
+                  id: s.id,
+                  mark: stagesSpec.markPath == null
+                      ? roman(i + 1)
+                      : '${resolvePath(s.data, stagesSpec.markPath!).firstOrNull ?? roman(i + 1)}',
+                  name: s.title(collection),
+                ),
+            ],
+            current: item.id,
+            onPick: (id) => step(stages.firstWhere((s) => s.id == id)),
+          ),
+        ],
         if (zoneSpecs.isNotEmpty) ...[
           const SizedBox(height: 14),
           if (zoneSpecs.length == 1)
@@ -738,6 +775,195 @@ class _Chip extends StatelessWidget {
       ),
     );
   }
+}
+
+/// "I", "II", "III"…: a stage's position, the way cards print it.
+String roman(int n) {
+  const marks = [(10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')];
+  final b = StringBuffer();
+  for (final (v, m) in marks) {
+    while (n >= v) {
+      b.write(m);
+      n -= v;
+    }
+  }
+  return b.toString();
+}
+
+/// 3.7.0: the stages of an evolving item as one step bar: a pill cut by ">" chevrons that
+/// point from each stage to the next, each cell a small mark ("II") over the stage's name, the
+/// current stage filled in its arrow shape. Names stay on one line: when the longest does not
+/// fit its cell, every name shrinks by the same factor so the row stays even.
+class StageSwitcher extends StatelessWidget {
+  const StageSwitcher({super.key, this.label, required this.stages, required this.current, required this.onPick});
+  final String? label;
+  final List<({String id, String mark, String name})> stages;
+  final String current;
+  final ValueChanged<String> onPick;
+
+  static const height = 56.0;
+  static const _pad = 6.0;
+  static const _nameSize = 14.0;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.pal;
+    final nameStyle = TextStyle(fontSize: _nameSize, fontWeight: FontWeight.w700, height: 1.1, color: p.text);
+    final n = stages.length;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (label != null) ...[
+          Text(label!.toUpperCase(), style: T.caption.copyWith(color: p.text2, letterSpacing: 1)),
+          const SizedBox(height: 6),
+        ],
+        LayoutBuilder(
+          builder: (context, box) {
+            // One shared scale for every name, so a long one does not make its cell look different.
+            final cellW = box.maxWidth / n - 2 * _pad - _ChevronPainter.depth;
+            final scaler = MediaQuery.textScalerOf(context);
+            var widest = 0.0;
+            for (final s in stages) {
+              final tp = TextPainter(
+                text: TextSpan(text: s.name, style: nameStyle),
+                textDirection: Directionality.of(context),
+                textScaler: scaler,
+                maxLines: 1,
+              )..layout();
+              if (tp.width > widest) widest = tp.width;
+            }
+            final scale = widest <= cellW ? 1.0 : (cellW / widest).clamp(0.7, 1.0);
+            final style = nameStyle.copyWith(fontSize: _nameSize * scale);
+            return Container(
+              height: height,
+              foregroundDecoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(16),
+                border: Border.all(color: p.line, width: 1.5),
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(16),
+                child: CustomPaint(
+                  painter: _ChevronPainter(
+                    count: n,
+                    current: stages.indexWhere((s) => s.id == current),
+                    line: p.line,
+                    fill: p.accent.withValues(alpha: 0.18),
+                  ),
+                  child: Row(
+                    children: [for (final (i, s) in stages.indexed) Expanded(child: _cell(p, s, style, first: i == 0))],
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      ],
+    );
+  }
+
+  Widget _cell(Palette p, ({String id, String mark, String name}) s, TextStyle nameStyle, {required bool first}) {
+    final on = s.id == current;
+    return Semantics(
+      button: !on,
+      selected: on,
+      label: '${s.mark} ${s.name}',
+      excludeSemantics: true,
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          key: Key('stage:${s.id}'),
+          onTap: on ? null : () => onPick(s.id),
+          child: Padding(
+            // The chevron on the left cuts into every cell but the first: shift its text clear of it.
+            padding: EdgeInsets.only(left: _pad + (first ? 0 : _ChevronPainter.depth), right: _pad),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  s.mark,
+                  style: TextStyle(
+                    fontSize: 11,
+                    height: 1,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 1,
+                    color: on ? p.accent : p.muted,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  s.name,
+                  maxLines: 1,
+                  softWrap: false,
+                  overflow: TextOverflow.ellipsis,
+                  textAlign: TextAlign.center,
+                  style: nameStyle.copyWith(color: on ? p.text : p.text2),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The step bar's ">" dividers and the current stage's fill, in its arrow shape.
+class _ChevronPainter extends CustomPainter {
+  _ChevronPainter({required this.count, required this.current, required this.line, required this.fill});
+  final int count, current;
+  final Color line, fill;
+
+  /// How far a chevron's point reaches past its divider (and its notch back into the cell).
+  static const depth = 8.0;
+
+  /// Cell [i]: notched on the left, pointed on the right (the ends stay straight; the pill's
+  /// rounding clips them).
+  Path _cell(Size size, int i) {
+    final w = size.width / count, h = size.height, l = i * w, r = (i + 1) * w;
+    final path = Path()..moveTo(i == 0 ? 0 : l - depth, 0);
+    if (i == count - 1) {
+      path
+        ..lineTo(size.width, 0)
+        ..lineTo(size.width, h);
+    } else {
+      path
+        ..lineTo(r - depth, 0)
+        ..lineTo(r + depth, h / 2)
+        ..lineTo(r - depth, h);
+    }
+    if (i == 0) {
+      path.lineTo(0, h);
+    } else {
+      path
+        ..lineTo(l - depth, h)
+        ..lineTo(l + depth, h / 2);
+    }
+    return path..close();
+  }
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (current >= 0) canvas.drawPath(_cell(size, current), Paint()..color = fill);
+    final stroke = Paint()
+      ..color = line
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 1.5
+      ..strokeJoin = StrokeJoin.round;
+    for (var k = 1; k < count; k++) {
+      final x = size.width * k / count;
+      canvas.drawPath(
+        Path()
+          ..moveTo(x - depth, 0)
+          ..lineTo(x + depth, size.height / 2)
+          ..lineTo(x - depth, size.height),
+        stroke,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_ChevronPainter old) =>
+      old.count != count || old.current != current || old.line != line || old.fill != fill;
 }
 
 /// Toggle: tap to move the item to this zone; tap the active zone again to untrack.

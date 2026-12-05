@@ -1,0 +1,149 @@
+{
+ "items": [
+  {
+   "id": "su-mindbugs",
+   "text": "2 Mindbugs each, face up",
+   "sub": "2 vs 2: 1 Mindbug and 1 Mindfrog each",
+   "sets": [
+    "first-contact",
+    "new-servants",
+    "beyond-eternity",
+    "beyond-evolution",
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo",
+    "tag-team",
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-deal",
+   "text": "Shuffle the ticked sets together, deal 10 cards each as draw piles",
+   "sub": "2 vs 2: 6 each. The rest is the unused pile.",
+   "sets": [
+    "first-contact",
+    "new-servants",
+    "beyond-eternity",
+    "beyond-evolution",
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo",
+    "tag-team",
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-hand",
+   "text": "Each player draws 5",
+   "sub": "2 vs 2: 3",
+   "sets": [
+    "first-contact",
+    "new-servants",
+    "beyond-eternity",
+    "beyond-evolution",
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo",
+    "tag-team",
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-life",
+   "text": "3 life each",
+   "sub": "A tracker, dice, or 3 face-down cards from the unused pile. 2 vs 2: 3 per team.",
+   "sets": [
+    "first-contact",
+    "new-servants",
+    "beyond-eternity",
+    "beyond-evolution",
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo",
+    "tag-team",
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-evolution",
+   "text": "Evolution cards aside, stage II up",
+   "sub": "One per evolving creature in the deck",
+   "sets": [
+    "beyond-evolution",
+    "promo"
+   ]
+  },
+  {
+   "id": "su-octonite",
+   "text": "Octonite counters within reach",
+   "sub": "A Harvest creature enters with as many as its text box shows",
+   "sets": [
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo"
+   ]
+  },
+  {
+   "id": "su-tagteam",
+   "text": "Tag Team: two teams of two, teammates facing",
+   "sub": "Use the 2 vs 2 numbers above; one life tracker per team",
+   "sets": [
+    "tag-team"
+   ]
+  },
+  {
+   "id": "su-dice",
+   "text": "A die each, matching your Mindbugs",
+   "sets": [
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-power",
+   "text": "Shuffle the 16 Power cards, deal 3 face up",
+   "sub": "Room beside them for their discard pile",
+   "sets": [
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-energy",
+   "text": "Energy cubes in a pool; everyone starts with none",
+   "sets": [
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-first",
+   "text": "Each reveals a card from the unused pile: higher power starts",
+   "sub": "Tie: reveal again",
+   "sets": [
+    "first-contact",
+    "new-servants",
+    "beyond-eternity",
+    "beyond-evolution",
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo",
+    "tag-team",
+    "king-of-tokyo"
+   ]
+  },
+  {
+   "id": "su-table",
+   "text": "Clear the Table tab from the last game",
+   "sub": "Table → ⋮ → Clear all",
+   "sets": [
+    "first-contact",
+    "new-servants",
+    "beyond-eternity",
+    "beyond-evolution",
+    "battlefruit-kingdom",
+    "battlefruit-galaxy",
+    "promo",
+    "tag-team",
+    "king-of-tokyo"
+   ]
+  }
+ ]
+}

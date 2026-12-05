@@ -228,6 +228,25 @@ List<ValidationIssue> validateModule(
     for (var i = 0; i < sheet.zones.length; i++) {
       checkZoneId('$p.zones[$i]', sheet.zones[i]);
     }
+    // 3.7.0: `stages` lists items of the same collection, the item itself among them; a stage
+    // that names nothing is left out of the switcher.
+    if (sheet.stages case final s?) {
+      final items = itemsOf(e.key, e.value);
+      final ids = {for (final it in items) '${it[e.value.idField]}'};
+      final dangling = items.where((it) => resolvePath(it, s.path).any((v) => !ids.contains('$v'))).length;
+      final outside = items.where((it) {
+        final list = resolvePath(it, s.path).map((v) => '$v').toList();
+        return list.isNotEmpty && !list.contains('${it[e.value.idField]}');
+      }).length;
+      for (final (n, what) in [
+        (dangling, 'names an id that is no item of "${e.key}"'),
+        (outside, 'does not list the item itself'),
+      ]) {
+        if (n > 0) {
+          issues.add(ValidationIssue('$p.stages', '$n item${n == 1 ? '' : 's'} whose "${s.path}" $what', fatal: false));
+        }
+      }
+    }
   }
 
   void checkCardList(String path, CardListSpec list) {
@@ -272,6 +291,7 @@ List<ValidationIssue> validateModule(
       case GallerySpec g:
         requireCollection('$path.collection', g.collection);
         checkFilter('$path.filter', g.filter);
+        if (g.opens == 'toggle') checkZoneId('$path.toggleZone', g.toggleZone);
         if (g.groups case final gr?) {
           requireCollection('$path.groups.by', gr.by);
           final bySpec = m.collections[gr.by];
@@ -318,8 +338,11 @@ List<ValidationIssue> validateModule(
       case HubEntrySpec e:
         checkImage('$path.image', e.image);
         checkBlock('$path.block', e.block);
-      case TextSpec():
-        break;
+      case TextSpec t:
+        // 3.7.0: picture paragraphs name module pictures like any other image ref.
+        for (var i = 0; i < t.paragraphs.length; i++) {
+          if (TextSpec.pictureOf(t.paragraphs[i]) case final pic?) checkImage('$path.paragraphs[$i]', pic.ref);
+        }
     }
   }
 

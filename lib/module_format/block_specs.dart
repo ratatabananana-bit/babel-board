@@ -73,10 +73,15 @@ class SectionsSpec {
     this.onlyWhenFiltered = false,
     this.rail = false,
     this.railRange,
+    this.otherLabel,
   });
 
   final String path;
   final String label;
+
+  /// 3.7.0: header of a last section holding the items with no value at [path] (Power cards
+  /// among creatures sorted by power). Without it they form a section labelled by [label].
+  final String? otherLabel;
   final bool onlyWhenFiltered;
   final bool rail;
 
@@ -95,6 +100,7 @@ class SectionsSpec {
       onlyWhenFiltered: f.optBool('onlyWhenFiltered') ?? false,
       rail: f.optBool('rail') ?? false,
       railRange: (range as List?)?.cast<int>(),
+      otherLabel: f.optText('otherLabel'),
     );
   }
 }
@@ -120,7 +126,7 @@ const kSearchKeyboards = {'text', 'number'};
 
 /// What tapping a gallery tile opens: the item sheet, or (3.4.0) the full-screen picture
 /// viewer straight away, paging through the grid (rulebook pages, reference cards).
-const kGalleryOpens = {'sheet', 'picture'};
+const kGalleryOpens = {'sheet', 'picture', 'toggle'};
 
 /// `gallery`: `{collection, search?: [path], tileName?, tileSubtitle?, searchKeyboard?,
 /// filters?: [...], sections?: {...}, groups?: {...}, noun?, searchHint?}`.
@@ -140,13 +146,18 @@ class GallerySpec extends BlockSpec {
     this.filter,
     this.emptyText,
     this.opens = 'sheet',
+    this.toggleZone,
     this.noun = 'cards',
     String? searchHint,
   }) : searchHint = searchHint ?? 'Search $noun';
 
   /// `sheet` (default) or `picture` (3.4.0): a tile opens the item sheet, or the full-screen
-  /// picture viewer on that item with the grid's other items a swipe away.
+  /// picture viewer on that item with the grid's other items a swipe away. `toggle` (3.7.0):
+  /// a tap puts the item in [toggleZone] or takes it out; a long-press opens the sheet.
   final String opens;
+
+  /// 3.7.0, with `opens: toggle`: the zone a tap puts the item in or takes it out of.
+  final String? toggleZone;
 
   final String collection;
 
@@ -181,11 +192,16 @@ class GallerySpec extends BlockSpec {
     if (!kSearchKeyboards.contains(keyboard)) f.fail('searchKeyboard', 'Should be "text" or "number"');
     final filter = f.optObject('filter');
     final opens = f.optText('opens') ?? 'sheet';
-    if (!kGalleryOpens.contains(opens)) f.fail('opens', 'Should be "sheet" or "picture"');
+    if (!kGalleryOpens.contains(opens)) f.fail('opens', 'Should be "sheet", "picture" or "toggle"');
+    final toggleZone = f.optText('toggleZone');
+    if (opens == 'toggle' && toggleZone == null) {
+      f.fail('toggleZone', 'Needed with "opens": "toggle": the zone a tap puts the item in');
+    }
     return GallerySpec(
       filter: filter == null ? null : ItemFilter.fromJson(filter.json, filter.where),
       emptyText: f.optText('emptyText'),
       opens: opens,
+      toggleZone: toggleZone,
       collection: f.text('collection'),
       search: f.optTextList('search') ?? const ['name'],
       tileName: f.optBool('tileName') ?? true,
@@ -534,6 +550,15 @@ class TextSpec extends BlockSpec {
   final String? title;
   final List<String> paragraphs;
   final List<String> bullets;
+
+  /// 3.7.0: a paragraph written `![caption](images/x.webp)` is a picture (a diagram between
+  /// the paragraphs), with an optional caption; null for an ordinary paragraph.
+  static ({String caption, String ref})? pictureOf(String paragraph) {
+    final m = _picture.firstMatch(paragraph.trim());
+    return m == null ? null : (caption: m.group(1)!.trim(), ref: m.group(2)!.trim());
+  }
+
+  static final _picture = RegExp(r'^!\[([^\]]*)\]\(([^)\s]+)\)$');
 
   static TextSpec fromJson(Map<String, dynamic> j, String where) {
     final f = Fields(j, where);

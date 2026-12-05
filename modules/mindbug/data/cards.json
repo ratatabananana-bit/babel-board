@@ -1,0 +1,6903 @@
+{
+ "items": [
+  {
+   "id": "chameleon-sniper",
+   "name": "Chameleon Sniper",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "attack",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/chameleon-sniper.webp"
+  },
+  {
+   "id": "snail-thrower",
+   "name": "Snail Thrower",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures with power 4 or less have **HUNTER** and **POISONOUS**."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/snail-thrower.webp"
+  },
+  {
+   "id": "deathweaver",
+   "name": "Deathweaver",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "Each opponent cannot activate play effects."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/deathweaver.webp"
+  },
+  {
+   "id": "ferret-bomber",
+   "name": "Ferret Bomber",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "An opponent discards 2 cards."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/ferret-bomber.webp"
+  },
+  {
+   "id": "goblin-werewolf",
+   "name": "Goblin Werewolf",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "Has **+6** power while it is your turn."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/goblin-werewolf.webp"
+  },
+  {
+   "id": "plated-scorpion",
+   "name": "Plated Scorpion",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough",
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**, **POISONOUS**"
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~",
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/plated-scorpion.webp"
+  },
+  {
+   "id": "compost-dragon",
+   "name": "Compost Dragon",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card from your discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/compost-dragon.webp"
+  },
+  {
+   "id": "spider-owl",
+   "name": "Spider Owl",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky",
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**, **POISONOUS**"
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~",
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/spider-owl.webp"
+  },
+  {
+   "id": "tiger-squirrel",
+   "name": "Tiger Squirrel",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Defeat an enemy creature with power 7 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/tiger-squirrel.webp"
+  },
+  {
+   "id": "axolotl-healer",
+   "name": "Axolotl Healer",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Gain 2 life."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/axolotl-healer.webp"
+  },
+  {
+   "id": "brain-fly",
+   "name": "Brain Fly",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Take control of a creature with power 6 or more."
+    }
+   ],
+   "image": "images/cards/brain-fly.webp"
+  },
+  {
+   "id": "shark-dog",
+   "name": "Shark Dog",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "attack",
+     "text": "Defeat an enemy creature with power 6 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/shark-dog.webp"
+  },
+  {
+   "id": "shield-bugs",
+   "name": "Shield Bugs",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **+1** power."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/shield-bugs.webp"
+  },
+  {
+   "id": "turbo-bug",
+   "name": "Turbo Bug",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "The opponent loses all life except one."
+    }
+   ],
+   "image": "images/cards/turbo-bug.webp"
+  },
+  {
+   "id": "explosive-toad",
+   "name": "Explosive Toad",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat a creature."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/explosive-toad.webp"
+  },
+  {
+   "id": "harpy-mother",
+   "name": "Harpy Mother",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Take control of up to 2 creatures with power 5 or less."
+    }
+   ],
+   "image": "images/cards/harpy-mother.webp"
+  },
+  {
+   "id": "killer-bee",
+   "name": "Killer Bee",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/killer-bee.webp"
+  },
+  {
+   "id": "lone-yeti",
+   "name": "Lone Yeti",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "While this is your only allied creature, it has **+5** power and **FRENZY**."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/lone-yeti.webp"
+  },
+  {
+   "id": "sharky-crab-dog-mummypus",
+   "name": "Sharky Crab-Dog-Mummypus",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Has **HUNTER** while an enemy creature does. Repeat for **SNEAKY**, **FRENZY**, and **POISONOUS**."
+    }
+   ],
+   "faq": [
+    "It has Hunter, Sneaky, Frenzy and Poisonous as long as any enemy creature has that keyword."
+   ],
+   "image": "images/cards/sharky-crab-dog-mummypus.webp"
+  },
+  {
+   "id": "urchin-hurler",
+   "name": "Urchin Hurler",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **+2** power while it is your turn."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/urchin-hurler.webp"
+  },
+  {
+   "id": "strange-barrel",
+   "name": "Strange Barrel",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Steal 2 random cards from an opponent's hand."
+    }
+   ],
+   "image": "images/cards/strange-barrel.webp"
+  },
+  {
+   "id": "elephantopus",
+   "name": "Elephantopus",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Each opponent cannot block with creatures with power 4 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "faq": [
+    "Its block limit only stops the opponent from choosing small blockers. A Hunter attacking it can still hunt any creature; if the attacker does not hunt and has only creatures of power 4 or less to block with, nothing can block."
+   ],
+   "image": "images/cards/elephantopus.webp"
+  },
+  {
+   "id": "giraffodile",
+   "name": "Giraffodile",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Draw your entire discard pile."
+    }
+   ],
+   "image": "images/cards/giraffodile.webp"
+  },
+  {
+   "id": "grave-robber",
+   "name": "Grave Robber",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card from an opponent's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/grave-robber.webp"
+  },
+  {
+   "id": "kangasaurus-rex",
+   "name": "Kangasaurus Rex",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Defeat all enemy creatures with power 4 or less."
+    }
+   ],
+   "image": "images/cards/kangasaurus-rex.webp"
+  },
+  {
+   "id": "mysterious-mermaid",
+   "name": "Mysterious Mermaid",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Set your life equal to the opponent's."
+    }
+   ],
+   "image": "images/cards/mysterious-mermaid.webp"
+  },
+  {
+   "id": "bee-bear",
+   "name": "Bee Bear",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Cannot be blocked by creatures with power 6 or less."
+    }
+   ],
+   "image": "images/cards/bee-bear.webp"
+  },
+  {
+   "id": "rhino-turtle",
+   "name": "Rhino Turtle",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/rhino-turtle.webp"
+  },
+  {
+   "id": "tusked-extorter",
+   "name": "Tusked Extorter",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "The opponent discards a card."
+    }
+   ],
+   "image": "images/cards/tusked-extorter.webp"
+  },
+  {
+   "id": "luchataur",
+   "name": "Luchataur",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/luchataur.webp"
+  },
+  {
+   "id": "snail-hydra",
+   "name": "Snail Hydra",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "If you control fewer creatures than an opponent, defeat a creature."
+    }
+   ],
+   "image": "images/cards/snail-hydra.webp"
+  },
+  {
+   "id": "gorillion",
+   "name": "Gorillion",
+   "set": "first-contact",
+   "setName": "First Contact",
+   "kind": "creature",
+   "copies": 1,
+   "power": 10,
+   "powerLabel": "Power",
+   "image": "images/cards/gorillion.webp"
+  },
+  {
+   "id": "froblin-instigator",
+   "name": "Froblin Instigator",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "Has **+2** power for each other allied creature."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/froblin-instigator.webp"
+  },
+  {
+   "id": "hungry-hungry-hamster",
+   "name": "Hungry Hungry Hamster",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "An opponent gives you a card from their hand. Play it or put it into your hand."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/hungry-hungry-hamster.webp"
+  },
+  {
+   "id": "bugserker",
+   "name": "Bugserker",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Has **+8** power while you have 1 life left."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/bugserker.webp"
+  },
+  {
+   "id": "creep-from-the-deep",
+   "name": "Creep from the Deep",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous",
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**, **HUNTER**"
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~",
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/creep-from-the-deep.webp"
+  },
+  {
+   "id": "ferret-pacifier",
+   "name": "Ferret Pacifier",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "The enemy creature(s) with the highest power cannot block."
+    }
+   ],
+   "image": "images/cards/ferret-pacifier.webp"
+  },
+  {
+   "id": "the-lurker",
+   "name": "The Lurker",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "If you control more creatures than an opponent, this has **SNEAKY** this turn."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/the-lurker.webp"
+  },
+  {
+   "id": "goreagle-alpha",
+   "name": "Goreagle Alpha",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "hunter",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **HUNTER**, **TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Lose 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/goreagle-alpha.webp"
+  },
+  {
+   "id": "majestic-manticore",
+   "name": "Majestic Manticore",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "attack",
+     "text": "Defeat the creature(s) with the lowest power."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/majestic-manticore.webp"
+  },
+  {
+   "id": "count-draculeech",
+   "name": "Count Draculeech",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Lose 1 life. Defeat a creature."
+    }
+   ],
+   "image": "images/cards/count-draculeech.webp"
+  },
+  {
+   "id": "hyenix",
+   "name": "Hyenix",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "discard",
+     "text": "When you lose life while this is in your discard pile, you may play this."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/hyenix.webp"
+  },
+  {
+   "id": "hamster-lion",
+   "name": "Hamster Lion",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "The enemy creature(s) with the lowest power cannot attack."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/hamster-lion.webp"
+  },
+  {
+   "id": "turf-the-surfer",
+   "name": "Turf the Surfer",
+   "set": "new-servants",
+   "setName": "New Servants",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Choose a creature. It cannot block this turn."
+    }
+   ],
+   "image": "images/cards/turf-the-surfer.webp"
+  },
+  {
+   "id": "hypnotic-mouse",
+   "name": "Hypnotic Mouse",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "While 2 or more creatures have equal power, they cannot attack."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/hypnotic-mouse.webp"
+  },
+  {
+   "id": "radioactive-pest",
+   "name": "Radioactive Pest",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "attack",
+     "text": "Defeat an enemy creature with power 7 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/radioactive-pest.webp"
+  },
+  {
+   "id": "catalisk",
+   "name": "Catalisk",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "attack",
+     "text": "The opponent discards their draw pile."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/catalisk.webp"
+  },
+  {
+   "id": "koibra",
+   "name": "Koibra",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "playattack",
+     "text": "Reveal a random card from the opponent's hand. Put it into any player's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/koibra.webp"
+  },
+  {
+   "id": "madam-mystique",
+   "name": "Madam Mystique",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Choose a keyword. Defeat all enemy creatures with the chosen keyword."
+    }
+   ],
+   "image": "images/cards/madam-mystique.webp"
+  },
+  {
+   "id": "squirtoise-scout",
+   "name": "Squirtoise Scout",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "While 2 or more allied creatures have equal power, the opponent cannot block."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/squirtoise-scout.webp"
+  },
+  {
+   "id": "trash-diver",
+   "name": "Trash Diver",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "attack",
+     "text": "Draw any 2 cards from the opponent's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/trash-diver.webp"
+  },
+  {
+   "id": "trash-flier",
+   "name": "Trash Flier",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Play a card from the opponent's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/trash-flier.webp"
+  },
+  {
+   "id": "blessed-tiger-squirrel",
+   "name": "Blessed Tiger Squirrel",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "discard",
+     "text": "Enemy creatures with power 7 or more cannot attack and/or block."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/blessed-tiger-squirrel.webp"
+  },
+  {
+   "id": "peacasus",
+   "name": "Peacasus",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "When this card is put into your discard pile from anywhere, gain 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/peacasus.webp"
+  },
+  {
+   "id": "spirit-maki",
+   "name": "Spirit Maki",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Take control of a creature with power 9 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/spirit-maki.webp"
+  },
+  {
+   "id": "tiger-wasp",
+   "name": "Tiger Wasp",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Discard a random card."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/tiger-wasp.webp"
+  },
+  {
+   "id": "ghostly-underdog",
+   "name": "Ghostly Underdog",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Defeat all enemy creatures with power lower than this."
+    }
+   ],
+   "image": "images/cards/ghostly-underdog.webp"
+  },
+  {
+   "id": "blessed-killer-bee",
+   "name": "Blessed Killer Bee",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "discard",
+     "text": "When the opponent loses life, they lose 2 additional life."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/blessed-killer-bee.webp"
+  },
+  {
+   "id": "duckdra",
+   "name": "Duckdra",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "attack",
+     "text": "You may defeat a creature with **POISONOUS**."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/duckdra.webp"
+  },
+  {
+   "id": "hiss-holiness",
+   "name": "Hiss Holiness",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Boost 4 cards to 1 or more creatures."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/hiss-holiness.webp"
+  },
+  {
+   "id": "porcupine-teacher",
+   "name": "Porcupine Teacher",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **POISONOUS**."
+    }
+   ],
+   "image": "images/cards/porcupine-teacher.webp"
+  },
+  {
+   "id": "sea-rex",
+   "name": "Sea-Rex",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "attack",
+     "text": "Boost 1 card to this."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/sea-rex.webp"
+  },
+  {
+   "id": "soul-manipulator",
+   "name": "Soul Manipulator",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "playattack",
+     "text": "Boost 1 card to a creature or return a boost card to your hand."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/soul-manipulator.webp"
+  },
+  {
+   "id": "spirit-cheetah",
+   "name": "Spirit Cheetah",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "defeated",
+     "text": "Take control of a creature with power 2 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/spirit-cheetah.webp"
+  },
+  {
+   "id": "agile-rooster",
+   "name": "Agile Rooster",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "Can only be blocked by creatures with power within 1 of this creature's power."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/agile-rooster.webp"
+  },
+  {
+   "id": "berserker-rabbit",
+   "name": "Berserker Rabbit",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "While your discard pile is empty, this has **+4** power."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/berserker-rabbit.webp"
+  },
+  {
+   "id": "blessed-shield-bugs",
+   "name": "Blessed Shield Bugs",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "discard",
+     "text": "Allied creatures have **+1** power."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/blessed-shield-bugs.webp"
+  },
+  {
+   "id": "pyro-salamancer",
+   "name": "Pyro Salamancer",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Boost 1 card to a creature. Defeat exactly 2 creatures with equal power."
+    }
+   ],
+   "image": "images/cards/pyro-salamancer.webp"
+  },
+  {
+   "id": "ant-zombie-horde",
+   "name": "Ant Zombie Horde",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "Boost 2 cards to this."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/ant-zombie-horde.webp"
+  },
+  {
+   "id": "goat-dragon",
+   "name": "Goat Dragon",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "playattack",
+     "text": "Boost 1 card to a creature or defeat a boosted creature."
+    }
+   ],
+   "image": "images/cards/goat-dragon.webp"
+  },
+  {
+   "id": "fire-antler",
+   "name": "Fire Antler",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "The opponent loses 1 life. Boost 1 card to a creature."
+    }
+   ],
+   "image": "images/cards/fire-antler.webp"
+  },
+  {
+   "id": "rockyphant",
+   "name": "Rockyphant",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "When this card is put into your discard pile from anywhere, the opponent discards a card."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/rockyphant.webp"
+  },
+  {
+   "id": "tornado-dragon",
+   "name": "Tornado Dragon",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Discard up to 2 cards. For each card discarded this way, defeat a creature."
+    }
+   ],
+   "image": "images/cards/tornado-dragon.webp"
+  },
+  {
+   "id": "water-antler",
+   "name": "Water Antler",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Gain 1 life. Boost 1 card to a creature."
+    }
+   ],
+   "image": "images/cards/water-antler.webp"
+  },
+  {
+   "id": "cave-lizard",
+   "name": "Cave Lizard",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 10,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough",
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**, **SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "Cannot attack."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~",
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/cave-lizard.webp"
+  },
+  {
+   "id": "cursed-gorillion",
+   "name": "Cursed Gorillion",
+   "set": "beyond-eternity",
+   "setName": "Beyond Eternity",
+   "kind": "creature",
+   "copies": 1,
+   "power": 10,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "discard",
+     "text": "Allied creatures have **-2** power."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/cursed-gorillion.webp"
+  },
+  {
+   "id": "blastfish",
+   "name": "Blastfish",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "attack",
+     "text": "This cannot be defeated this turn."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/blastfish.webp"
+  },
+  {
+   "id": "curious-tadpole",
+   "name": "Curious Tadpole",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "stage": 1,
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "action",
+     "text": "Gain 1 life. Evolve to Frog Prophet."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "stages": [
+    "curious-tadpole",
+    "frog-prophet",
+    "world-eater"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/curious-tadpole.webp"
+  },
+  {
+   "id": "earwig-assassin",
+   "name": "Earwig Assassin",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "You may discard a card. If you do, defeat a creature."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/earwig-assassin.webp"
+  },
+  {
+   "id": "robopup",
+   "name": "Robopup",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**, **TOUGH**"
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/robopup.webp"
+  },
+  {
+   "id": "wildsprout",
+   "name": "Wildsprout",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "stage": 1,
+   "effects": [
+    {
+     "type": "action",
+     "text": "Play a card from your discard pile. Evolve to Bigroot."
+    }
+   ],
+   "stages": [
+    "wildsprout",
+    "bigroot",
+    "oakenmaster"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/wildsprout.webp"
+  },
+  {
+   "id": "puffermech",
+   "name": "Puffermech",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat all enemy creatures with power 8 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/puffermech.webp"
+  },
+  {
+   "id": "dragon-inn",
+   "name": "Dragon Inn",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "action",
+     "text": "If you control fewer creatures than the opponent, they lose 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/dragon-inn.webp"
+  },
+  {
+   "id": "frog-prophet",
+   "name": "Frog Prophet",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Curious Tadpole",
+   "keywords": [
+    "poisonous",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**, **TOUGH**"
+    },
+    {
+     "type": "action",
+     "text": "Gain 1 life. Evolve to World Eater."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "stages": [
+    "curious-tadpole",
+    "frog-prophet",
+    "world-eater"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/frog-prophet.webp",
+   "back": "images/cards/world-eater.webp"
+  },
+  {
+   "id": "radioactive-rabbit",
+   "name": "Radioactive Rabbit",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "play",
+     "text": "The opponent takes control of this."
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat all other allied creatures."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/radioactive-rabbit.webp"
+  },
+  {
+   "id": "spiky-shinobi",
+   "name": "Spiky Shinobi",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "While you have no Mindbugs, this has **+5** power."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/spiky-shinobi.webp"
+  },
+  {
+   "id": "waddling-recruit",
+   "name": "Waddling Recruit",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "stage": 1,
+   "effects": [
+    {
+     "type": "action",
+     "text": "The opponent discards a card. Evolve to Veteran Penguin."
+    }
+   ],
+   "stages": [
+    "waddling-recruit",
+    "veteran-penguin",
+    "frosty-fortress"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/waddling-recruit.webp"
+  },
+  {
+   "id": "bigroot",
+   "name": "Bigroot",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Wildsprout",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Play a card from your discard pile. Evolve to Oakenmaster."
+    }
+   ],
+   "stages": [
+    "wildsprout",
+    "bigroot",
+    "oakenmaster"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/bigroot.webp",
+   "back": "images/cards/oakenmaster.webp"
+  },
+  {
+   "id": "cloud-lady",
+   "name": "Cloud Lady",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "stage": 1,
+   "effects": [
+    {
+     "type": "action",
+     "text": "Defeat an enemy creature with power 4 or less. Evolve to Typhoon Princess."
+    }
+   ],
+   "stages": [
+    "cloud-lady",
+    "typhoon-princess",
+    "thunder-queen"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/cloud-lady.webp"
+  },
+  {
+   "id": "kitsunsei",
+   "name": "Kitsunsei",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **SNEAKY**."
+    }
+   ],
+   "image": "images/cards/kitsunsei.webp"
+  },
+  {
+   "id": "turtle-toaster",
+   "name": "Turtle Toaster",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Defeat up to 2 enemy creatures with power 4-6."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/turtle-toaster.webp"
+  },
+  {
+   "id": "utility-bug",
+   "name": "Utility Bug",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**, **TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "You may copy the **Play** effect of another creature."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/utility-bug.webp"
+  },
+  {
+   "id": "cheeky-chimpborg",
+   "name": "Cheeky Chimpborg",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "The opponent discards a card for each creature they control."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/cheeky-chimpborg.webp"
+  },
+  {
+   "id": "cheery-chimpborg",
+   "name": "Cheery Chimpborg",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "While there are 3 or more enemy creatures, this has **+5** power."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/cheery-chimpborg.webp"
+  },
+  {
+   "id": "chuckling-chimpborg",
+   "name": "Chuckling Chimpborg",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "The opponent loses 1 life for each Mindbug they have."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/chuckling-chimpborg.webp"
+  },
+  {
+   "id": "mole-machine",
+   "name": "Mole Machine",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "The opponent cannot block with creatures with power 7 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/mole-machine.webp"
+  },
+  {
+   "id": "octocopter",
+   "name": "Octocopter",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Defeat this. Take control of an enemy creature."
+    }
+   ],
+   "image": "images/cards/octocopter.webp"
+  },
+  {
+   "id": "sawn",
+   "name": "Sawn",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "When this fights, the creature with the highest power is defeated instead of the lowest."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/sawn.webp"
+  },
+  {
+   "id": "veteran-penguin",
+   "name": "Veteran Penguin",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Waddling Recruit",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "action",
+     "text": "The opponent discards a card. Evolve to Frosty Fortress."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "stages": [
+    "waddling-recruit",
+    "veteran-penguin",
+    "frosty-fortress"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/veteran-penguin.webp",
+   "back": "images/cards/frosty-fortress.webp"
+  },
+  {
+   "id": "cake-trickster",
+   "name": "Cake Trickster",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "action",
+     "text": "Choose an enemy creature. The opponent attacks with it if able."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/cake-trickster.webp"
+  },
+  {
+   "id": "coach-panda",
+   "name": "Coach Panda",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "While there is exactly 1 other allied creature, that creature has **+3** power and **FRENZY**."
+    }
+   ],
+   "image": "images/cards/coach-panda.webp"
+  },
+  {
+   "id": "dr-orange-u-tan",
+   "name": "Dr. Orange U. Tan",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "You may lose 1 life. If you do, return all enemy creatures to the opponent's hand."
+    }
+   ],
+   "image": "images/cards/dr-orange-u-tan.webp"
+  },
+  {
+   "id": "infernostrich",
+   "name": "Infernostrich",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Defeat an enemy creature with power 7 or more."
+    }
+   ],
+   "image": "images/cards/infernostrich.webp"
+  },
+  {
+   "id": "the-experiment",
+   "name": "The Experiment",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "The opponent takes control of this. Take control of an enemy creature."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/the-experiment.webp"
+  },
+  {
+   "id": "typhoon-princess",
+   "name": "Typhoon Princess",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Cloud Lady",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Defeat an enemy creature with power 6 or less. Evolve to Thunder Queen."
+    }
+   ],
+   "stages": [
+    "cloud-lady",
+    "typhoon-princess",
+    "thunder-queen"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/typhoon-princess.webp",
+   "back": "images/cards/thunder-queen.webp"
+  },
+  {
+   "id": "captain-hippo",
+   "name": "Captain Hippo",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "During the opponent's turn, they must always attack this with a creature with **HUNTER** if able."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/captain-hippo.webp"
+  },
+  {
+   "id": "oakenmaster",
+   "name": "Oakenmaster",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "Bigroot",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **+5** power."
+    }
+   ],
+   "stages": [
+    "wildsprout",
+    "bigroot",
+    "oakenmaster"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/oakenmaster.webp",
+   "back": "images/cards/bigroot.webp"
+  },
+  {
+   "id": "steelhorn",
+   "name": "Steelhorn",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "The opponent discards 3 cards."
+    }
+   ],
+   "image": "images/cards/steelhorn.webp"
+  },
+  {
+   "id": "westside-monster",
+   "name": "Westside Monster",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "Enemy creatures with **SNEAKY** cannot attack and/or block."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/westside-monster.webp"
+  },
+  {
+   "id": "world-eater",
+   "name": "World Eater",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "Frog Prophet",
+   "keywords": [
+    "poisonous",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**, **TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "stages": [
+    "curious-tadpole",
+    "frog-prophet",
+    "world-eater"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/world-eater.webp",
+   "back": "images/cards/frog-prophet.webp"
+  },
+  {
+   "id": "bullet-train",
+   "name": "Bullet Train",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Defeat an enemy creature with power 3 or less."
+    }
+   ],
+   "image": "images/cards/bullet-train.webp"
+  },
+  {
+   "id": "sweet-fighter",
+   "name": "Sweet Fighter",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Gain 2 life."
+    }
+   ],
+   "image": "images/cards/sweet-fighter.webp"
+  },
+  {
+   "id": "thunder-queen",
+   "name": "Thunder Queen",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "Typhoon Princess",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Defeat an enemy creature."
+    }
+   ],
+   "stages": [
+    "cloud-lady",
+    "typhoon-princess",
+    "thunder-queen"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/thunder-queen.webp",
+   "back": "images/cards/typhoon-princess.webp"
+  },
+  {
+   "id": "frosty-fortress",
+   "name": "Frosty Fortress",
+   "set": "beyond-evolution",
+   "setName": "Beyond Evolution",
+   "kind": "creature",
+   "copies": 1,
+   "power": 10,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "Veteran Penguin",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "An opponent discards their hand and draw pile."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "stages": [
+    "waddling-recruit",
+    "veteran-penguin",
+    "frosty-fortress"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/frosty-fortress.webp",
+   "back": "images/cards/veteran-penguin.webp"
+  },
+  {
+   "id": "calm-cole",
+   "name": "Calm Cole",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures cannot be defeated."
+    },
+    {
+     "type": "harvest",
+     "text": "Defeat this."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/calm-cole.webp"
+  },
+  {
+   "id": "cherry-bug",
+   "name": "Cherry Bug",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "If this was defeated in combat, take control of the creature that defeated this."
+    }
+   ],
+   "image": "images/cards/cherry-bug.webp"
+  },
+  {
+   "id": "duradillo",
+   "name": "Duradillo",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast",
+    "hunter",
+    "poisonous",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**, **HUNTER**, **POISONOUS**, **TOUGH**"
+    },
+    {
+     "type": "defeated",
+     "text": "Lose 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~",
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~",
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/duradillo.webp"
+  },
+  {
+   "id": "fennel-trickster",
+   "name": "Fennel Trickster",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "While you have 2 or fewer cards in hand, this has **+6** power."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/fennel-trickster.webp"
+  },
+  {
+   "id": "pesky-peas",
+   "name": "Pesky Peas",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "While it is not your turn, this has **+3** power."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/pesky-peas.webp"
+  },
+  {
+   "id": "rad-radish",
+   "name": "Rad Radish",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Defeat an enemy creature with **HUNTER**."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/rad-radish.webp"
+  },
+  {
+   "id": "avocado-gunner",
+   "name": "Avocado Gunner",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "Defeat an enemy creature with power 5 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/avocado-gunner.webp"
+  },
+  {
+   "id": "orange-owlmancer",
+   "name": "Orange Owlmancer",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "While there are exactly 2 other allied creatures, those creatures have **SNEAKY** and **POISONOUS**."
+    }
+   ],
+   "image": "images/cards/orange-owlmancer.webp"
+  },
+  {
+   "id": "spinachia",
+   "name": "Spinachia",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "You may return another allied creature to your hand. If you do, you may play it."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/spinachia.webp"
+  },
+  {
+   "id": "sporeweaver",
+   "name": "Sporeweaver",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "harvest",
+     "text": "Draw any 2 cards from any player's discard pile(s)."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/sporeweaver.webp"
+  },
+  {
+   "id": "artimist",
+   "name": "Artimist",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "harvest",
+     "text": "You win the game."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "octonite": 5,
+   "image": "images/cards/artimist.webp"
+  },
+  {
+   "id": "bananapus",
+   "name": "Bananapus",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "harvest",
+     "text": "Defeat an enemy creature."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/bananapus.webp"
+  },
+  {
+   "id": "fearberry",
+   "name": "Fearberry",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "harvest",
+     "text": "Enemy creatures cannot block this turn. Put 2 :octonite: on this."
+    }
+   ],
+   "octonite": 2,
+   "image": "images/cards/fearberry.webp"
+  },
+  {
+   "id": "mangonade",
+   "name": "Mangonade",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "harvest",
+     "text": "Defeat all enemy creatures."
+    }
+   ],
+   "octonite": 3,
+   "image": "images/cards/mangonade.webp"
+  },
+  {
+   "id": "potadore-the-wise",
+   "name": "Potadore the Wise",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **+2** power."
+    }
+   ],
+   "image": "images/cards/potadore-the-wise.webp"
+  },
+  {
+   "id": "the-broccoli-bards",
+   "name": "The Broccoli Bards",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card with power 5 or less from your discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/the-broccoli-bards.webp"
+  },
+  {
+   "id": "alluring-oyster",
+   "name": "Alluring Oyster",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "harvest",
+     "text": "Take control of a creature with power 6 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/alluring-oyster.webp"
+  },
+  {
+   "id": "kiwing-juicer",
+   "name": "Kiwing Juicer",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card with power 7 or more from your discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/kiwing-juicer.webp"
+  },
+  {
+   "id": "raspberry-ranger",
+   "name": "Raspberry Ranger",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**, **TOUGH**"
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/raspberry-ranger.webp"
+  },
+  {
+   "id": "lord-watermelon",
+   "name": "Lord Watermelon",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card from your hand."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/lord-watermelon.webp"
+  },
+  {
+   "id": "pepperwing",
+   "name": "Pepperwing",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "The opponent may discard a card. If they do not, they must defeat a creature they control."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/pepperwing.webp"
+  },
+  {
+   "id": "prime-fungus",
+   "name": "Prime Fungus",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "While you control no creatures with power higher than this, this has **FRENZY**, **HUNTER**, and **POISONOUS**."
+    }
+   ],
+   "image": "images/cards/prime-fungus.webp"
+  },
+  {
+   "id": "coconut-crab",
+   "name": "Coconut Crab",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "attack",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/coconut-crab.webp"
+  },
+  {
+   "id": "dragon-fruit",
+   "name": "Dragon Fruit",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat the enemy creature(s) with the lowest power."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~"
+   ],
+   "image": "images/cards/dragon-fruit.webp"
+  },
+  {
+   "id": "okra-shaman",
+   "name": "Okra Shaman",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "You may lose 1 life. If you do, play a card from any player's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/okra-shaman.webp"
+  },
+  {
+   "id": "captain-cucodile",
+   "name": "Captain Cucodile",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "harvest",
+     "text": "Gain 2 life."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "octonite": 1,
+   "image": "images/cards/captain-cucodile.webp"
+  },
+  {
+   "id": "carrot-cleric",
+   "name": "Carrot Cleric",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**, **TOUGH**"
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/carrot-cleric.webp"
+  },
+  {
+   "id": "icecube-dragon",
+   "name": "Icecube Dragon",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **HUNTER**"
+    },
+    {
+     "type": "harvest",
+     "text": "Defeat this."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "octonite": 3,
+   "image": "images/cards/icecube-dragon.webp"
+  },
+  {
+   "id": "lychee-king",
+   "name": "Lychee King",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "harvest",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/lychee-king.webp"
+  },
+  {
+   "id": "pineapple-paladin",
+   "name": "Pineapple Paladin",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**"
+    },
+    {
+     "type": "attack",
+     "text": "Gain 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~"
+   ],
+   "image": "images/cards/pineapple-paladin.webp"
+  },
+  {
+   "id": "pomelozilla",
+   "name": "Pomelozilla",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Enemy creatures with **HUNTER** cannot attack."
+    }
+   ],
+   "image": "images/cards/pomelozilla.webp"
+  },
+  {
+   "id": "tomageddon",
+   "name": "Tomageddon",
+   "set": "battlefruit-kingdom",
+   "setName": "Battlefruit Kingdom",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Steal a random card from the opponent's hand."
+    }
+   ],
+   "image": "images/cards/tomageddon.webp"
+  },
+  {
+   "id": "boomberry",
+   "name": "Boomberry",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": ":octonite: Defeat all enemy creatures."
+    }
+   ],
+   "octonite": 1,
+   "image": "images/cards/boomberry.webp"
+  },
+  {
+   "id": "caulibot",
+   "name": "Caulibot",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "This has **+8** power this turn."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/caulibot.webp"
+  },
+  {
+   "id": "olive-orbiter",
+   "name": "Olive Orbiter",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "defeated",
+     "text": "If you control no creatures, defeat all enemy creatures."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/olive-orbiter.webp"
+  },
+  {
+   "id": "chaotic-cabbage",
+   "name": "Chaotic Cabbage",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Steal a random card from an opponent's hand."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/chaotic-cabbage.webp"
+  },
+  {
+   "id": "plumarine",
+   "name": "Plumarine",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **HUNTER**"
+    },
+    {
+     "type": "attack",
+     "text": ":octonite: This has **+8** power this turn."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "octonite": 1,
+   "image": "images/cards/plumarine.webp"
+  },
+  {
+   "id": "applebot",
+   "name": "Applebot",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Gain 2 life."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/applebot.webp"
+  },
+  {
+   "id": "astronuts",
+   "name": "Astronuts",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "defeated",
+     "text": "If you have no Mindbugs, refresh one of your Mindbugs."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/astronuts.webp"
+  },
+  {
+   "id": "cornanon",
+   "name": "Cornanon",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "You may reveal a card from your hand. Defeat all enemy creatures that share a keyword with it."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/cornanon.webp"
+  },
+  {
+   "id": "figuru",
+   "name": "Figuru",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "action",
+     "text": "Return this to your hand. Play a random card from an opponent's hand."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/figuru.webp"
+  },
+  {
+   "id": "star-portal",
+   "name": "Star Portal",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "attack",
+     "text": ":octonite: Draw a card from the unused pile."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/star-portal.webp"
+  },
+  {
+   "id": "borgions",
+   "name": "Borgions",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "action",
+     "text": ":octonite: Defeat an enemy creature. Take another turn after this one."
+    }
+   ],
+   "octonite": 1,
+   "image": "images/cards/borgions.webp"
+  },
+  {
+   "id": "broodmother",
+   "name": "Broodmother",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast",
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**, **POISONOUS**"
+    },
+    {
+     "type": "attack",
+     "text": "An opponent discards a card for each :octonite: on allied creatures."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~",
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "octonite": 1,
+   "image": "images/cards/broodmother.webp"
+  },
+  {
+   "id": "peach-police",
+   "name": "Peach Police",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Opponents cannot activate **Defeated** effects."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/peach-police.webp"
+  },
+  {
+   "id": "shoctopus",
+   "name": "Shoctopus",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "Keywords on enemy creatures with :octonite: have no effect."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/shoctopus.webp"
+  },
+  {
+   "id": "bean-bot",
+   "name": "Bean Bot",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "If you have less life than the opponent, steal 1 life from them."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/bean-bot.webp"
+  },
+  {
+   "id": "leeklings",
+   "name": "Leeklings",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "attack",
+     "text": "Defeat all enemy creatures with **SNEAKY** and/or **POISONOUS**."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/leeklings.webp"
+  },
+  {
+   "id": "pear-patrol",
+   "name": "Pear Patrol",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "You may reveal a card from your hand. If you do, copy its **Play** effect."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/pear-patrol.webp"
+  },
+  {
+   "id": "romindesco",
+   "name": "Romindesco",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "You may discard 2 cards. If you do, take control of a creature."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/romindesco.webp"
+  },
+  {
+   "id": "grape-sentinel",
+   "name": "Grape Sentinel",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/grape-sentinel.webp"
+  },
+  {
+   "id": "pomegrenade",
+   "name": "Pomegrenade",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast",
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**, **POISONOUS**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat an enemy creature with :octonite:."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~",
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/pomegrenade.webp"
+  },
+  {
+   "id": "starship-soupers",
+   "name": "Starship Soupers",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Put 1 :octonite: on a creature."
+    },
+    {
+     "type": "defeated",
+     "text": "The opponent loses 1 life for each :octonite: on this."
+    }
+   ],
+   "image": "images/cards/starship-soupers.webp"
+  },
+  {
+   "id": "topinambur-titan",
+   "name": "Topinambur Titan",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **+1** power for each :octonite: on this."
+    }
+   ],
+   "octonite": 1,
+   "image": "images/cards/topinambur-titan.webp"
+  },
+  {
+   "id": "aubergalactic-whale",
+   "name": "Aubergalactic Whale",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat all enemy creatures with power 7 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~"
+   ],
+   "image": "images/cards/aubergalactic-whale.webp"
+  },
+  {
+   "id": "cinnemonk",
+   "name": "Cinnemonk",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card with a **Defeated** effect from any player's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/cinnemonk.webp"
+  },
+  {
+   "id": "melon-master",
+   "name": "Melon Master",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "An opponent discards a card. If it has power 4 or more, they lose 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/melon-master.webp"
+  },
+  {
+   "id": "starfruit-ninja",
+   "name": "Starfruit Ninja",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": ":octonite: This has **SNEAKY** this turn."
+    }
+   ],
+   "octonite": 2,
+   "image": "images/cards/starfruit-ninja.webp"
+  },
+  {
+   "id": "kiwanoid",
+   "name": "Kiwanoid",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**"
+    },
+    {
+     "type": "attack",
+     "text": ":octonite: Return a card from your discard pile to your hand."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/kiwanoid.webp"
+  },
+  {
+   "id": "quadranut",
+   "name": "Quadranut",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "play",
+     "text": "Defeat an allied creature and an enemy creature."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/quadranut.webp"
+  },
+  {
+   "id": "radisher",
+   "name": "Radisher",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "While it is not your turn, this has **SNEAKY**."
+    }
+   ],
+   "image": "images/cards/radisher.webp"
+  },
+  {
+   "id": "vanilla-creature",
+   "name": "Vanilla Creature",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 2,
+   "power": 9,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/vanilla-creature.webp"
+  },
+  {
+   "id": "rhubarbarian",
+   "name": "Rhubarbarian",
+   "set": "battlefruit-galaxy",
+   "setName": "Battlefruit Galaxy",
+   "kind": "creature",
+   "copies": 1,
+   "power": 10,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**"
+    },
+    {
+     "type": "defeated",
+     "text": "Discard a card."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~"
+   ],
+   "image": "images/cards/rhubarbarian.webp"
+  },
+  {
+   "id": "cutecat",
+   "name": "Cutecat",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "stage": 1,
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Steal 2 random cards from an opponent's hand."
+    },
+    {
+     "type": "action",
+     "text": "Evolve to Zencats."
+    }
+   ],
+   "stages": [
+    "cutecat",
+    "zencats",
+    "evilcat"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/cutecat.webp"
+  },
+  {
+   "id": "suspicious-gift",
+   "name": "Suspicious Gift",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "An opponent takes control of this."
+    },
+    {
+     "type": "defeated",
+     "text": "Lose 2 life."
+    }
+   ],
+   "image": "images/cards/suspicious-gift.webp"
+  },
+  {
+   "id": "alpacoodle",
+   "name": "Alpacoodle",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "play",
+     "text": "Set aside all other creatures."
+    },
+    {
+     "type": "defeated",
+     "text": "Return them to play without activating their **Play** effects."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/alpacoodle.webp"
+  },
+  {
+   "id": "ghost-hand",
+   "name": "Ghost Hand",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Boost 1 card to a creature. Boosted creatures cannot block."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/ghost-hand.webp"
+  },
+  {
+   "id": "kitten-crewmate",
+   "name": "Kitten Crewmate",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "stage": 1,
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "constant",
+     "text": "If this would be defeated, evolve to \"One-Eye\" Felix instead."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "stages": [
+    "kitten-crewmate",
+    "one-eye-felix",
+    "silver-whiskers"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/kitten-crewmate.webp"
+  },
+  {
+   "id": "ratomancer",
+   "name": "Ratomancer",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Play any number of cards with power 4 or less from your discard pile without activating their **Play** effects."
+    }
+   ],
+   "image": "images/cards/ratomancer.webp"
+  },
+  {
+   "id": "tuckbox-mimic",
+   "name": "Tuckbox Mimic",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "stage": 1,
+   "effects": [
+    {
+     "type": "action",
+     "text": "Boost 1 card to this. Evolve to Deckbox Mimic."
+    }
+   ],
+   "stages": [
+    "tuckbox-mimic",
+    "deckbox-mimic",
+    "big-box-mimic"
+   ],
+   "stageMark": "I",
+   "image": "images/cards/tuckbox-mimic.webp"
+  },
+  {
+   "id": "zencats",
+   "name": "Zencats",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Cutecat",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Refresh one of your Mindbugs. An opponent loses a Mindbug."
+    },
+    {
+     "type": "action",
+     "text": "Evolve to Evilcat."
+    }
+   ],
+   "stages": [
+    "cutecat",
+    "zencats",
+    "evilcat"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/zencats.webp",
+   "back": "images/cards/evilcat.webp"
+  },
+  {
+   "id": "alien-brain",
+   "name": "Alien Brain",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "Opponents cannot put cards into their hand."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/alien-brain.webp"
+  },
+  {
+   "id": "chuck",
+   "name": "Chuck",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Roll a 6-sided die. On 4 to 6, defeat an enemy creature and then repeat this effect."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/chuck.webp"
+  },
+  {
+   "id": "evilcat",
+   "name": "Evilcat",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "Zencats",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "You win the game."
+    }
+   ],
+   "stages": [
+    "cutecat",
+    "zencats",
+    "evilcat"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/evilcat.webp",
+   "back": "images/cards/zencats.webp"
+  },
+  {
+   "id": "five-spice-monster",
+   "name": "Five-Spice Monster",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "action",
+     "text": "Put 1 :octonite: on an allied creature. If it has 5 :octonite: or more, you win the game."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/five-spice-monster.webp"
+  },
+  {
+   "id": "future-eric",
+   "name": "Future Eric",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Put the top 2 cards of the unused pile on the bottom of your draw pile without looking at them."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/future-eric.webp"
+  },
+  {
+   "id": "beetroot-predator",
+   "name": "Beetroot Predator",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Allied creatures have \"**Attack** :octonite:: Defeat an enemy creature.\""
+    }
+   ],
+   "octonite": 2,
+   "image": "images/cards/beetroot-predator.webp"
+  },
+  {
+   "id": "deckbox-mimic",
+   "name": "Deckbox Mimic",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Tuckbox Mimic",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Boost 1 card to this. You may evolve to Big Box Mimic."
+    }
+   ],
+   "stages": [
+    "tuckbox-mimic",
+    "deckbox-mimic",
+    "big-box-mimic"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/deckbox-mimic.webp",
+   "back": "images/cards/big-box-mimic.webp"
+  },
+  {
+   "id": "jazz-dog",
+   "name": "Jazz Dog",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "At the end of your turn, if an enemy creature blocked this turn and is still in play, take control of it."
+    }
+   ],
+   "image": "images/cards/jazz-dog.webp"
+  },
+  {
+   "id": "jean-claw-pandamme",
+   "name": "Jean-Claw Pandamme",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Enemy creatures have \"**Attack:** Discard a card.\""
+    }
+   ],
+   "image": "images/cards/jean-claw-pandamme.webp"
+  },
+  {
+   "id": "knightmare",
+   "name": "Knightmare",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "You cannot lose life."
+    },
+    {
+     "type": "defeated",
+     "text": "You lose the game."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/knightmare.webp"
+  },
+  {
+   "id": "slugapult",
+   "name": "Slugapult",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough",
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**, **FRENZY**"
+    },
+    {
+     "type": "attack",
+     "text": "You may defeat another allied creature. If you do, defeat an enemy creature."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~",
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/slugapult.webp"
+  },
+  {
+   "id": "solar-bear",
+   "name": "Solar Bear",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "Boost 1 card to a creature or take control of a boosted creature."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/solar-bear.webp"
+  },
+  {
+   "id": "watts-dog",
+   "name": "Watts Dog",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "Can only be blocked by creatures with no keywords."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/watts-dog.webp"
+  },
+  {
+   "id": "big-box-mimic",
+   "name": "Big Box Mimic",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "Deckbox Mimic",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Play any number of boost cards from this without activating their **Play** effects."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "stages": [
+    "tuckbox-mimic",
+    "deckbox-mimic",
+    "big-box-mimic"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/big-box-mimic.webp",
+   "back": "images/cards/deckbox-mimic.webp"
+  },
+  {
+   "id": "blessed-axolotl-healer",
+   "name": "Blessed Axolotl Healer",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "discard",
+     "text": "Allied creatures have \"**Attack:** Gain 1 life.\""
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/blessed-axolotl-healer.webp"
+  },
+  {
+   "id": "boar-zooka",
+   "name": "Boar-Zooka",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Cannot block."
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat all enemy creatures."
+    }
+   ],
+   "image": "images/cards/boar-zooka.webp"
+  },
+  {
+   "id": "saltemental",
+   "name": "Saltemental",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "An opponent takes control of this."
+    },
+    {
+     "type": "harvest",
+     "text": "Defeat all other allied creatures."
+    }
+   ],
+   "octonite": 2,
+   "image": "images/cards/saltemental.webp"
+  },
+  {
+   "id": "silver-whiskers",
+   "name": "Silver Whiskers",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "stage": 3,
+   "evolvesFrom": "\"One-Eye\" Felix",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "Take control of a creature with power 5 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "stages": [
+    "kitten-crewmate",
+    "one-eye-felix",
+    "silver-whiskers"
+   ],
+   "stageMark": "III",
+   "image": "images/cards/silver-whiskers.webp",
+   "back": "images/cards/one-eye-felix.webp"
+  },
+  {
+   "id": "sluggernaut",
+   "name": "Sluggernaut",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Printed sideways on its edges: power 5 with **HUNTER**, power 8 with **FRENZY**. When Tough exhausts it, turn it to one of those sides."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "faq": [
+    "The first time Tough saves it, turn it to its other side and choose Frenzy or Hunter for it; the choice stays for the rest of the game."
+   ],
+   "notes": [
+    "The two side profiles are printed along the card's edges; the wording here is ours, from the mindbug.me FAQ."
+   ],
+   "image": "images/cards/sluggernaut.webp"
+  },
+  {
+   "id": "one-eye-felix",
+   "name": "\"One-Eye\" Felix",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "stage": 2,
+   "evolvesFrom": "Kitten Crewmate",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "At the end of turn, if this defeated an enemy creature this turn, evolve to Silver Whiskers."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "stages": [
+    "kitten-crewmate",
+    "one-eye-felix",
+    "silver-whiskers"
+   ],
+   "stageMark": "II",
+   "image": "images/cards/one-eye-felix.webp",
+   "back": "images/cards/silver-whiskers.webp"
+  },
+  {
+   "id": "mangolorean",
+   "name": "Mangolorean",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Use one of your Mindbugs to put an enemy creature into your hand. You may play it."
+    }
+   ],
+   "image": "images/cards/mangolorean.webp"
+  },
+  {
+   "id": "mindbug-bug",
+   "name": "Mindbug Bug",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "When the opponent uses a Mindbug, they first lose 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/mindbug-bug.webp"
+  },
+  {
+   "id": "ram-hopper",
+   "name": "Ram Hopper",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **FRENZY**."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/ram-hopper.webp"
+  },
+  {
+   "id": "venomash",
+   "name": "Venomash",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Allied creatures with :octonite: have **POISONOUS**."
+    }
+   ],
+   "octonite": 2,
+   "image": "images/cards/venomash.webp"
+  },
+  {
+   "id": "battle-beetle",
+   "name": "Battle Beetle",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "If you have the same number of Mindbugs as the opponent, the opponent loses 2 life."
+    }
+   ],
+   "image": "images/cards/battle-beetle.webp"
+  },
+  {
+   "id": "cursed-goblin-werewolf",
+   "name": "Cursed Goblin Werewolf",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **HUNTER**"
+    },
+    {
+     "type": "discard",
+     "text": "Allied creatures with **FRENZY** and/or **HUNTER** cannot attack."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/cursed-goblin-werewolf.webp"
+  },
+  {
+   "id": "macaw-dagon",
+   "name": "Macaw Dagon",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Swap hands with the opponent."
+    }
+   ],
+   "image": "images/cards/macaw-dagon.webp"
+  },
+  {
+   "id": "shakes-pear",
+   "name": "Shakes Pear",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "harvest",
+     "text": "Players cannot use Mindbugs this turn."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "octonite": 2,
+   "image": "images/cards/shakes-pear.webp"
+  },
+  {
+   "id": "wolfman-steve",
+   "name": "Wolfman Steve",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Opponents cannot play cards with power 4 or less from their hand."
+    }
+   ],
+   "image": "images/cards/wolfman-steve.webp"
+  },
+  {
+   "id": "bug-catcher",
+   "name": "Bug Catcher",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Players cannot use Mindbugs."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/bug-catcher.webp"
+  },
+  {
+   "id": "steamforger",
+   "name": "Steamforger",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "If you control at least 3 more creatures than an opponent, you win the game."
+    }
+   ],
+   "image": "images/cards/steamforger.webp"
+  },
+  {
+   "id": "unigon",
+   "name": "Unigon",
+   "set": "promo",
+   "setName": "Promo cards",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "If your hand is empty, you win the game."
+    }
+   ],
+   "image": "images/cards/unigon.webp"
+  },
+  {
+   "id": "lurker-island",
+   "name": "Lurker Island",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "attack",
+     "text": "Refresh your teammate's Mindbug."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/lurker-island.webp"
+  },
+  {
+   "id": "trick-taking-hamster",
+   "name": "Trick-Taking Hamster",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 2,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Put a creature of your teammate into your hand. You may play it."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/trick-taking-hamster.webp"
+  },
+  {
+   "id": "compost-dragon-robber",
+   "name": "Compost Dragon Robber",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card from your teammate's discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/compost-dragon-robber.webp"
+  },
+  {
+   "id": "superhero-boot-camp",
+   "name": "Superhero Boot Camp",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Creatures of your teammate have **+1** power and **FRENZY**."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/superhero-boot-camp.webp"
+  },
+  {
+   "id": "elemantlers",
+   "name": "Elemantlers",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "action",
+     "text": "The opponent loses 1 life. Put this into your teammate's hand."
+    }
+   ],
+   "image": "images/cards/elemantlers.webp"
+  },
+  {
+   "id": "sweet-killers",
+   "name": "Sweet Killers",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Creatures of your teammate with power 5 or less have \"**Attack:** The opponent loses 1 life.\""
+    }
+   ],
+   "image": "images/cards/sweet-killers.webp"
+  },
+  {
+   "id": "buddy-barrel",
+   "name": "Buddy Barrel",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "play",
+     "text": "Your teammate gives you a card from their hand. You may play it."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/buddy-barrel.webp"
+  },
+  {
+   "id": "chameleon-charmer",
+   "name": "Chameleon Charmer",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "attack",
+     "text": "Each opponent gives a card from their hand to the player on their left."
+    }
+   ],
+   "image": "images/cards/chameleon-charmer.webp"
+  },
+  {
+   "id": "radioactive-race",
+   "name": "Radioactive Race",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "When your teammate is unable to take their turn, you win the game."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/radioactive-race.webp"
+  },
+  {
+   "id": "undead-trio",
+   "name": "Undead Trio",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Look at the top 3 cards of the unused pile. Put 1 into your teammate's hand and shuffle the rest into the unused pile."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/undead-trio.webp"
+  },
+  {
+   "id": "a-hug-of-ice-and-fire",
+   "name": "A Hug of Ice and Fire",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "If your teammate controls no creatures, they may draw any card from your discard pile."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/a-hug-of-ice-and-fire.webp"
+  },
+  {
+   "id": "bazoocarrot",
+   "name": "Bazoocarrot",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 3,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "attack",
+     "text": "An opponent cannot block this turn."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/bazoocarrot.webp"
+  },
+  {
+   "id": "kung-fu-buddies",
+   "name": "Kung-Fu Buddies",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "attack",
+     "text": "Your teammate reveals a card from their hand. Defeat a creature with power equal to the revealed card."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/kung-fu-buddies.webp"
+  },
+  {
+   "id": "release-the-puffers",
+   "name": "Release the Puffers",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "Creatures of your teammate have \"**Play:** An opponent discards a card.\""
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/release-the-puffers.webp"
+  },
+  {
+   "id": "duel-of-the-fruits",
+   "name": "Duel of the Fruits",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 1,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "fast"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FAST**"
+    },
+    {
+     "type": "attack",
+     "text": "Defeat a creature of your teammate. If you do, the opponent loses 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Fast:** Can attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~"
+   ],
+   "image": "images/cards/duel-of-the-fruits.webp"
+  },
+  {
+   "id": "rocket-lovers",
+   "name": "Rocket Lovers",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 3,
+   "power": 8,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "action",
+     "text": "Choose a creature of your teammate. They attack with it if able."
+    }
+   ],
+   "image": "images/cards/rocket-lovers.webp"
+  },
+  {
+   "id": "sharkdognadodragon",
+   "name": "Sharkdognadodragon",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 8,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "This can only hunt creatures of the player on your left."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/sharkdognadodragon.webp"
+  },
+  {
+   "id": "going-bananas",
+   "name": "Going Bananas",
+   "set": "tag-team",
+   "setName": "Tag Team",
+   "kind": "creature",
+   "copies": 2,
+   "power": 10,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy",
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**, **TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "Your teammate cannot play cards with power 5 or more from their hand."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~",
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/going-bananas.webp"
+  },
+  {
+   "id": "baby-gigazaur",
+   "name": "Baby Gigazaur",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/baby-gigazaur.webp"
+  },
+  {
+   "id": "bookwyrm",
+   "name": "Bookwyrm",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 1,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Play a card with power 7 or more from your hand."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/bookwyrm.webp"
+  },
+  {
+   "id": "mechamster",
+   "name": "Mechamster",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 2,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Other allied creatures have an additional :die: (up to a maximum of :dice:)."
+    }
+   ],
+   "image": "images/cards/mechamster.webp"
+  },
+  {
+   "id": "cosmic-joe",
+   "name": "Cosmic Joe",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat a creature."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/cosmic-joe.webp"
+  },
+  {
+   "id": "megamoth",
+   "name": "Megamoth",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "defeated",
+     "text": "Gain 2 :energy:."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/megamoth.webp"
+  },
+  {
+   "id": "pandakai",
+   "name": "Pandakaï",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Gain 1 :energy:."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/pandakai.webp"
+  },
+  {
+   "id": "space-penguin",
+   "name": "Space Penguin",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 3,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    },
+    {
+     "type": "play",
+     "text": "Gain 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/space-penguin.webp"
+  },
+  {
+   "id": "cyber-kitty",
+   "name": "Cyber Kitty",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "Defeat an enemy creature with power 5 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/cyber-kitty.webp"
+  },
+  {
+   "id": "iron-back",
+   "name": "Iron Back",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Gain 1 :energy: for each enemy creature."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/iron-back.webp"
+  },
+  {
+   "id": "mantis",
+   "name": "Mantis",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/mantis.webp"
+  },
+  {
+   "id": "pagurah",
+   "name": "Pagurah",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "defeated",
+     "text": "Defeat all enemy creatures with power 5 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/pagurah.webp"
+  },
+  {
+   "id": "purple-reign",
+   "name": "Purple Reign",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Cannot be blocked by creatures with power 6 or more."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/purple-reign.webp"
+  },
+  {
+   "id": "quetzalcoatl",
+   "name": "Quetzalcôatl",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 4,
+   "powerLabel": "Power",
+   "keywords": [
+    "sneaky"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**SNEAKY**"
+    }
+   ],
+   "keywordRules": [
+    "**Sneaky:** Only Sneaky creatures can block it.\n~~It blocks like any creature.~~"
+   ],
+   "image": "images/cards/quetzalcoatl.webp"
+  },
+  {
+   "id": "captain-fish",
+   "name": "Captain Fish",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "Take control of a creature with power 6 or more."
+    }
+   ],
+   "image": "images/cards/captain-fish.webp"
+  },
+  {
+   "id": "hades",
+   "name": "H.A.D.E.S.",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "dice": [
+    "dice"
+   ],
+   "image": "images/cards/hades.webp"
+  },
+  {
+   "id": "kraken",
+   "name": "Kraken",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "constant",
+     "text": "Allied creatures with power 8 or more have **SNEAKY**."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/kraken.webp"
+  },
+  {
+   "id": "mega-shark",
+   "name": "Mega Shark",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "play",
+     "text": "Gain 1 :energy:."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/mega-shark.webp"
+  },
+  {
+   "id": "rob",
+   "name": "Rob",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 5,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "An opponent discards 2 cards."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/rob.webp"
+  },
+  {
+   "id": "alienoid",
+   "name": "Alienoid",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "play",
+     "text": "Buy a Power card for free."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "image": "images/cards/alienoid.webp"
+  },
+  {
+   "id": "cyber-bunny",
+   "name": "Cyber Bunny",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "play",
+     "text": "Defeat an enemy creature with power 5 or more."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "image": "images/cards/cyber-bunny.webp"
+  },
+  {
+   "id": "cybertooth",
+   "name": "Cybertooth",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "tough"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**TOUGH**"
+    },
+    {
+     "type": "constant",
+     "text": "When you roll one or more dice, you have an additional reroll."
+    }
+   ],
+   "keywordRules": [
+    "**Tough:** The first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~"
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/cybertooth.webp"
+  },
+  {
+   "id": "megaxolot",
+   "name": "Megaxolot",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "play",
+     "text": "Gain 1 life."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/megaxolot.webp"
+  },
+  {
+   "id": "pumpkin-jack",
+   "name": "Pumpkin Jack",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Play a card with a **Play** effect from your discard pile."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/pumpkin-jack.webp"
+  },
+  {
+   "id": "rex-florae",
+   "name": "Rex Florae",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "keywords": [
+    "poisonous"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**POISONOUS**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures have **+1** power."
+    }
+   ],
+   "keywordRules": [
+    "**Poisonous:** Always defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~"
+   ],
+   "image": "images/cards/rex-florae.webp"
+  },
+  {
+   "id": "the-globe-smasher",
+   "name": "The Globe-Smasher",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 6,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "An opponent gives you a card from their hand. Play it."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/the-globe-smasher.webp"
+  },
+  {
+   "id": "boogie-woogie",
+   "name": "Boogie Woogie",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Play a card with a **Defeated** effect from any player's discard pile."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/boogie-woogie.webp"
+  },
+  {
+   "id": "drakonis",
+   "name": "Drakonis",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "Gain 2 :energy:."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/drakonis.webp"
+  },
+  {
+   "id": "meka-dragon",
+   "name": "Meka Dragon",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "play",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/meka-dragon.webp"
+  },
+  {
+   "id": "sheriff",
+   "name": "Sheriff",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 7,
+   "powerLabel": "Power",
+   "keywords": [
+    "hunter"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**HUNTER**"
+    },
+    {
+     "type": "constant",
+     "text": "Cannot hunt creatures with power 3 or less."
+    }
+   ],
+   "keywordRules": [
+    "**Hunter:** You choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~"
+   ],
+   "image": "images/cards/sheriff.webp"
+  },
+  {
+   "id": "gigazaur",
+   "name": "Gigazaur",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "effects": [
+    {
+     "type": "defeated",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "image": "images/cards/gigazaur.webp"
+  },
+  {
+   "id": "kong",
+   "name": "Kong",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 9,
+   "powerLabel": "Power",
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/kong.webp"
+  },
+  {
+   "id": "the-king",
+   "name": "The King",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "creature",
+   "copies": 1,
+   "power": 10,
+   "powerLabel": "Power",
+   "keywords": [
+    "frenzy"
+   ],
+   "effects": [
+    {
+     "type": "kw",
+     "text": "**FRENZY**"
+    },
+    {
+     "type": "constant",
+     "text": "Other allied creatures cannot attack."
+    }
+   ],
+   "keywordRules": [
+    "**Frenzy:** Can attack twice in a turn.\n~~The second time only if it is still in play.~~"
+   ],
+   "dice": [
+    "die"
+   ],
+   "image": "images/cards/the-king.webp"
+  },
+  {
+   "id": "ambush",
+   "name": "Ambush",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 2,
+   "costText": "2 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Defeat an enemy creature."
+    }
+   ],
+   "image": "images/cards/ambush.webp"
+  },
+  {
+   "id": "extra-head",
+   "name": "Extra Head",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Allied creatures have an additional :die: this turn (up to a maximum of :dice:)."
+    }
+   ],
+   "image": "images/cards/extra-head.webp"
+  },
+  {
+   "id": "healing-bots",
+   "name": "Healing Bots",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Gain 1 life."
+    }
+   ],
+   "image": "images/cards/healing-bots.webp"
+  },
+  {
+   "id": "monster-buddies",
+   "name": "Monster Buddies",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 2,
+   "costText": "2 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Trigger the **Play** effect of an allied creature."
+    }
+   ],
+   "image": "images/cards/monster-buddies.webp"
+  },
+  {
+   "id": "mysterious-ally",
+   "name": "Mysterious Ally",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 2,
+   "costText": "2 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Draw a card from the unused pile."
+    }
+   ],
+   "image": "images/cards/mysterious-ally.webp"
+  },
+  {
+   "id": "portal-malfunction",
+   "name": "Portal Malfunction",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Return an allied creature to your hand."
+    }
+   ],
+   "image": "images/cards/portal-malfunction.webp"
+  },
+  {
+   "id": "pounce",
+   "name": "Pounce",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Allied creatures have **HUNTER** this turn."
+    }
+   ],
+   "image": "images/cards/pounce.webp"
+  },
+  {
+   "id": "rage",
+   "name": "Rage",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Allied creatures have **FRENZY** this turn."
+    }
+   ],
+   "image": "images/cards/rage.webp"
+  },
+  {
+   "id": "railgun",
+   "name": "Railgun",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 2,
+   "costText": "2 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "The opponent loses 1 life."
+    }
+   ],
+   "image": "images/cards/railgun.webp"
+  },
+  {
+   "id": "random-mutation",
+   "name": "Random Mutation",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Reveal the top card of the Power card deck. Buy it for free."
+    }
+   ],
+   "image": "images/cards/random-mutation.webp"
+  },
+  {
+   "id": "reanimation",
+   "name": "Reanimation",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 3,
+   "costText": "3 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Draw any card from an opponent's discard pile."
+    }
+   ],
+   "image": "images/cards/reanimation.webp"
+  },
+  {
+   "id": "resurrection",
+   "name": "Resurrection",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 3,
+   "costText": "3 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Draw any card from your discard pile."
+    }
+   ],
+   "image": "images/cards/resurrection.webp"
+  },
+  {
+   "id": "revenge",
+   "name": "Revenge",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Defeat a creature with power 7 or more."
+    }
+   ],
+   "image": "images/cards/revenge.webp"
+  },
+  {
+   "id": "stomp",
+   "name": "Stomp",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 1,
+   "costText": "1 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Defeat a creature with power 3 or less."
+    }
+   ],
+   "image": "images/cards/stomp.webp"
+  },
+  {
+   "id": "subterranean-strike",
+   "name": "Subterranean Strike",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 2,
+   "costText": "2 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "An opponent discards 2 cards."
+    }
+   ],
+   "image": "images/cards/subterranean-strike.webp"
+  },
+  {
+   "id": "suburban-camouflage",
+   "name": "Suburban Camouflage",
+   "set": "king-of-tokyo",
+   "setName": "King of Tokyo",
+   "kind": "power",
+   "copies": 1,
+   "cost": 3,
+   "costText": "3 :energy:",
+   "effects": [
+    {
+     "type": "power",
+     "text": "Allied creatures have **SNEAKY** this turn."
+    }
+   ],
+   "image": "images/cards/suburban-camouflage.webp"
+  }
+ ]
+}

@@ -86,14 +86,16 @@ class _FlowBlockState extends State<FlowBlock> {
       child: Column(
         children: [
           _Header(flow: flow),
-          _PhaseBar(
-            steps: flow.steps,
-            index: index,
-            onTap: (i) {
-              state.goTo(i);
-              setState(() => _armed = false);
-            },
-          ),
+          // 3.7.0: a one-step flow (a setup checklist) has no steps to show or switch between.
+          if (flow.steps.length > 1)
+            _PhaseBar(
+              steps: flow.steps,
+              index: index,
+              onTap: (i) {
+                state.goTo(i);
+                setState(() => _armed = false);
+              },
+            ),
           Expanded(
             child: ListView(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 16),
@@ -167,7 +169,8 @@ List<ChecklistItem> stepItems(BuildContext context, StepSpec step) {
           id: 'card.${it.id}',
           text: it.title(spec),
           sub: sub == null ? null : fillTemplate(sub, it.data),
-          leading: ItemPicture(it, spec, radius: 6),
+          // 3.7.0: an item with no picture (a setup line) gets no blank card in front of it.
+          leading: (it.imageRef(spec) ?? '').isEmpty ? null : ItemPicture(it, spec, radius: 6),
         ),
   ];
 }

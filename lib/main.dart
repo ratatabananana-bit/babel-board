@@ -22,6 +22,7 @@ import 'library/module_store.dart';
 import 'library/repository.dart';
 import 'library/startup.dart';
 import 'modules/loaded_module.dart';
+import 'module_format/block_specs.dart';
 import 'modules/module_state.dart';
 
 void main() {
@@ -316,7 +317,7 @@ class _GameShellState extends State<GameShell> {
                   label: t.label,
                   icon: Builder(
                     builder: (context) {
-                      final n = t.badge == 'zoneCount' ? context.watch<ZoneState>().total : 0;
+                      final n = t.badge == 'zoneCount' ? badgeCount(t.block, context.watch<ZoneState>()) : 0;
                       return Badge(
                         isLabelVisible: n > 0,
                         backgroundColor: p.accent,
@@ -354,3 +355,12 @@ class _KeepAliveState extends State<_KeepAlive> with AutomaticKeepAliveClientMix
     return widget.child;
   }
 }
+
+/// A tab's `zoneCount` badge: the items in the zones its board or lane shows (3.7.0), so a
+/// zone kept elsewhere (the sets ticked in a Games tab) does not count; any other tab counts
+/// every tracked item.
+int badgeCount(BlockSpec block, ZoneState zones) => switch (block) {
+  BoardSpec b => b.zones.fold(0, (n, z) => n + zones.count(z.zone)),
+  ZoneBlockSpec z => zones.count(z.zone),
+  _ => zones.total,
+};

@@ -59,7 +59,7 @@ An image value is either an `https://…` link or a relative path inside the mod
 | `format` | Always `1`. |
 | `id` | Lowercase letters, digits, `-`, `_`, `.`. Saved progress is kept per id: never change it. |
 | `name`, `version` | Shown in the Library. Raise `version` (`1.0.1`, `1.1.0`…) for every update. |
-| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs, `"3.5.0"` for `~~small~~` runs, `"3.6.0"` for a zone `exclusive` path. |
+| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs, `"3.5.0"` for `~~small~~` runs, `"3.6.0"` for a zone `exclusive` path, `"3.7.0"` for a gallery `opens: "toggle"`, a sections `otherLabel`, a sheet `stages` or a picture paragraph in `text`. |
 | `icon` | Round game icon (square picture works best). |
 | `players`, `source` | Free text. |
 | `collections` | Lists of items, see below. |
@@ -79,7 +79,7 @@ Each item is a JSON object with any fields you like. It needs a unique text `id`
 | `subtitleField` | none | Field shown under the name (e.g. a power name). |
 | `imageField` | `image` | Field holding the picture. |
 | `imageShape` | `card` | `card`: the picture is the whole printed card. `square`: square art on a cream card with the name below it. |
-| `cardAspect` | `0.716` | Width ÷ height of the printed card. |
+| `cardAspect` | `0.716` | Width ÷ height of the printed card. Above 1 (landscape: box covers, tiles) a gallery shows half as many per row (3.7.0), so they stay about as big as cards. |
 | `backImageField` | none | 3.3.0: field holding a second picture (a card back, a tile's other side). The sheet gets a flip button that turns the picture over; tiles and lists keep the front. Same rules as `imageField`. |
 | `sheet` | `{}` | How the item's detail sheet looks, see below. |
 
@@ -135,6 +135,15 @@ viewer: pinch to zoom, flip button for a back picture), name, subtitle, then:
 - `zones`: which zone buttons the sheet offers. One zone: a wide "Add to …" / "In …" toggle.
   Several: one toggle per zone (tap the lit one again to stop tracking) and a "stop
   tracking" button.
+- `stages` (3.7.0): `{"path": "stages", "label": "Evolution"}` for items that are stages of one
+  thing (an evolving creature's three forms). Every stage item lists all the stage ids in
+  order at `path` (`"stages": ["curious-tadpole", "frog-prophet", "world-eater"]`), its own
+  among them. The sheet shows one segmented row: a cell per stage, a small mark over the
+  stage's name (`markPath` names a field holding it, default the position as I, II, III), the
+  current stage lit. Names stay on one line; a long set shrinks together. Tapping another
+  stage shows its sheet, so a player can look at an evolved form; when this item is tracked,
+  that stage also takes its place, same zone and position. The validator warns about ids
+  that name no item and lists that leave out their own item.
 
 ## Paths, templates and filters
 
@@ -195,7 +204,9 @@ Icons (tabs and zones): `cards`, `hand`, `flag`, `run`, `race`, `table`, `grid`,
 { "id": "mine", "label": "My cards", "icon": "hand", "badge": "zoneCount", "block": { … } }
 ```
 
-`badge: "zoneCount"` shows how many items are tracked. Keep labels to one or two words.
+`badge: "zoneCount"` shows how many items are tracked: on a board or zone tab, the items in its
+own lanes (3.7.0; a picker zone kept elsewhere does not count), on any other tab, every tracked
+item. Keep labels to one or two words.
 `id` is optional: it is the handle an expansion names to add to that tab (see Expansions).
 Give every tab one in a game that has, or may get, expansions.
 
@@ -226,16 +237,22 @@ A searchable grid of item pictures with a 4/3/2-per-row toggle. Tap opens the it
   searchable sheet of the options.
 - `sections`: group by a field with sticky headers (`{value}` in the label). `rail` adds a
   number rail on the right to jump (tap or press and slide); `railRange` lists every number
-  from first to last, dimming absent ones.
+  from first to last, dimming absent ones. `otherLabel` (3.7.0) gathers the items with no value
+  at the path in a last section under that header (its rail pill is the first letter), e.g.
+  `"otherLabel": "Power cards"` for cards without a power among creatures sorted by power.
 - `filter` (needs `minAppVersion` `"3.4.0"`): a fixed filter (same shape as a `cardList` filter) every
   shown item must pass, applied before the search box, the docks and the groups. With an `inZone`
   rule the grid follows what the player tracks: `{"where": [{"path": "fighter", "inZone": "team"}]}`
   shows the cards of the Fighters in the Team zone. `emptyText` (3.4.0) replaces the grid while
   nothing passes the filter and the search box is empty ("Pick your Fighters first.").
-- `opens` (3.4.0): `"sheet"` (default) or `"picture"`. With `picture`, tapping a tile opens the
+- `opens` (3.4.0): `"sheet"` (default), `"picture"` or (3.7.0) `"toggle"`. With `picture`, tapping a tile opens the
   full-screen picture viewer straight away (swipe left or right for the grid's other items,
   pinch or double-tap to zoom, flip button when the collection has a back picture) instead of
   the item sheet: rulebook pages, player aids, reference cards whose text is on the picture.
+  With `toggle` (3.7.0) and `"toggleZone": "<zone id>"`, tapping a tile puts its item in that
+  zone or takes it out, and the tile's zone outline shows which are in; a long-press opens the
+  sheet. Use it for a picker: the sets in this game, with the card gallery filtered by
+  `{"where": [{"path": "set", "inZone": "game"}]}` (*Mindbug*'s Games tab).
 - `groups` (needs `minAppVersion` `"3.2.0"`): drill-down for big sets.
   `"groups": {"path": "class", "by": "classes", "noun": "classes"}` shows one tile per item of
   the `classes` collection first (its picture and name); tapping one shows the cards whose
@@ -299,7 +316,8 @@ menu with Setup and New game.
 
 `cyclic: true` repeats (rounds); `false` runs once and the last step offers New game.
 `reminders` fill the Rules sheet. `setup` is shown from the ⋮ menu. A flow needs at least
-one step and only `step` children. A module may have several flows (3.2.0: a Scenario
+one step and only `step` children; a flow with one step (a setup checklist) shows no step bar
+(3.7.0). A module may have several flows (3.2.0: a Scenario
 tracker and a Round tracker, say); give each its own `id`, since progress is saved per id.
 The first flow in tab order keeps its progress across app updates. New game resets every
 flow and clears every zone.
@@ -329,11 +347,18 @@ flow and clears every zone.
 - `cardChecklist`: instead of fixed rows, list items that match a filter, e.g. "your Field
   cards with Active effects":
   `{"collection": "cards", "filter": {"zone": "field", "where": [{"path": "effects.type", "has": "active"}]}, "sub": "{effects[type=active].text}"}`.
+  Each row shows the item's picture; items with none (a collection of setup lines) get no
+  thumbnail (3.7.0). With `inZone`, rows follow what the player picked elsewhere: setup lines
+  whose `sets` name a set ticked in a Games tab.
 
 ### `text`
 
 `{"type": "text", "title": "Scoring", "paragraphs": ["…"], "bullets": ["…"]}`. Plain
-reading: rules summaries, scoring, glossary.
+reading: rules summaries, scoring, glossary. A paragraph that is exactly
+`![caption](images/rules/setup.webp)` (3.7.0) is a picture: full width with rounded corners,
+the caption under it in small muted text, a tap opens it full screen to zoom. Use it for a
+rulebook diagram between the paragraphs; the picture is a module file. `title` is optional: a
+page opened from a `hub` entry already has its name in the bar, so leave it out there.
 
 ### `hub`
 

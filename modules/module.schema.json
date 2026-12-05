@@ -123,6 +123,17 @@
           "properties": { "left": { "type": "string" }, "right": { "type": "string" } },
           "additionalProperties": false
         },
+        "stages": {
+          "type": "object",
+          "description": "3.7.0: items that are stages of one thing (an evolving creature). Each stage lists every stage id in order at path; the sheet shows a switcher, this stage lit. Tapping another stage shows it and, when this item is tracked, puts it in this one's place (same zone and position).",
+          "required": ["path"],
+          "properties": {
+            "path": { "type": "string", "description": "Path to the ordered list of stage ids, this item's own among them." },
+            "label": { "type": "string", "description": "Caption above the switcher, e.g. \"Evolution\"." },
+            "markPath": { "type": "string", "description": "Path, on each stage, to the short mark over its name (\"II\"); default its position in Roman numerals." }
+          },
+          "additionalProperties": false
+        },
         "details": {
           "type": "object",
           "description": "Drag-up details: text hidden below the zone buttons until the sheet is dragged up.",
@@ -263,7 +274,8 @@
               "searchKeyboard": { "enum": ["text", "number"], "default": "text" },
               "filter": { "$ref": "#/$defs/filter", "description": "3.4.0: a fixed filter every shown item must pass, before search, docks and groups." },
               "emptyText": { "type": "string", "description": "3.4.0: shown when nothing passes the fixed filter and the search box is empty." },
-              "opens": { "enum": ["sheet", "picture"], "default": "sheet", "description": "3.4.0: picture = a tile opens the full-screen picture viewer (swipe between the grid's items, pinch to zoom) instead of the item sheet." },
+              "opens": { "enum": ["sheet", "picture", "toggle"], "default": "sheet", "description": "3.4.0: picture = a tile opens the full-screen picture viewer (swipe between the grid's items, pinch to zoom) instead of the item sheet. 3.7.0: toggle = a tap puts the item in toggleZone or takes it out; a long-press opens the sheet." },
+              "toggleZone": { "type": "string", "description": "3.7.0, needed with opens: toggle: the zone a tile tap puts its item in or takes it out of." },
               "groups": {
                 "type": "object",
                 "required": ["path", "by"],
@@ -304,7 +316,8 @@
                   "label": { "type": "string" },
                   "onlyWhenFiltered": { "type": "boolean" },
                   "rail": { "type": "boolean" },
-                  "railRange": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 }
+                  "railRange": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 },
+                  "otherLabel": { "type": "string", "description": "3.7.0: header of a last section holding the items with no value at path; their rail pill is its first letter." }
                 }
               }
             }

@@ -21,6 +21,7 @@ class ItemTile extends StatelessWidget {
     this.subtitle,
     this.pictureWidth,
     this.onTap,
+    this.onLongPress,
   });
 
   final Item item;
@@ -36,6 +37,9 @@ class ItemTile extends StatelessWidget {
 
   /// Replaces opening the item sheet (group tiles pick their group instead).
   final VoidCallback? onTap;
+
+  /// 3.7.0: a long-press action (a toggling gallery opens the item sheet with it).
+  final VoidCallback? onLongPress;
 
   /// Height of the name block under the picture (two lines), including the gap.
   static const nameHeight = 6.0 + nameLines * nameSize * nameLineHeight;
@@ -64,6 +68,7 @@ class ItemTile extends StatelessWidget {
       excludeSemantics: true,
       child: GestureDetector(
         onTap: onTap ?? () => showItemSheet(context, item, collectionId),
+        onLongPress: onLongPress,
         behavior: HitTestBehavior.opaque,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,

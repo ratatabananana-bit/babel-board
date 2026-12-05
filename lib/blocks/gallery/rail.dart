@@ -19,7 +19,16 @@ class SectionRail extends StatefulWidget {
     required this.picked,
     required this.labelOf,
     required this.onPick,
+    this.other = '•',
   });
+
+  /// The pill of the section of items with no value (3.7.0): the first letter of the
+  /// gallery's `otherLabel`, else a dot.
+  static String otherMark(String? otherLabel) =>
+      otherLabel == null || otherLabel.trim().isEmpty ? '•' : otherLabel.trim()[0].toUpperCase();
+
+  /// Text of the pill for the items with no value.
+  final String other;
   final List<Object?> keys;
   final List<int>? range;
   final Object? active;
@@ -45,15 +54,19 @@ class _SectionRailState extends State<SectionRail> {
 
   List<Object?> get _slots {
     final r = widget.range;
-    if (r != null && r.length == 2 && widget.keys.every((k) => k is int)) {
-      return [for (var n = r[0]; n <= r[1]; n++) n];
+    if (r != null && r.length == 2 && widget.keys.every((k) => k == null || k is int)) {
+      return [for (var n = r[0]; n <= r[1]; n++) n, if (widget.keys.contains(null)) null];
     }
     return widget.keys;
   }
 
+  /// What [_sectionAt] gives when there is no section at all (null is a section: the items
+  /// with no value, 3.7.0).
+  static const _nothing = Object();
+
   Object? _sectionAt(double dy, double height, List<Object?> slots) {
     final keys = widget.keys;
-    if (keys.isEmpty || slots.isEmpty) return null;
+    if (keys.isEmpty || slots.isEmpty) return _nothing;
     final slot = height / slots.length;
     final n = ((dy - inset) / slot).floor().clamp(0, slots.length - 1);
     if (keys.contains(slots[n])) return slots[n];
@@ -79,7 +92,7 @@ class _SectionRailState extends State<SectionRail> {
         final h = box.maxHeight - inset * 2;
         void scrub(Offset local) {
           final s = _sectionAt(local.dy, h, slots);
-          if (s == null) return;
+          if (identical(s, _nothing)) return;
           final changed = s != _scrubSection || _scrubY == null;
           setState(() {
             _scrubY = local.dy.clamp(inset, box.maxHeight - inset);
@@ -126,7 +139,10 @@ class _SectionRailState extends State<SectionRail> {
                               : Container(
                                   width: 3,
                                   height: 3,
-                                  decoration: BoxDecoration(color: p.muted.withValues(alpha: 0.6), shape: BoxShape.circle),
+                                  decoration: BoxDecoration(
+                                    color: p.muted.withValues(alpha: 0.6),
+                                    shape: BoxShape.circle,
+                                  ),
                                 ),
                         ),
                       ),
@@ -179,7 +195,7 @@ class _SectionRailState extends State<SectionRail> {
       border: !picked && active ? Border.all(color: p.muted, width: 1.5) : null,
     ),
     child: Text(
-      '$s',
+      s == null ? widget.other : '$s',
       style: TextStyle(
         fontSize: 12,
         height: 1,
@@ -194,4 +210,3 @@ class _SectionRailState extends State<SectionRail> {
     ),
   );
 }
-

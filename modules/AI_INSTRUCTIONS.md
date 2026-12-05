@@ -46,13 +46,14 @@ the field with a second picture, e.g. a card back or a tile's other side; the sh
 
 `sheet` (the item's detail view), all optional:
 - `chips`: `[{"symbol": "{field}", "text": "Cost {cost}", "symbols": "pathToListOfSymbolNames", "label": "Sells"}]` or `{"symbol": "cost#{cost}"}` (the value drawn on the symbol, 3.3.3); chip `text` draws `:name:` symbols (3.3.4)
-- `effects`: `{"path": "effects", "typeLabels": {"instant": "Instant"}, "typeSymbols": {"instant": "symbolName"}, "typeHelp": {"instant": "When it triggers"}}` for items with `effects: [{"type": …, "text": …}]`
+- `effects`: `{"path": "effects", "typeLabels": {"instant": "Instant"}, "typeSymbols": {"instant": "symbolName"}, "typeHelp": {"instant": "When it triggers"}}` for items with `effects: [{"type": …, "text": …}]`.
 - `sections`: `[{"label": "Ability", "path": "abilities"}]` (string or list of strings); add `"italic": true` for flavour text (needs `minAppVersion` "3.3.3")
 - `secondary`: a small grey template line
 - `verifiedPath`: `"verified"` (always set it)
 - `details` (drag-up details): `{"hint": "Rulings", "sections": [{"label": "Rulings", "path": "rulings"}]}` — text hidden below the zone buttons until the sheet is dragged up: rulings for tricky interactions, story, flavor. Only use it for text that is not needed at first glance. `hint` is the one-word label shown next to the drag-up arrow (one per game).
 - `zones`: zone ids offered as buttons. One zone = an "Add to …" toggle; several = one toggle each.
 - `swipe`: `{"left": "table", "right": "hand"}` — flick the sheet sideways to put the item in that zone (either side optional).
+- `stages`: `{"path": "stages", "label": "Evolution"}` (needs `minAppVersion` "3.7.0") — for cards that are stages of one creature: each stage lists all stage ids in order (`"stages": ["a", "b", "c"]`); the sheet shows a I · II · III switcher that jumps to any stage, swapping it in the same lane and place when the card is tracked.
 
 ### Paths, templates, filters
 
@@ -92,6 +93,7 @@ Every block: `{"type": "<type>", …settings, "children": [...]}`.
   "sections": {"path": "cost", "label": "COST {value}", "onlyWhenFiltered": true, "rail": true, "railRange": [0, 12]}}`
   Filters and sections are optional. `tileName: false` when the name is on the picture. A filter with more than 8 options becomes a searchable picker button.
   3.4.0 extras (set `minAppVersion` "3.4.0"): `"filter": {"where": [{"path": "fighter", "inZone": "team"}]}` keeps only items passing a fixed filter (a grid of "the cards of my tracked fighters"); `"emptyText": "Pick your Fighters first."` shows while nothing passes it; `"opens": "picture"` makes a tile open the full-screen picture viewer (swipe between items, pinch to zoom) instead of the sheet: use it for rulebook pages and player aids.
+  3.7.0 extras (set `minAppVersion` "3.7.0"): `"opens": "toggle", "toggleZone": "game"` makes a tap put the tile's item in that zone or take it out (long-press opens the sheet): a picker, e.g. the sets in this game, with the card gallery filtered by `{"path": "set", "inZone": "game"}`; `"otherLabel": "Power cards"` in `sections` gathers the items with no value at the section path in a last, named section.
   3.2.0 extras (set `minAppVersion` "3.2.0"): `"groups": {"path": "class", "by": "classes", "noun": "classes"}` shows one tile per item of the `classes` collection first, tap to drill down (use it for 10+ classes or monster types); `"tileSubtitle": "{initiative}"` puts a number under each tile; `"searchKeyboard": "number"` opens the number keypad.
 - `board`: lanes of tracked items with drag between them.
   `{"type": "board", "title": "My cards", "countLabel": "{count} tracked", "children": [<zone>, …]}`.
@@ -107,7 +109,7 @@ Every block: `{"type": "<type>", …settings, "children": [...]}`.
   `{"type": "clearZone", "zone": …}`, `{"type": "newGame"}`, or from 3.2.0 `{"type": "moveZone", "from": ["discard", "lost"], "to": "pool"}`
   (everything in the from zones joins the to zone) and `{"type": "clearZones", "zones": ["inplay"]}`. Optional `cardChecklist`
   instead of fixed rows: `{"collection": "cards", "filter": <filter>, "sub": "{template}"}`.
-- `text`: `{"type": "text", "title": "Scoring", "paragraphs": ["…"], "bullets": ["…"]}`.
+- `text`: `{"type": "text", "title": "Scoring", "paragraphs": ["…"], "bullets": ["…"]}`. A paragraph that is exactly `![caption](images/diagram.webp)` shows that picture full width with the caption under it (needs `minAppVersion` "3.7.0"); use it for rulebook diagrams that explain faster than words.
 - `hub` (needs `minAppVersion` "3.2.0"): a menu page when a game has more sets of cards than four tabs can hold. `{"type": "hub", "title": "Cards", "children": [{"type": "entry", "label": "Items", "icon": "cards", "image": "https://… (optional)", "summary": "optional line", "block": <any block>}]}`. Tapping an entry opens its block on its own screen with a back arrow.
 - `entry`: only inside a `hub` (see above).
 

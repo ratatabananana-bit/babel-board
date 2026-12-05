@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "id": "first-contact",
+   "name": "First Contact",
+   "summary": "The base game: 32 creatures, 48 cards.",
+   "image": "images/sets/first-contact.webp",
+   "count": "32 cards here",
+   "countLong": "32 creatures in this module, 48 cards in the box."
+  },
+  {
+   "id": "new-servants",
+   "name": "New Servants",
+   "summary": "Add-on for First Contact: 12 creatures, 24 cards.",
+   "image": "images/sets/new-servants.webp",
+   "count": "12 cards here",
+   "countLong": "12 creatures in this module, 24 cards in the box."
+  },
+  {
+   "id": "beyond-eternity",
+   "name": "Beyond Eternity",
+   "summary": "Stand-alone set: 32 creatures, 48 cards.",
+   "pieces": [
+    "New: Boost, and In Discard Pile effects (Rules → Beyond)."
+   ],
+   "image": "images/sets/beyond-eternity.webp",
+   "count": "32 cards here",
+   "countLong": "32 creatures in this module, 48 cards in the box."
+  },
+  {
+   "id": "beyond-evolution",
+   "name": "Beyond Evolution",
+   "summary": "Stand-alone set: 30 creatures, 44 cards, plus Evolution cards.",
+   "pieces": [
+    "Evolution cards: two-sided stage II / III cards, set aside at setup.",
+    "New: Action effects, Boost and Evolve (Rules → Beyond)."
+   ],
+   "image": "images/sets/beyond-evolution.webp",
+   "count": "38 cards here",
+   "countLong": "26 creatures, 12 other cards in this module, 52 cards in the box."
+  },
+  {
+   "id": "battlefruit-kingdom",
+   "name": "Battlefruit Kingdom",
+   "summary": "Stand-alone set: 32 creatures, 48 cards.",
+   "pieces": [
+    "Octonite counters for Harvest creatures.",
+    "New: Fast, Octonite and Harvest (Rules → Battlefruit).",
+    "The mod’s pictures are the beta printing (BETA on the card)."
+   ],
+   "image": "images/sets/battlefruit-kingdom.webp",
+   "count": "32 cards here",
+   "countLong": "32 creatures in this module, 48 cards in the box."
+  },
+  {
+   "id": "battlefruit-galaxy",
+   "name": "Battlefruit Galaxy",
+   "summary": "Stand-alone set: 32 creatures, 48 cards.",
+   "pieces": [
+    "Octonite counters for Harvest creatures.",
+    "New: Fast, Octonite and Harvest (Rules → Battlefruit)."
+   ],
+   "image": "images/sets/battlefruit-galaxy.webp",
+   "count": "31 cards here",
+   "countLong": "31 creatures in this module, 48 cards in the box."
+  },
+  {
+   "id": "promo",
+   "name": "Promo cards",
+   "summary": "Single promo creatures; some evolve (their Evolution cards come with them).",
+   "image": "images/sets/promo.webp",
+   "count": "40 cards here",
+   "countLong": "31 creatures, 9 other cards in this module, 40 cards in the box."
+  },
+  {
+   "id": "tag-team",
+   "name": "Tag Team",
+   "summary": "The 2 vs 2 add-on: 18 creatures.",
+   "pieces": [
+    "Mindfrogs and team life trackers.",
+    "Four players in two teams (Rules → Tag Team)."
+   ],
+   "image": "images/sets/tag-team.webp",
+   "count": "18 cards here",
+   "countLong": "18 creatures in this module, 36 cards in the box."
+  },
+  {
+   "id": "king-of-tokyo",
+   "name": "King of Tokyo",
+   "summary": "Crossover set: 32 creatures and 16 Power cards.",
+   "pieces": [
+    "2 dice, 16 Power cards, Energy cubes.",
+    "New: Die Roll icons, Energy and Power cards (Rules → King of Tokyo)."
+   ],
+   "image": "images/sets/king-of-tokyo.webp",
+   "count": "48 cards here",
+   "countLong": "32 creatures, 16 other cards in this module, 48 cards in the box."
+  }
+ ]
+}

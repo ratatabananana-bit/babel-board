@@ -60,7 +60,11 @@ class SheetSectionSpec {
 
   static SheetSectionSpec fromJson(Map<String, dynamic> j, String where) {
     final f = Fields(j, where);
-    return SheetSectionSpec(path: f.text('path'), label: f.optText('label') ?? '', italic: f.optBool('italic') ?? false);
+    return SheetSectionSpec(
+      path: f.text('path'),
+      label: f.optText('label') ?? '',
+      italic: f.optBool('italic') ?? false,
+    );
   }
 }
 
@@ -103,6 +107,29 @@ class SwipeSpec {
   }
 }
 
+/// 3.7.0, `sheet.stages`: items that are stages of one thing (an evolving creature's three
+/// forms). Each stage item lists every stage's id in order at [path]; the sheet shows a
+/// switcher with one cell per stage, this one lit. Tapping another stage shows its sheet; when
+/// this item is tracked, that stage also takes its place (same zone, same position).
+class StagesSpec {
+  const StagesSpec({required this.path, this.label, this.markPath});
+
+  /// Path to the ordered list of the stage ids (this item's id among them).
+  final String path;
+
+  /// Caption above the switcher ("Evolution"); none when null.
+  final String? label;
+
+  /// Path, on each stage item, to the short mark over its name ("II"); default the position
+  /// as a Roman numeral.
+  final String? markPath;
+
+  static StagesSpec fromJson(Map<String, dynamic> j, String where) {
+    final f = Fields(j, where);
+    return StagesSpec(path: f.text('path'), label: f.optText('label'), markPath: f.optText('markPath'));
+  }
+}
+
 /// The sheet template of a collection.
 class SheetSpec {
   const SheetSpec({
@@ -114,9 +141,13 @@ class SheetSpec {
     this.details,
     this.swipe = const SwipeSpec(),
     this.zones = const [],
+    this.stages,
   });
 
   static const empty = SheetSpec();
+
+  /// 3.7.0: the stages this item is one of, see [StagesSpec].
+  final StagesSpec? stages;
 
   final List<ChipSpec> chips;
   final EffectsSpec? effects;
@@ -149,7 +180,9 @@ class SheetSpec {
     final effects = f.optObject('effects');
     final details = f.optObject('details');
     final swipe = f.optObject('swipe');
+    final stages = f.optObject('stages');
     return SheetSpec(
+      stages: stages == null ? null : StagesSpec.fromJson(stages.json, stages.where),
       chips: [for (final c in f.objectList('chips')) ChipSpec.fromJson(c.json, c.where)],
       effects: effects == null ? null : EffectsSpec.fromJson(effects.json, effects.where),
       sections: [for (final s in f.objectList('sections')) SheetSectionSpec.fromJson(s.json, s.where)],

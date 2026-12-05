@@ -11,6 +11,7 @@ import '../../module_format/path_expr.dart';
 import '../../modules/loaded_module.dart';
 import '../../modules/module_state.dart';
 import '../item_picture.dart';
+import '../item_sheet.dart';
 import '../item_tile.dart';
 import '../picture_viewer.dart';
 import 'filter_dock.dart';
@@ -174,6 +175,22 @@ class _GalleryBlockState extends State<GalleryBlock> {
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 
+  /// What a tile tap does: the sheet (null: the tile's default), the picture viewer
+  /// (`opens: picture`, the rest of the grid a swipe away) or a zone toggle (`opens: toggle`).
+  VoidCallback? _tapOf(BuildContext context, Item it, List<Item> shown, CollectionSpec spec) {
+    switch (_g.opens) {
+      case 'picture':
+        return () => showPictureViewer(context, items: shown, collection: spec, index: shown.indexOf(it));
+      case 'toggle':
+        final zone = _g.toggleZone!;
+        return () {
+          final z = context.read<ZoneState>();
+          z.zoneOf(it.id) == zone ? z.remove(it.id) : z.put(it.id, zone);
+        };
+    }
+    return null;
+  }
+
   String? _subtitleOf(Item it) {
     final t = _g.tileSubtitle;
     return t == null ? null : fillTemplate(t, it.data);
@@ -184,7 +201,10 @@ class _GalleryBlockState extends State<GalleryBlock> {
     final module = context.read<LoadedModule>();
     final spec = module.manifest.collections[_g.collection];
     if (spec == null) return Center(child: Text('Unknown collection "${_g.collection}"', style: T.body));
-    final columns = Settings.columnsFor(context.watch<Settings>().columns, MediaQuery.sizeOf(context).width);
+    final perRow = Settings.columnsFor(context.watch<Settings>().columns, MediaQuery.sizeOf(context).width);
+    // 3.7.0: landscape pictures (box covers) get half as many per row, so they stay about as
+    // big as portrait cards at the same setting.
+    final columns = spec.cardAspect > 1 ? (perRow + 1) ~/ 2 : perRow;
     // Watched, so a fixed `filter` with an `inZone` rule follows the tracked zones.
     final shown = _shown(module.items(_g.collection), context.watch<ZoneState>());
     final sections = _g.sections;
@@ -244,6 +264,7 @@ class _GalleryBlockState extends State<GalleryBlock> {
                       active: keys.contains(_activeSection) ? _activeSection : (keys.isEmpty ? null : keys.first),
                       picked: keys.contains(_picked) ? _picked : null,
                       labelOf: (k) => _bubbleLabel(sections, k),
+                      other: SectionRail.otherMark(sections.otherLabel),
                       onPick: _jumpTo,
                     ),
                   ),
@@ -306,8 +327,12 @@ class _GalleryBlockState extends State<GalleryBlock> {
   }
 
   /// The scrub bubble's text: the section label in sentence case ("COST 3" → "Cost 3").
+  /// A section's header: the `label` template, or `otherLabel` for the items with no value.
+  static String _sectionTitle(SectionsSpec sections, Object? k) =>
+      k == null && sections.otherLabel != null ? sections.otherLabel! : fillTemplate(sections.label, {'value': k});
+
   static String _bubbleLabel(SectionsSpec sections, Object? k) {
-    final s = fillTemplate(sections.label, {'value': k}).trim();
+    final s = _sectionTitle(sections, k).trim();
     if (s.isEmpty || s != s.toUpperCase()) return s;
     return s[0] + s.substring(1).toLowerCase();
   }
@@ -369,7 +394,7 @@ class _GalleryBlockState extends State<GalleryBlock> {
         collectionId: _g.collection,
         showName: _g.tileName,
         subtitle: _subtitleOf(it),
-        label: first ? '$k' : null,
+        label: first ? (k == null ? SectionRail.otherMark(sections.otherLabel) : '$k') : null,
         endsRun: last,
         picked: picked,
         pictureWidth: tileW - kFlowInset,
@@ -447,7 +472,10 @@ class _GalleryBlockState extends State<GalleryBlock> {
       final v = resolvePath(it.data, path).firstOrNull;
       if (!keys.contains(v)) keys.add(v);
     }
+    // Items with no value go last (3.7.0, the `otherLabel` section); numbers sort.
+    final none = keys.remove(null);
     if (keys.every((k) => k is num)) keys.sort((a, b) => (a as num).compareTo(b as num));
+    if (none) keys.add(null);
     return keys;
   }
 
@@ -478,10 +506,8 @@ class _GalleryBlockState extends State<GalleryBlock> {
         showName: _g.tileName,
         subtitle: _subtitleOf(it),
         pictureWidth: ReflowGrid.tileWidth(width, columns),
-        // `opens: picture`: straight to the full-screen viewer, the rest of the grid a swipe away.
-        onTap: _g.opens == 'picture'
-            ? () => showPictureViewer(context, items: shown, collection: spec, index: shown.indexOf(it))
-            : null,
+        onTap: _tapOf(context, it, shown, spec),
+        onLongPress: _g.opens == 'toggle' ? () => showItemSheet(context, it, _g.collection) : null,
       ),
     );
     // Above the limit, tiles are built only near the viewport and do not glide.
@@ -499,10 +525,8 @@ class _GalleryBlockState extends State<GalleryBlock> {
         showName: _g.tileName,
         subtitle: _subtitleOf(it),
         pictureWidth: ReflowGrid.tileWidth(width, columns),
-        // `opens: picture`: straight to the full-screen viewer, the rest of the grid a swipe away.
-        onTap: _g.opens == 'picture'
-            ? () => showPictureViewer(context, items: shown, collection: spec, index: shown.indexOf(it))
-            : null,
+        onTap: _tapOf(context, it, shown, spec),
+        onLongPress: _g.opens == 'toggle' ? () => showItemSheet(context, it, _g.collection) : null,
       ),
     );
     if (shown.isEmpty) {
@@ -563,12 +587,7 @@ class _GalleryBlockState extends State<GalleryBlock> {
           slivers: [
             SliverPersistentHeader(
               pinned: true,
-              delegate: SectionHeader(
-                fillTemplate(sections.label, {'value': k}),
-                _countOf(items.length),
-                p,
-                active: k == activeKey,
-              ),
+              delegate: SectionHeader(_sectionTitle(sections, k), _countOf(items.length), p, active: k == activeKey),
             ),
             if (lazy) ...[
               // The same box as SectionPanel (padding inside the border), drawn around a

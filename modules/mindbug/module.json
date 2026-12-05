@@ -1,0 +1,482 @@
+{
+ "format": 1,
+ "id": "mindbug",
+ "name": "Mindbug",
+ "version": "1.0.0",
+ "minAppVersion": "3.7.0",
+ "icon": "images/icon.webp",
+ "players": "2 (4 in Tag Team 2 vs 2)",
+ "source": "Mindbug Rules Sheet, Battlefruit Kingdom rules, Tag Team 2 vs 2 leaflet and Mindbug x King of Tokyo rulebook (Nerdlab Games), mindbug.me/rules; card text read off the card pictures; pictures, set lists and copy counts from the Tabletop Simulator Workshop mod \"Mindbug: Complete Edition [Scripted]\"",
+ "collections": {
+  "cards": {
+   "items": "data/cards.json",
+   "titleField": "name",
+   "subtitleField": "setName",
+   "imageShape": "card",
+   "cardAspect": 0.716,
+   "backImageField": "back",
+   "sheet": {
+    "chips": [
+     {
+      "symbol": "power#{power}",
+      "text": "{powerLabel}"
+     },
+     {
+      "label": "Cost",
+      "text": "{costText}"
+     },
+     {
+      "label": "Octonite",
+      "symbol": "octonite#{octonite}"
+     },
+     {
+      "label": "Die roll",
+      "symbols": "dice"
+     },
+     {
+      "symbol": "copies",
+      "text": "× {copies}"
+     }
+    ],
+    "effects": {
+     "path": "effects",
+     "typeLabels": {
+      "kw": "Keywords",
+      "play": "Play",
+      "attack": "Attack",
+      "playattack": "Play / Attack",
+      "defeated": "Defeated",
+      "action": "Action",
+      "harvest": "Harvest",
+      "discard": "In discard pile",
+      "constant": "Always",
+      "power": "Effect"
+     },
+     "typeSymbols": {
+      "kw": "kw"
+     }
+    },
+    "verifiedPath": "verified",
+    "details": {
+     "hint": "Keywords and FAQ",
+     "sections": [
+      {
+       "label": "Keywords",
+       "path": "keywordRules"
+      },
+      {
+       "label": "FAQ",
+       "path": "faq"
+      },
+      {
+       "label": "Notes",
+       "path": "notes"
+      }
+     ]
+    },
+    "swipe": {
+     "left": "theirs",
+     "right": "mine"
+    },
+    "zones": [
+     "theirs",
+     "mine"
+    ],
+    "stages": {
+     "path": "stages",
+     "label": "Evolution",
+     "markPath": "stageMark"
+    }
+   }
+  },
+  "sets": {
+   "items": "data/sets.json",
+   "titleField": "name",
+   "subtitleField": "count",
+   "imageShape": "card",
+   "cardAspect": 1.4,
+   "sheet": {
+    "sections": [
+     {
+      "label": "In the box",
+      "path": "summary"
+     },
+     {
+      "label": "Here",
+      "path": "countLong"
+     },
+     {
+      "label": "Also on the table",
+      "path": "pieces"
+     }
+    ],
+    "zones": [
+     "game"
+    ]
+   }
+  },
+  "setup": {
+   "items": "data/setup.json",
+   "titleField": "text"
+  }
+ },
+ "symbols": {
+  "power": "images/symbols/power.webp",
+  "energy": "images/symbols/energy.webp",
+  "die": "images/symbols/die.webp",
+  "dice": "images/symbols/dice.webp",
+  "octonite": "images/symbols/octonite.webp",
+  "kw": "images/symbols/kw.webp",
+  "copies": "images/symbols/copies.webp",
+  "mindbug": "images/symbols/mindbug.webp"
+ },
+ "zones": [
+  {
+   "id": "game",
+   "label": "In this game",
+   "phrase": "this game",
+   "icon": "star",
+   "accent": "mint",
+   "hint": "Sets in play",
+   "band": "In game"
+  },
+  {
+   "id": "theirs",
+   "label": "Theirs",
+   "phrase": "their creatures",
+   "icon": "flag",
+   "accent": "violet",
+   "hint": "Their creatures in play",
+   "band": "Theirs"
+  },
+  {
+   "id": "mine",
+   "label": "Mine",
+   "phrase": "my creatures",
+   "icon": "hand",
+   "accent": "amber",
+   "hint": "My creatures in play",
+   "band": "Mine"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "games",
+   "label": "Games",
+   "icon": "grid",
+   "block": {
+    "type": "gallery",
+    "collection": "sets",
+    "opens": "toggle",
+    "toggleZone": "game",
+    "search": [
+     "name",
+     "summary"
+    ],
+    "tileName": true,
+    "noun": "sets",
+    "searchHint": "Tap the sets in this game"
+   }
+  },
+  {
+   "id": "cards",
+   "label": "Cards",
+   "icon": "cards",
+   "block": {
+    "type": "gallery",
+    "collection": "cards",
+    "search": [
+     "name",
+     "effects.text",
+     "keywords",
+     "effects.type"
+    ],
+    "filter": {
+     "where": [
+      {
+       "path": "set",
+       "inZone": "game"
+      }
+     ]
+    },
+    "emptyText": "Tap the sets you play with in Games, and their cards show up here.",
+    "tileName": false,
+    "noun": "cards",
+    "searchHint": "Name, keyword or text",
+    "filters": [
+     {
+      "path": "keywords",
+      "label": "Keyword",
+      "allLabel": "All keywords",
+      "options": [
+       {
+        "value": "frenzy",
+        "label": "Frenzy"
+       },
+       {
+        "value": "hunter",
+        "label": "Hunter"
+       },
+       {
+        "value": "poisonous",
+        "label": "Poisonous"
+       },
+       {
+        "value": "sneaky",
+        "label": "Sneaky"
+       },
+       {
+        "value": "tough",
+        "label": "Tough"
+       },
+       {
+        "value": "fast",
+        "label": "Fast"
+       }
+      ]
+     }
+    ],
+    "sections": {
+     "path": "power",
+     "label": "POWER {value}",
+     "otherLabel": "Power cards",
+     "rail": true,
+     "railRange": [
+      1,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "id": "table",
+   "label": "Table",
+   "icon": "table",
+   "badge": "zoneCount",
+   "block": {
+    "type": "board",
+    "title": "Table",
+    "countLabel": "{count} in play",
+    "children": [
+     {
+      "type": "zone",
+      "zone": "theirs",
+      "list": {
+       "type": "cardList",
+       "collection": "cards",
+       "style": "mini",
+       "columns": 1,
+       "emptyText": "Open a card and tap Theirs, or swipe its sheet left."
+      }
+     },
+     {
+      "type": "zone",
+      "zone": "mine",
+      "list": {
+       "type": "cardList",
+       "collection": "cards",
+       "style": "mini",
+       "columns": 1,
+       "emptyText": "Open a card and tap Mine, or swipe its sheet right."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "label": "Rules",
+   "icon": "book",
+   "block": {
+    "type": "hub",
+    "title": "Rules",
+    "children": [
+     {
+      "type": "entry",
+      "label": "Setup",
+      "icon": "flag",
+      "summary": "Only the steps the sets ticked in Games need",
+      "block": {
+       "type": "flow",
+       "id": "setup",
+       "title": "This game",
+       "cyclic": true,
+       "newGameText": "Clears the ticked sets and both Table lanes.",
+       "reminders": [
+        "One action per turn: play a card, attack with one creature, or use one Action effect.",
+        "Fewer than 5 cards in hand (3 in 2 vs 2)? Draw up to 5 at once, before anything else.",
+        "The opponent Mindbugged your card? Take another action this turn.",
+        "Start of your turn: Harvest creatures lose 1 :octonite:; King of Tokyo: buy Power cards.",
+        "Unblocked attack: the opponent loses 1 life. Blocked: lower power is defeated, a tie defeats both."
+       ],
+       "children": [
+        {
+         "type": "step",
+         "id": "setup",
+         "title": "Before the first turn",
+         "summary": "Only what the sets ticked in Games need.",
+         "listTitle": "Checklist",
+         "nextLabel": "Done",
+         "emptyText": "Tap the sets you play with in Games first.",
+         "cardChecklist": {
+          "collection": "setup",
+          "filter": {
+           "where": [
+            {
+             "path": "sets",
+             "inZone": "game"
+            }
+           ]
+          },
+          "sub": "{sub}"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "How to play",
+      "icon": "run",
+      "summary": "Goal, your turn, Mindbugs, attacking",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**Goal**\nBring the opponent’s life to 0. You win at once.",
+        "![Your side of the table. The same for the other player, across from you.](images/rules/setup.webp)",
+        "**Life**\nEach player starts with 3. There is no limit to how much you can gain.\n~~Track it with a tracker, dice or face-down cards from the unused pile.~~",
+        "**Reading a card**\nPower top left, then the name. The first line of the text box holds the keywords, the rest the ability.",
+        "![The parts of a creature card.](images/rules/card.webp)",
+        "**Drawing**\nWhenever you hold fewer than 5 cards, draw back up to 5 at once, before anything else happens.\n~~An empty draw pile is not refilled. There is no hand limit.~~",
+        "**Who starts**\nEach player reveals a card from the unused pile; the higher power starts.\n~~Tie: reveal again.~~",
+        "**Your turn**\nDo exactly one thing: play a card, attack with one creature, or use one creature’s Action effect.\n~~If you can do none of them, you lose.~~",
+        "**Playing a card**\nPut it face up and show it. The opponent may now spend a Mindbug on it.\n~~No Mindbug: it enters your play area and its Play effect happens for you.~~",
+        "**Mindbugs**\nA Mindbug takes the card you just played: it enters their play area, its Play effect is theirs, and you take another action this turn.\n~~Only a card played from hand, never a creature already in play, nor one just taken with a Mindbug. Turn the used Mindbug face down.~~",
+        "**Attacking**\nPick one of your creatures. Its Attack effect happens first, then the opponent blocks with one creature or loses 1 life.\n~~In a block the lower power is defeated; equal power defeats both. Defeated creatures go to their controller’s discard pile.~~",
+        "**Resolving effects**\nDo as much of an effect as you can and skip the rest.\n~~Several at once: the active player chooses the order. Whoever acts makes the choices.~~"
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "Keywords and triggers",
+      "icon": "star",
+      "summary": "Frenzy, Hunter, Poisonous, Sneaky, Tough, Fast; Play, Attack, Defeated…",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**KEYWORDS**",
+        "**Frenzy**\nCan attack twice in a turn.\n~~The second time only if it is still in play.~~",
+        "**Hunter**\nYou choose which enemy creature blocks it.\n~~Any creature, even one that could not block it. Optional; if you hunt, the opponent loses no life.~~",
+        "![Example: Killer Bee hunts Compost Dragon, which must block.](images/rules/hunter.webp)",
+        "**Poisonous**\nAlways defeats the creature it fights.\n~~It still dies to equal or more power. An unexhausted Tough creature is only exhausted.~~",
+        "![Example: Spider Owl blocks the stronger Tusked Extorter; both are defeated.](images/rules/poisonous.webp)",
+        "**Sneaky**\nOnly Sneaky creatures can block it.\n~~It blocks like any creature.~~",
+        "**Tough**\nThe first time it would be defeated, exhaust it instead.\n~~Turn it sideways; it still attacks, blocks and uses its abilities.~~",
+        "![Example: equal power would defeat both, but Elephantopus is Tough: it is exhausted instead.](images/rules/tough.webp)",
+        "**Fast**\nCan attack or use its Action the turn it arrives.\n~~Even when the opponent Mindbugs it during your turn.~~",
+        "**TRIGGERS**",
+        "**Play**\nWhen it comes into play, however that happens.\n~~If the opponent Mindbugs it, the effect is theirs.~~",
+        "**Attack**\nWhen it attacks, before the opponent decides to block.",
+        "**Defeated**\nWhen it moves from play to the discard pile, by combat or an effect.\n~~Not when it is stolen, returned to hand, discarded from hand, or exhausted by Tough.~~",
+        "**Action**\nUse it as your whole turn instead of playing or attacking.\n~~Not allowed if it would do nothing.~~",
+        "**Harvest**\nAt the start of your turn remove 1 :octonite:; when the last one goes, this happens.",
+        "**In Discard Pile**\nWorks while the card lies in your discard pile.",
+        "**No trigger word**\nAlways on while the creature is in play."
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "Game terms",
+      "icon": "list",
+      "summary": "Allied, discard, steal, take control, boost, evolve",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**Allied / enemy creature**\nIn your play area / in the opponent’s. “Creatures” means both.\n~~In hand or a discard pile they are just cards.~~",
+        "**Discard**\nPut a card from your hand into your discard pile.\n~~The player who discards picks the cards.~~",
+        "**Steal**\nTake a card from the opponent’s hand into yours.",
+        "**Take control**\nMove a creature into your play area as it is, without its Play effect.\n~~Exhausted stays exhausted. Defeated later, it goes to your discard pile.~~",
+        "**Exhausted**\nTurned sideways by Tough. It changes nothing else.",
+        "**Unused pile**\nThe cards not dealt at setup, face down.\n~~“Draw from the unused pile” takes its top card.~~",
+        "**Refresh a Mindbug**\nTurn a used Mindbug face up again.",
+        "**Boost X**\nTuck up to X cards from any discard piles under the creature, face down: +1 power each.\n~~“To creatures” may split them. When it leaves play, they go to their owner’s discard pile.~~",
+        "**Evolve**\nPut its Evolution card on it, stage II side up; evolving again flips the card to stage III.\n~~Still the same creature: no Mindbug, and exhausted stays exhausted. Leaving play, it turns back into stage I.~~"
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "Battlefruit",
+      "icon": "grid",
+      "summary": "Fast, Octonite, Harvest",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**Fast**\nIt may attack or use its Action effect in the turn it comes into play.\n~~Mindbugged during your turn, it may attack you right away.~~",
+        "![Example: Pineapple Paladin arrives and attacks in the same turn.](images/rules/fast.webp)",
+        "**Octonite :octonite:**\nSome creatures enter with Octonite counters: as many as the number at the top left of their text box.",
+        "**Harvest**\nAt the start of your turn, before anything else, remove 1 :octonite: from each of your Harvest creatures. When the last one goes, its Harvest effect happens.\n~~Not optional. A Harvest creature with none left does nothing more.~~",
+        "**Rule change**\nAfter a Mindbug you take a second action in the same turn, not an extra turn.\n~~So you do not remove Octonite again.~~",
+        "**Galaxy**\nIts cards show Octonite with an arrow and after trigger words.\n~~The mod’s Battlefruit rules are Kingdom’s; check the Galaxy rulebook for these.~~"
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "Beyond",
+      "icon": "grid",
+      "summary": "Action, Boost, Evolve, In Discard Pile",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**Action**\nUse it as your whole turn, instead of playing a card or attacking.\n~~Not allowed if it would do nothing.~~",
+        "**Boost X**\nTuck up to X cards from any discard piles face down under the creature: +1 power each.\n~~“To creatures” may split them. When it leaves play, they go to their owner’s discard pile.~~",
+        "**Evolve**\nPut its Evolution card on it, stage II side up. Evolving again flips the card to stage III.\n~~Still the same creature: no Mindbug, and exhausted stays exhausted. Leaving play, it turns back into stage I.~~",
+        "**In Discard Pile**\nText at the top of the card works while it lies in your discard pile.\n~~Keep it visible.~~",
+        "**Play / Attack**\nHappens when it comes into play and when it attacks."
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "Tag Team (2 vs 2)",
+      "icon": "hand",
+      "summary": "Four players, Mindfrogs, shared life",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**Teams**\nTwo teams of two; teammates sit facing each other. Turns go clockwise.",
+        "![Your opponents sit on your left and right.](images/rules/seating.webp)",
+        "**Setup**\nEach player: 1 Mindbug, 1 Mindfrog, a draw pile of 6 and a hand of 3. Each team shares 3 life.\n~~Shuffle the Tag Team cards into any set.~~",
+        "**Hand**\nDraw back up to 3, not 5. Never show or describe your hand to your teammate.",
+        "**Your turn**\nPlay a card, attack, or use an Action effect.\n~~If you cannot, skip the turn; if your teammate then cannot either, your team loses.~~",
+        "**Mindbug and Mindfrog**\nWhen you play a card: the opponent on your left may Mindbug it, then your teammate may Mindfrog it, then the opponent on your right may Mindbug it.\n~~A Mindfrog only takes a teammate’s card. If anyone takes it, you take another action.~~",
+        "**Attacking**\nThe opponent on your left may block, then the one on your right. If neither does, the other team loses 1 life.",
+        "**Wording**\nAllied creatures include your teammate’s.\n~~Trigger effects saying “the opponent” mean one opponent of your choice; constant effects mean both; life loss hits the team.~~",
+        "**Epic mode**\nHand of 5 and draw pile of 5, with 2 Mindbugs and 1 Mindfrog each."
+       ]
+      }
+     },
+     {
+      "type": "entry",
+      "label": "King of Tokyo",
+      "icon": "race",
+      "summary": "Die rolls, Energy, Power cards",
+      "block": {
+       "type": "text",
+       "paragraphs": [
+        "**Setup**\nA die each, matching your Mindbugs. Shuffle the 16 Power cards and deal 3 face up. Energy cubes go in a pool.\n~~Everyone starts with no Energy.~~",
+        "**Die Roll :die: :dice:**\nWhen a creature with :die: attacks, roll a die before anything else, even before its Attack effect. With :dice: roll both.\n~~You may reroll once (with two dice, one or both).~~",
+        "![The die results.](images/rules/die-results.webp)",
+        "**Power cards**\nAt the start of your turn you may buy any of the 3 face-up Power cards with :energy:. Refill the row, do the effect, discard the card.\n~~Buying is not your turn action. Any number, but only at the start of your turn.~~",
+        "**Power**\nA creature’s power never drops below 1."
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
