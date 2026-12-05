@@ -76,6 +76,31 @@ void main() {
       expect(ZoneState(prefs, 'two').zoneOf('x'), isNull);
       expect(ZoneState(prefs, 'two').total, 0);
     });
+
+    test('an exclusive zone keeps one item per group (3.6.0)', () async {
+      final z = ZoneState(
+        await SharedPreferences.getInstance(),
+        'mini',
+        groups: {
+          'game': {'p5': 'players', 'p7': 'players', 'v1': 'lancelot', 'v2': 'lancelot'},
+        },
+      );
+      z
+        ..put('merlin', 'game')
+        ..put('p5', 'game')
+        ..put('v1', 'game')
+        ..put('p7', 'game');
+      // 7 players replaces 5 players; the rest stays, in order.
+      expect(z.idsIn('game'), ['merlin', 'v1', 'p7']);
+      z.put('v2', 'game');
+      expect(z.idsIn('game'), ['merlin', 'p7', 'v2']);
+      // Another zone has no groups: anything goes.
+      z
+        ..put('p5', 'other')
+        ..put('v1', 'other');
+      expect(z.idsIn('other'), ['p5', 'v1']);
+      expect(z.idsIn('game'), ['merlin', 'p7', 'v2']);
+    });
   });
 
   group('FlowState', () {

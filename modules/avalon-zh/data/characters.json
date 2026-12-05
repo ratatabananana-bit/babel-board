@@ -1,12 +1,121 @@
 {
   "items": [
     {
+      "id": "p5",
+      "name": "5 players",
+      "team": "players",
+      "side": "Players · 人数",
+      "subtitle": "3 good, 2 evil",
+      "group": "players",
+      "image": "images/cards/p5.webp",
+      "table": [
+        "**3 good and 2 evil** characters, one card per player.\n~~**3名正义、2名邪恶**角色，每人一张。~~",
+        "**Teams:** 2 · 3 · 2 · 3 · 3 for Quests 1 to 5.\n~~**队伍：**第1至5次任务依次为 2 · 3 · 2 · 3 · 3 人。~~",
+        "**Every Quest** fails on 1 Fail card.\n~~**每次任务**出现1张失败即失败。~~",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers.\n~~只选一种人数：选另一种会替换当前选择。准备和任务中只显示该人数的数字。~~"
+      ],
+      "verified": true,
+      "nameZh": "5人",
+      "kind": "3 good, 2 evil · 3正义，2邪恶"
+    },
+    {
+      "id": "p6",
+      "name": "6 players",
+      "team": "players",
+      "side": "Players · 人数",
+      "subtitle": "4 good, 2 evil",
+      "group": "players",
+      "image": "images/cards/p6.webp",
+      "table": [
+        "**4 good and 2 evil** characters, one card per player.\n~~**4名正义、2名邪恶**角色，每人一张。~~",
+        "**Teams:** 2 · 3 · 4 · 3 · 4 for Quests 1 to 5.\n~~**队伍：**第1至5次任务依次为 2 · 3 · 4 · 3 · 4 人。~~",
+        "**Every Quest** fails on 1 Fail card.\n~~**每次任务**出现1张失败即失败。~~",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers.\n~~只选一种人数：选另一种会替换当前选择。准备和任务中只显示该人数的数字。~~"
+      ],
+      "verified": true,
+      "nameZh": "6人",
+      "kind": "4 good, 2 evil · 4正义，2邪恶"
+    },
+    {
+      "id": "p7",
+      "name": "7 players",
+      "team": "players",
+      "side": "Players · 人数",
+      "subtitle": "4 good, 3 evil",
+      "group": "players",
+      "image": "images/cards/p7.webp",
+      "table": [
+        "**4 good and 3 evil** characters, one card per player.\n~~**4名正义、3名邪恶**角色，每人一张。~~",
+        "**Teams:** 2 · 3 · 3 · 4 · 4 for Quests 1 to 5.\n~~**队伍：**第1至5次任务依次为 2 · 3 · 3 · 4 · 4 人。~~",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.\n~~**第4次任务**需2张失败才算失败；其他任务1张即可。~~",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers.\n~~只选一种人数：选另一种会替换当前选择。准备和任务中只显示该人数的数字。~~"
+      ],
+      "verified": true,
+      "nameZh": "7人",
+      "kind": "4 good, 3 evil · 4正义，3邪恶"
+    },
+    {
+      "id": "p8",
+      "name": "8 players",
+      "team": "players",
+      "side": "Players · 人数",
+      "subtitle": "5 good, 3 evil",
+      "group": "players",
+      "image": "images/cards/p8.webp",
+      "table": [
+        "**5 good and 3 evil** characters, one card per player.\n~~**5名正义、3名邪恶**角色，每人一张。~~",
+        "**Teams:** 3 · 4 · 4 · 5 · 5 for Quests 1 to 5.\n~~**队伍：**第1至5次任务依次为 3 · 4 · 4 · 5 · 5 人。~~",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.\n~~**第4次任务**需2张失败才算失败；其他任务1张即可。~~",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers.\n~~只选一种人数：选另一种会替换当前选择。准备和任务中只显示该人数的数字。~~"
+      ],
+      "verified": true,
+      "nameZh": "8人",
+      "kind": "5 good, 3 evil · 5正义，3邪恶"
+    },
+    {
+      "id": "p9",
+      "name": "9 players",
+      "team": "players",
+      "side": "Players · 人数",
+      "subtitle": "6 good, 3 evil",
+      "group": "players",
+      "image": "images/cards/p9.webp",
+      "table": [
+        "**6 good and 3 evil** characters, one card per player.\n~~**6名正义、3名邪恶**角色，每人一张。~~",
+        "**Teams:** 3 · 4 · 4 · 5 · 5 for Quests 1 to 5.\n~~**队伍：**第1至5次任务依次为 3 · 4 · 4 · 5 · 5 人。~~",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.\n~~**第4次任务**需2张失败才算失败；其他任务1张即可。~~",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers.\n~~只选一种人数：选另一种会替换当前选择。准备和任务中只显示该人数的数字。~~"
+      ],
+      "verified": true,
+      "nameZh": "9人",
+      "kind": "6 good, 3 evil · 6正义，3邪恶"
+    },
+    {
+      "id": "p10",
+      "name": "10 players",
+      "team": "players",
+      "side": "Players · 人数",
+      "subtitle": "6 good, 4 evil",
+      "group": "players",
+      "image": "images/cards/p10.webp",
+      "table": [
+        "**6 good and 4 evil** characters, one card per player.\n~~**6名正义、4名邪恶**角色，每人一张。~~",
+        "**Teams:** 3 · 4 · 4 · 5 · 5 for Quests 1 to 5.\n~~**队伍：**第1至5次任务依次为 3 · 4 · 4 · 5 · 5 人。~~",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.\n~~**第4次任务**需2张失败才算失败；其他任务1张即可。~~",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers.\n~~只选一种人数：选另一种会替换当前选择。准备和任务中只显示该人数的数字。~~"
+      ],
+      "verified": true,
+      "nameZh": "10人",
+      "kind": "6 good, 4 evil · 6正义，4邪恶"
+    },
+    {
       "id": "merlin",
       "name": "Merlin",
       "team": "good",
       "side": "Good · 正义方",
       "subtitle": "Core character",
-      "image": "images/roles/merlin.webp",
+      "image": "images/cards/merlin.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "1 card · 1张",
       "power": [
@@ -39,7 +148,8 @@
       "team": "good",
       "side": "Good · 正义方",
       "subtitle": "Optional character",
-      "image": "images/roles/percival.webp",
+      "image": "images/cards/percival.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "1 card · 1张",
       "power": [
@@ -67,7 +177,8 @@
       "team": "good",
       "side": "Good · 正义方",
       "subtitle": "Core character",
-      "image": "images/roles/servant.webp",
+      "image": "images/cards/servant.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "5 cards · 5张",
       "power": [
@@ -93,7 +204,8 @@
       "team": "good",
       "side": "Good · 正义方",
       "subtitle": "Optional character",
-      "image": "images/roles/lancelot-good.webp",
+      "image": "images/cards/lancelot-good.webp",
+      "back": "images/cards/back.webp",
       "players": "7 or more players · 7人及以上",
       "box": "1 card (Big Box and some editions) · 1张（大盒版及部分版本）",
       "power": [
@@ -121,7 +233,8 @@
       "team": "evil",
       "side": "Evil · 邪恶方",
       "subtitle": "Core character",
-      "image": "images/roles/assassin.webp",
+      "image": "images/cards/assassin.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "1 card · 1张",
       "power": [
@@ -152,7 +265,8 @@
       "team": "evil",
       "side": "Evil · 邪恶方",
       "subtitle": "Optional character",
-      "image": "images/roles/morgana.webp",
+      "image": "images/cards/morgana.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "1 card · 1张",
       "power": [
@@ -179,7 +293,8 @@
       "team": "evil",
       "side": "Evil · 邪恶方",
       "subtitle": "Optional character",
-      "image": "images/roles/mordred.webp",
+      "image": "images/cards/mordred.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "1 card · 1张",
       "power": [
@@ -207,7 +322,8 @@
       "team": "evil",
       "side": "Evil · 邪恶方",
       "subtitle": "Optional character",
-      "image": "images/roles/oberon.webp",
+      "image": "images/cards/oberon.webp",
+      "back": "images/cards/back.webp",
       "players": "Best with 7 or more · 最适合7人及以上",
       "box": "1 card · 1张",
       "power": [
@@ -234,7 +350,8 @@
       "team": "evil",
       "side": "Evil · 邪恶方",
       "subtitle": "Core character",
-      "image": "images/roles/minion.webp",
+      "image": "images/cards/minion.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count · 任意人数",
       "box": "3 cards · 3张",
       "power": [
@@ -261,7 +378,8 @@
       "team": "evil",
       "side": "Evil · 邪恶方",
       "subtitle": "Optional character",
-      "image": "images/roles/lancelot-evil.webp",
+      "image": "images/cards/lancelot-evil.webp",
+      "back": "images/cards/back.webp",
       "players": "7 or more players · 7人及以上",
       "box": "1 card (Big Box and some editions) · 1张（大盒版及部分版本）",
       "power": [
@@ -289,7 +407,7 @@
       "team": "rule",
       "side": "Optional rules · 可选规则",
       "subtitle": "Optional rule",
-      "image": "images/roles/lady.webp",
+      "image": "images/cards/lady.webp",
       "players": "Best with 7 or more · 最适合7人及以上",
       "box": "1 token, 2 loyalty cards · 1个标记，2张阵营卡",
       "power": [
@@ -319,7 +437,8 @@
       "team": "rule",
       "side": "Optional rules · 可选规则",
       "subtitle": "Lancelot rule",
-      "image": "images/roles/lancelot-known.webp",
+      "image": "images/cards/lancelot-known.webp",
+      "group": "lancelot-rule",
       "players": "7 or more players · 7人及以上",
       "box": "Both Lancelot cards · 两张兰斯洛特牌",
       "power": [
@@ -343,7 +462,8 @@
       "team": "rule",
       "side": "Optional rules · 可选规则",
       "subtitle": "Lancelot rule",
-      "image": "images/roles/lancelot-v1.webp",
+      "image": "images/cards/lancelot-v1.webp",
+      "group": "lancelot-rule",
       "players": "7 or more players · 7人及以上",
       "box": "6 allegiance cards · 6张忠诚卡",
       "power": [
@@ -371,7 +491,8 @@
       "team": "rule",
       "side": "Optional rules · 可选规则",
       "subtitle": "Lancelot rule",
-      "image": "images/roles/lancelot-v2.webp",
+      "image": "images/cards/lancelot-v2.webp",
+      "group": "lancelot-rule",
       "players": "7 or more players · 7人及以上",
       "box": "7 allegiance cards · 7张忠诚卡",
       "power": [
@@ -399,7 +520,7 @@
       "team": "rule",
       "side": "Optional rules · 可选规则",
       "subtitle": "Optional rule",
-      "image": "images/roles/targeting.webp",
+      "image": "images/cards/targeting.webp",
       "players": "Any player count · 任意人数",
       "box": "No extra pieces · 无额外配件",
       "power": [

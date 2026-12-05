@@ -2,8 +2,8 @@
   "format": 1,
   "id": "avalon-zh",
   "name": "Avalon 阿瓦隆",
-  "version": "1.0.0",
-  "minAppVersion": "3.5.0",
+  "version": "1.1.0",
+  "minAppVersion": "3.6.0",
   "icon": "images/icon-zh.webp",
   "players": "5-10",
   "source": "The Resistance: Avalon rulebook and the Avalon Big Box rulebook (Indie Boards & Cards), read through rulespal.com and rules.dized.com (2026-11-27). Night script and rules in our own words. Pictures drawn for this module. Chinese (simplified) translation written for this module, using the usual Chinese names of the characters. Personal use only.",
@@ -12,7 +12,9 @@
       "items": "data/characters.json",
       "titleField": "name",
       "subtitleField": "nameZh",
-      "imageShape": "square",
+      "imageShape": "card",
+      "cardAspect": 0.7,
+      "backImageField": "back",
       "sheet": {
         "chips": [
           {
@@ -30,6 +32,10 @@
           }
         ],
         "sections": [
+          {
+            "label": "At this table · 本局配置",
+            "path": "table"
+          },
           {
             "label": "Power · 能力",
             "path": "power"
@@ -101,7 +107,8 @@
     "success": "images/symbols/success.webp",
     "fail": "images/symbols/fail.webp",
     "leader": "images/symbols/leader.webp",
-    "lady": "images/symbols/lady.webp"
+    "lady": "images/symbols/lady.webp",
+    "players": "images/symbols/leader.webp"
   },
   "zones": [
     {
@@ -110,7 +117,8 @@
       "phrase": "this game",
       "icon": "star",
       "accent": "violet",
-      "hint": "Characters and rules you play with · 本局使用的角色和规则",
+      "hint": "Player count, characters and rules you play with · 本局的人数、角色和规则",
+      "exclusive": "group",
       "band": "In game"
     }
   ],
@@ -146,6 +154,10 @@
             "allLabel": "All · 全部",
             "options": [
               {
+                "value": "players",
+                "label": "Players · 人数"
+              },
+              {
                 "value": "good",
                 "label": "Good · 正义方",
                 "symbol": "good"
@@ -162,7 +174,8 @@
               }
             ]
           }
-        ]
+        ],
+        "tileSubtitle": "{nameZh}"
       }
     },
     {
@@ -189,12 +202,12 @@
             "summary": "Lay out the board and pieces, choose the characters, and deal one to each player.\n~~摆好计分板和配件，选择角色，每人发一张。~~",
             "listTitle": "Before the night · 夜晚之前",
             "how": [
-              "Good and evil by player count: 3 and 2 (5 players), 4 and 2 (6), 4 and 3 (7), 5 and 3 (8), 6 and 3 (9), 6 and 4 (10).\n~~各人数的正邪人数：5人3正2邪，6人4正2邪，7人4正3邪，8人5正3邪，9人6正3邪，10人6正4邪。~~",
+              "Pick the player count in Characters (one of the cards at the top): the numbers in this list follow it.\n~~在「Characters」里选择人数（最上面的一排牌）：这里的数字会随之变化。~~",
               "Add one special character at a time. Morgana needs Percival; Percival with 5 players wants Mordred or Morgana too; Lancelot and the Lady of the Lake suit 7 or more players.\n~~每次只新增一个特殊角色。莫甘娜需要派西维尔；5人局用派西维尔时还要加莫德雷德或莫甘娜；兰斯洛特和湖中仙女适合7人及以上。~~",
               "The players agree on the characters in the open, so everybody knows which ones are in the game.\n~~大家公开商定使用哪些角色，所以每个人都知道本局有哪些角色。~~",
               "Optional rules (Lady of the Lake, a Lancelot rule, Targeting) go In this game too; their rows then show here and in Quests.\n~~可选规则（湖中仙女、兰斯洛特规则、自选任务）也要加入本局；相关步骤才会显示在这里和「Quests」中。~~"
             ],
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择本局角色：在「Characters」页向左滑动每个角色（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择人数和本局角色：在「Characters」页向左滑动每一张（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
             "cardChecklist": {
               "collection": "rows",
               "filter": {
@@ -205,6 +218,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -270,14 +287,14 @@
             "id": "q1",
             "title": "Quest 1 · 第1次任务",
             "short": "Q1",
-            "summary": "Team of 2 (5 to 7 players) or 3 (8 to 10).\n~~队伍2人（5至7人局）或3人（8至10人局）。~~",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.\n~~挑选队伍，投票表决，然后队员打出任务卡。~~",
             "listTitle": "Quest 1 · 第1次任务",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择本局角色：在「Characters」页向左滑动每个角色（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择人数和本局角色：在「Characters」页向左滑动每一张（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.\n~~队长提议，全桌决定。正义方人数多于邪恶方，所以可以否决任何不信任的队伍。~~",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.\n~~每次否决，队长就传给左手边一位，所以一次任务最多有5位队长。同一任务第5次否决，邪恶方获胜。~~",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.\n~~只有队员出任务卡。每名队员拿一张成功和一张失败，打出一张，另一张背面朝上交回。~~",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game.\n~~可选规则（湖中仙女、兰斯洛特、自选任务）的步骤只在该规则加入本局时显示。~~"
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game.\n~~队伍人数和所需失败数随所选人数变化；可选规则的步骤只在该规则加入本局时显示。~~"
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -289,6 +306,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -302,14 +323,14 @@
             "id": "q2",
             "title": "Quest 2 · 第2次任务",
             "short": "Q2",
-            "summary": "Team of 3 (5 to 7 players) or 4 (8 to 10).\n~~队伍3人（5至7人局）或4人（8至10人局）。~~",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.\n~~挑选队伍，投票表决，然后队员打出任务卡。~~",
             "listTitle": "Quest 2 · 第2次任务",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择本局角色：在「Characters」页向左滑动每个角色（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择人数和本局角色：在「Characters」页向左滑动每一张（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.\n~~队长提议，全桌决定。正义方人数多于邪恶方，所以可以否决任何不信任的队伍。~~",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.\n~~每次否决，队长就传给左手边一位，所以一次任务最多有5位队长。同一任务第5次否决，邪恶方获胜。~~",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.\n~~只有队员出任务卡。每名队员拿一张成功和一张失败，打出一张，另一张背面朝上交回。~~",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game.\n~~可选规则（湖中仙女、兰斯洛特、自选任务）的步骤只在该规则加入本局时显示。~~"
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game.\n~~队伍人数和所需失败数随所选人数变化；可选规则的步骤只在该规则加入本局时显示。~~"
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -321,6 +342,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -334,14 +359,14 @@
             "id": "q3",
             "title": "Quest 3 · 第3次任务",
             "short": "Q3",
-            "summary": "Team of 2 (5 players), 4 (6), 3 (7) or 4 (8 to 10).\n~~队伍2人（5人局）、4人（6人局）、3人（7人局）或4人（8至10人局）。~~",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.\n~~挑选队伍，投票表决，然后队员打出任务卡。~~",
             "listTitle": "Quest 3 · 第3次任务",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择本局角色：在「Characters」页向左滑动每个角色（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择人数和本局角色：在「Characters」页向左滑动每一张（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.\n~~队长提议，全桌决定。正义方人数多于邪恶方，所以可以否决任何不信任的队伍。~~",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.\n~~每次否决，队长就传给左手边一位，所以一次任务最多有5位队长。同一任务第5次否决，邪恶方获胜。~~",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.\n~~只有队员出任务卡。每名队员拿一张成功和一张失败，打出一张，另一张背面朝上交回。~~",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game.\n~~可选规则（湖中仙女、兰斯洛特、自选任务）的步骤只在该规则加入本局时显示。~~"
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game.\n~~队伍人数和所需失败数随所选人数变化；可选规则的步骤只在该规则加入本局时显示。~~"
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -353,6 +378,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -366,15 +395,14 @@
             "id": "q4",
             "title": "Quest 4 · 第4次任务",
             "short": "Q4",
-            "summary": "Team of 3 (5 or 6 players), 4 (7) or 5 (8 to 10). With 7 or more players it fails only on 2 Fail cards.\n~~队伍3人（5或6人局）、4人（7人局）或5人（8至10人局）。7人及以上时需2张失败才算失败。~~",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.\n~~挑选队伍，投票表决，然后队员打出任务卡。~~",
             "listTitle": "Quest 4 · 第4次任务",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择本局角色：在「Characters」页向左滑动每个角色（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择人数和本局角色：在「Characters」页向左滑动每一张（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.\n~~队长提议，全桌决定。正义方人数多于邪恶方，所以可以否决任何不信任的队伍。~~",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.\n~~每次否决，队长就传给左手边一位，所以一次任务最多有5位队长。同一任务第5次否决，邪恶方获胜。~~",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.\n~~只有队员出任务卡。每名队员拿一张成功和一张失败，打出一张，另一张背面朝上交回。~~",
-              "**Quest 4 with 7 or more players:** it fails only if at least 2 Fail cards are revealed.\n~~**7人及以上的第4次任务：**至少翻出2张失败才算失败。~~",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game.\n~~可选规则（湖中仙女、兰斯洛特、自选任务）的步骤只在该规则加入本局时显示。~~"
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game.\n~~队伍人数和所需失败数随所选人数变化；可选规则的步骤只在该规则加入本局时显示。~~"
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -386,6 +414,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -399,14 +431,14 @@
             "id": "q5",
             "title": "Quest 5 · 第5次任务",
             "short": "Q5",
-            "summary": "Team of 3 (5 players), 4 (6 or 7) or 5 (8 to 10).\n~~队伍3人（5人局）、4人（6或7人局）或5人（8至10人局）。~~",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.\n~~挑选队伍，投票表决，然后队员打出任务卡。~~",
             "listTitle": "Quest 5 · 第5次任务",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择本局角色：在「Characters」页向左滑动每个角色（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.\n~~请先选择人数和本局角色：在「Characters」页向左滑动每一张（或打开后点「In this game」）。之后这里会列出所需步骤。~~",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.\n~~队长提议，全桌决定。正义方人数多于邪恶方，所以可以否决任何不信任的队伍。~~",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.\n~~每次否决，队长就传给左手边一位，所以一次任务最多有5位队长。同一任务第5次否决，邪恶方获胜。~~",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.\n~~只有队员出任务卡。每名队员拿一张成功和一张失败，打出一张，另一张背面朝上交回。~~",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game.\n~~可选规则（湖中仙女、兰斯洛特、自选任务）的步骤只在该规则加入本局时显示。~~"
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game.\n~~队伍人数和所需失败数随所选人数变化；可选规则的步骤只在该规则加入本局时显示。~~"
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -418,6 +450,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -450,6 +486,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -492,7 +532,7 @@
             "type": "entry",
             "label": "Player counts · 人数配置",
             "summary": "Sides and team sizes, 5 to 10 players · 5至10人的阵营与队伍人数",
-            "image": "images/roles/servant.webp",
+            "image": "images/cards/p7.webp",
             "block": {
               "type": "text",
               "title": "Player counts · 人数配置",
@@ -514,7 +554,7 @@
             "type": "entry",
             "label": "Choosing characters · 选择角色",
             "summary": "Which special characters to add · 加入哪些特殊角色",
-            "image": "images/roles/merlin.webp",
+            "image": "images/cards/merlin.webp",
             "block": {
               "type": "text",
               "title": "Choosing characters · 选择角色",
@@ -607,7 +647,7 @@
             "type": "entry",
             "label": "End of the game · 游戏结束",
             "summary": "Three Quests, the Assassin · 三次任务与刺客",
-            "image": "images/roles/assassin.webp",
+            "image": "images/cards/assassin.webp",
             "block": {
               "type": "text",
               "title": "End of the game · 游戏结束",
@@ -624,7 +664,7 @@
             "type": "entry",
             "label": "Lady of the Lake · 湖中仙女",
             "summary": "Checking a player's loyalty, 7+ players · 查验玩家阵营，7人及以上",
-            "image": "images/roles/lady.webp",
+            "image": "images/cards/lady.webp",
             "block": {
               "type": "text",
               "title": "Lady of the Lake · 湖中仙女",
@@ -646,7 +686,7 @@
             "type": "entry",
             "label": "Lancelot · 兰斯洛特",
             "summary": "The three ways to play the Lancelots · 兰斯洛特的三种玩法",
-            "image": "images/roles/lancelot-good.webp",
+            "image": "images/cards/lancelot-good.webp",
             "block": {
               "type": "text",
               "title": "Lancelot · 兰斯洛特",
@@ -665,7 +705,7 @@
             "type": "entry",
             "label": "Targeting · 自选任务",
             "summary": "The Leader picks the Quest · 队长选择任务",
-            "image": "images/roles/targeting.webp",
+            "image": "images/cards/targeting.webp",
             "block": {
               "type": "text",
               "title": "Targeting · 自选任务",
@@ -681,7 +721,7 @@
             "type": "entry",
             "label": "Questions · 常见问题",
             "summary": "Can the Leader be evil? and more · 队长可以是坏人吗？等问题",
-            "image": "images/roles/minion.webp",
+            "image": "images/cards/minion.webp",
             "block": {
               "type": "text",
               "title": "Questions · 常见问题",
@@ -701,7 +741,7 @@
             "type": "entry",
             "label": "Tips · 技巧",
             "summary": "For both sides · 双方通用",
-            "image": "images/roles/percival.webp",
+            "image": "images/cards/percival.webp",
             "block": {
               "type": "text",
               "title": "Tips · 技巧",

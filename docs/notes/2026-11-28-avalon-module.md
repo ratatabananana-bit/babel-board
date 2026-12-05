@@ -37,6 +37,28 @@ optional character, plus team sizes per player count and the round procedure.
 - **No publisher art.** Pictures are emblems drawn for the module (blue good, red evil, slate
   for rules), so this module has no art restriction beyond the rules text being a summary.
 
+## 1.1.0 (2026-12-05): player count and TTS pictures
+
+- **Player count.** Playtest feedback: "Team of 2 (5 to 7 players) or 3 (8 to 10)" is unclear;
+  the owner wants to enter the count once and see only its numbers. Six count cards (p5 to p10)
+  sit at the top of Characters, in the same zone as the characters. App 3.6.0 adds a zone
+  `exclusive` path; the zone uses `"exclusive": "group"`, counts carry `group: players` and the
+  three Lancelot rules `group: lancelot-rule`, so one of each. Rows carry `counts` (all six, or
+  the counts a number applies to) and every Setup / Quest / Merlin step filters on
+  `needs` inZone and `counts` inZone. Rows sharing a number are one row (`byValue` in build.js):
+  "The Leader picks a team of 3" serves 5, 6 and 7 players on Quest 2. The night script
+  ignores the count: it does not depend on it.
+- **TTS pictures** from Workshop mod 2161064765 ("The Resistance: Avalon", cached locally;
+  the six tableaus stay in their bag, not cached). The sheet holds card IDs 100 to 113: five
+  Loyal Servants (0 to 4), Merlin 5, Percival 6, Mordred 7, Assassin 8, Morgana 9, three
+  Minions 10 to 12, Oberon 13. The module uses servant 0 and minion 10. No Lancelot in the mod:
+  his cards are the blue and red loyalty cards with a title; the Lancelot rules are the two
+  split corner to corner; Targeting is the round marker on a loyalty back; the count cards
+  are a darkened Quest back with the blue and red score medallions. The owner chose the mod's
+  art for every character ("ours are ugly") and then the TTS picture for every symbol, row
+  icon and the icon (`tts-local/picks.json`, all "tts"). Script and fork icons stay drawn: the
+  mod has nothing like them.
+
 ## Two versions
 
 - `avalon` (English, app 3.4.0) and `avalon-zh` (*Avalon 阿瓦隆*, app 3.5.0) come out of the

@@ -75,6 +75,7 @@ the field with a second picture, e.g. a card back or a tile's other side; the sh
 - `accent`: only `amber`, `mint` or `violet`.
 - Icons (zones and tabs): `cards`, `hand`, `flag`, `run`, `race`, `table`, `grid`, `book`, `list`, `star`.
 - An item is in at most one zone.
+- `"exclusive": "group"` on a zone (needs `minAppVersion` "3.6.0"): putting an item in it takes out the zone's other items with the same `group` value, so players pick one per group (one player count, one variant).
 
 ### Tabs
 

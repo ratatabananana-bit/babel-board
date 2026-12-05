@@ -10,7 +10,15 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// cards of an expansion switched off stay saved, untouched, until it is back on (or
 /// [forget] drops them, when the expansion is uninstalled).
 class ZoneState extends ChangeNotifier {
-  ZoneState(this._prefs, this.moduleId, {Set<String>? items, Set<String>? zones}) : _items = items, _known = zones {
+  ZoneState(
+    this._prefs,
+    this.moduleId, {
+    Set<String>? items,
+    Set<String>? zones,
+    Map<String, Map<String, String>> groups = const {},
+  }) : _items = items,
+       _known = zones,
+       _groups = groups {
     final raw = _prefs.getString(_key);
     if (raw != null) {
       try {
@@ -37,6 +45,10 @@ class ZoneState extends ChangeNotifier {
   /// The item and zone ids of the open game; null sees everything.
   final Set<String>? _items, _known;
 
+  /// For each zone with an `exclusive` path: item id → its group there (3.6.0). An item put
+  /// in such a zone takes out the zone's other items of the same group.
+  final Map<String, Map<String, String>> _groups;
+
   bool _sees(String itemId, String zone) =>
       (_items?.contains(itemId) ?? true) && (_known?.contains(zone) ?? true);
 
@@ -56,9 +68,13 @@ class ZoneState extends ChangeNotifier {
 
   int get total => _seen.length;
 
-  /// Puts an item at the end of [zone], or just before [beforeId] if given.
+  /// Puts an item at the end of [zone], or just before [beforeId] if given. In a zone with
+  /// an `exclusive` path, the zone's other items of the same group leave it.
   void put(String itemId, String zone, {String? beforeId}) {
     _zones.remove(itemId);
+    final groups = _groups[zone];
+    final group = groups?[itemId];
+    if (group != null) _zones.removeWhere((id, z) => z == zone && groups![id] == group);
     if (beforeId == null || beforeId == itemId || !_zones.containsKey(beforeId)) {
       _zones[itemId] = zone;
     } else {

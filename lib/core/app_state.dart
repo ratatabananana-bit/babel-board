@@ -3,8 +3,21 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../blocks/flow/flow_state.dart';
 import '../module_format/block_specs.dart';
+import '../module_format/path_expr.dart';
 import '../modules/loaded_module.dart';
 import '../modules/module_state.dart';
+
+/// For each zone with an `exclusive` path (3.6.0): every item's group there, the first value
+/// at that path. Items with no value are left out, so they never push anything out.
+Map<String, Map<String, String>> zoneGroups(LoadedModule module) => {
+  for (final z in module.manifest.zones)
+    if (z.exclusive case final path?)
+      z.id: {
+        for (final list in module.collections.values)
+          for (final item in list)
+            if (resolvePath(item.data, path).firstOrNull case final v? when '$v'.isNotEmpty) item.id: '$v',
+      },
+};
 
 /// A loaded module together with its saved state.
 class OpenGame {
@@ -34,6 +47,7 @@ class OpenGame {
       m.id,
       items: {for (final list in module.collections.values) ...list.map((i) => i.id)},
       zones: {for (final z in m.zones) z.id},
+      groups: zoneGroups(module),
     );
     return OpenGame(module: module, zones: zones, flows: FlowStates(byId, first: first));
   }

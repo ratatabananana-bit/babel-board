@@ -1,9 +1,9 @@
 {
   "items": [
     {
-      "id": "setup.board",
+      "id": "setup.board.5",
       "step": "setup",
-      "name": "Tableau for your player count in the middle\n~~把对应人数的计分板放在桌子中间~~",
+      "name": "Put the 5-player tableau in the middle\n~~把5人计分板放在桌子中间~~",
       "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
       "needs": [
         "merlin",
@@ -16,6 +16,119 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.board.6",
+      "step": "setup",
+      "name": "Put the 6-player tableau in the middle\n~~把6人计分板放在桌子中间~~",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p6"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.board.7",
+      "step": "setup",
+      "name": "Put the 7-player tableau in the middle\n~~把7人计分板放在桌子中间~~",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p7"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.board.8",
+      "step": "setup",
+      "name": "Put the 8-player tableau in the middle\n~~把8人计分板放在桌子中间~~",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.board.9",
+      "step": "setup",
+      "name": "Put the 9-player tableau in the middle\n~~把9人计分板放在桌子中间~~",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p9"
+      ],
+      "image": "images/rows/board.webp"
+    },
+    {
+      "id": "setup.board.10",
+      "step": "setup",
+      "name": "Put the 10-player tableau in the middle\n~~把10人计分板放在桌子中间~~",
+      "sub": "Round marker on Quest 1, vote track marker on its first space.\n~~回合标记放在第1次任务，投票标记放在投票轨第一格。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p10"
       ],
       "image": "images/rows/board.webp"
     },
@@ -36,6 +149,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/vote.webp"
     },
     {
@@ -55,6 +176,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/leader.webp"
     },
     {
@@ -64,6 +193,14 @@
       "sub": "She is first used after Quest 2.\n~~第2次任务后首次使用。~~",
       "needs": [
         "lady"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lady.webp"
     },
@@ -75,6 +212,14 @@
       "needs": [
         "lancelot-v1"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
@@ -85,13 +230,21 @@
       "needs": [
         "lancelot-v2"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
-      "id": "setup.fill",
+      "id": "setup.fill.32",
       "step": "setup",
-      "name": "Fill each side with Loyal Servants and Minions\n~~用忠臣和爪牙补足双方人数~~",
-      "sub": "Good and evil counts in How this phase works below.\n~~正邪人数见下方「How this phase works」。~~",
+      "name": "Make a deck of 3 good and 2 evil characters\n~~组成3张正义、2张邪恶的角色牌堆~~",
+      "sub": "The special characters you picked, then Loyal Servants and Minions to fill each side.\n~~先放你选的特殊角色，再用忠臣和爪牙补足双方。~~",
       "needs": [
         "merlin",
         "percival",
@@ -104,12 +257,125 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5"
+      ],
       "image": "images/rows/fill.webp"
     },
     {
-      "id": "setup.deal",
+      "id": "setup.fill.42",
       "step": "setup",
-      "name": "Shuffle the character cards and deal one face down to each player\n~~洗匀角色牌，每人背面朝上发一张~~",
+      "name": "Make a deck of 4 good and 2 evil characters\n~~组成4张正义、2张邪恶的角色牌堆~~",
+      "sub": "The special characters you picked, then Loyal Servants and Minions to fill each side.\n~~先放你选的特殊角色，再用忠臣和爪牙补足双方。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p6"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.fill.43",
+      "step": "setup",
+      "name": "Make a deck of 4 good and 3 evil characters\n~~组成4张正义、3张邪恶的角色牌堆~~",
+      "sub": "The special characters you picked, then Loyal Servants and Minions to fill each side.\n~~先放你选的特殊角色，再用忠臣和爪牙补足双方。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p7"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.fill.53",
+      "step": "setup",
+      "name": "Make a deck of 5 good and 3 evil characters\n~~组成5张正义、3张邪恶的角色牌堆~~",
+      "sub": "The special characters you picked, then Loyal Servants and Minions to fill each side.\n~~先放你选的特殊角色，再用忠臣和爪牙补足双方。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.fill.63",
+      "step": "setup",
+      "name": "Make a deck of 6 good and 3 evil characters\n~~组成6张正义、3张邪恶的角色牌堆~~",
+      "sub": "The special characters you picked, then Loyal Servants and Minions to fill each side.\n~~先放你选的特殊角色，再用忠臣和爪牙补足双方。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p9"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.fill.64",
+      "step": "setup",
+      "name": "Make a deck of 6 good and 4 evil characters\n~~组成6张正义、4张邪恶的角色牌堆~~",
+      "sub": "The special characters you picked, then Loyal Servants and Minions to fill each side.\n~~先放你选的特殊角色，再用忠臣和爪牙补足双方。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p10"
+      ],
+      "image": "images/rows/fill.webp"
+    },
+    {
+      "id": "setup.deal.5",
+      "step": "setup",
+      "name": "Shuffle the 5 cards and deal one face down to each player\n~~洗匀这5张牌，每人背面朝上发一张~~",
       "sub": "One card per player.\n~~每人一张。~~",
       "needs": [
         "merlin",
@@ -122,6 +388,119 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.deal.6",
+      "step": "setup",
+      "name": "Shuffle the 6 cards and deal one face down to each player\n~~洗匀这6张牌，每人背面朝上发一张~~",
+      "sub": "One card per player.\n~~每人一张。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p6"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.deal.7",
+      "step": "setup",
+      "name": "Shuffle the 7 cards and deal one face down to each player\n~~洗匀这7张牌，每人背面朝上发一张~~",
+      "sub": "One card per player.\n~~每人一张。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p7"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.deal.8",
+      "step": "setup",
+      "name": "Shuffle the 8 cards and deal one face down to each player\n~~洗匀这8张牌，每人背面朝上发一张~~",
+      "sub": "One card per player.\n~~每人一张。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.deal.9",
+      "step": "setup",
+      "name": "Shuffle the 9 cards and deal one face down to each player\n~~洗匀这9张牌，每人背面朝上发一张~~",
+      "sub": "One card per player.\n~~每人一张。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p9"
+      ],
+      "image": "images/rows/cards.webp"
+    },
+    {
+      "id": "setup.deal.10",
+      "step": "setup",
+      "name": "Shuffle the 10 cards and deal one face down to each player\n~~洗匀这10张牌，每人背面朝上发一张~~",
+      "sub": "One card per player.\n~~每人一张。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p10"
       ],
       "image": "images/rows/cards.webp"
     },
@@ -142,6 +521,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/open.webp"
     },
     {
@@ -151,6 +538,14 @@
       "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
       "needs": [
         "targeting"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/target.webp"
     },
@@ -162,6 +557,14 @@
       "needs": [
         "lancelot-v1"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
@@ -172,13 +575,21 @@
       "needs": [
         "lancelot-v2"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
-      "id": "q1.team",
+      "id": "q1.team.2",
       "step": "q1",
-      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
-      "sub": "2 players; 3 with 8 or more players. The Leader hands out the Team tokens and may pick themselves.\n~~2人；8人及以上为3人。队长分发组队标记，可以选自己。~~",
+      "name": "The Leader picks a team of 2 :leader:\n~~队长挑选2人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
       "needs": [
         "merlin",
         "percival",
@@ -190,6 +601,35 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q1.team.3",
+      "step": "q1",
+      "name": "The Leader picks a team of 3 :leader:\n~~队长挑选3人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/leader.webp"
     },
@@ -210,6 +650,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/talk.webp"
     },
     {
@@ -228,6 +676,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/vote.webp"
     },
@@ -248,6 +704,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -267,6 +731,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/cards.webp"
     },
     {
@@ -276,6 +748,14 @@
       "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
       "needs": [
         "lancelot-v2"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lance.webp"
     },
@@ -296,6 +776,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/shuffle.webp"
     },
     {
@@ -314,6 +802,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/fork.webp"
     },
@@ -334,6 +830,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/arrow.webp"
     },
     {
@@ -343,6 +847,14 @@
       "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
       "needs": [
         "targeting"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/target.webp"
     },
@@ -354,6 +866,14 @@
       "needs": [
         "lancelot-v1"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
@@ -364,13 +884,21 @@
       "needs": [
         "lancelot-v2"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
-      "id": "q2.team",
+      "id": "q2.team.3",
       "step": "q2",
-      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
-      "sub": "3 players; 4 with 8 or more players. The Leader hands out the Team tokens and may pick themselves.\n~~3人；8人及以上为4人。队长分发组队标记，可以选自己。~~",
+      "name": "The Leader picks a team of 3 :leader:\n~~队长挑选3人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
       "needs": [
         "merlin",
         "percival",
@@ -382,6 +910,35 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q2.team.4",
+      "step": "q2",
+      "name": "The Leader picks a team of 4 :leader:\n~~队长挑选4人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/leader.webp"
     },
@@ -402,6 +959,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/talk.webp"
     },
     {
@@ -420,6 +985,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/vote.webp"
     },
@@ -440,6 +1013,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -459,6 +1040,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/cards.webp"
     },
     {
@@ -468,6 +1057,14 @@
       "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
       "needs": [
         "lancelot-v2"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lance.webp"
     },
@@ -488,6 +1085,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/shuffle.webp"
     },
     {
@@ -507,6 +1112,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -516,6 +1129,14 @@
       "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.\n~~该玩家交出阵营卡，然后接过湖中仙女。持有过她的人不能被查验。~~",
       "needs": [
         "lady"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lady.webp"
     },
@@ -536,6 +1157,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/arrow.webp"
     },
     {
@@ -545,6 +1174,14 @@
       "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
       "needs": [
         "targeting"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/target.webp"
     },
@@ -556,6 +1193,14 @@
       "needs": [
         "lancelot-v1"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
@@ -566,13 +1211,21 @@
       "needs": [
         "lancelot-v2"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
-      "id": "q3.team",
+      "id": "q3.team.2",
       "step": "q3",
-      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
-      "sub": "2 with 5 players, 4 with 6, 3 with 7, 4 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.\n~~5人局2人，6人局4人，7人局3人，8至10人局4人。队长分发组队标记，可以选自己。~~",
+      "name": "The Leader picks a team of 2 :leader:\n~~队长挑选2人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
       "needs": [
         "merlin",
         "percival",
@@ -584,6 +1237,56 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q3.team.4",
+      "step": "q3",
+      "name": "The Leader picks a team of 4 :leader:\n~~队长挑选4人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p6",
+        "p8",
+        "p9",
+        "p10"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q3.team.3",
+      "step": "q3",
+      "name": "The Leader picks a team of 3 :leader:\n~~队长挑选3人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p7"
       ],
       "image": "images/rows/leader.webp"
     },
@@ -604,6 +1307,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/talk.webp"
     },
     {
@@ -622,6 +1333,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/vote.webp"
     },
@@ -642,6 +1361,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -661,6 +1388,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/cards.webp"
     },
     {
@@ -670,6 +1405,14 @@
       "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
       "needs": [
         "lancelot-v2"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lance.webp"
     },
@@ -690,6 +1433,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/shuffle.webp"
     },
     {
@@ -708,6 +1459,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/fork.webp"
     },
@@ -728,6 +1487,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -737,6 +1504,14 @@
       "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.\n~~该玩家交出阵营卡，然后接过湖中仙女。持有过她的人不能被查验。~~",
       "needs": [
         "lady"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lady.webp"
     },
@@ -757,6 +1532,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/arrow.webp"
     },
     {
@@ -766,6 +1549,14 @@
       "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
       "needs": [
         "targeting"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/target.webp"
     },
@@ -777,6 +1568,14 @@
       "needs": [
         "lancelot-v1"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
@@ -787,13 +1586,21 @@
       "needs": [
         "lancelot-v2"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
-      "id": "q4.team",
+      "id": "q4.team.3",
       "step": "q4",
-      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
-      "sub": "3 with 5 or 6 players, 4 with 7, 5 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.\n~~5或6人局3人，7人局4人，8至10人局5人。队长分发组队标记，可以选自己。~~",
+      "name": "The Leader picks a team of 3 :leader:\n~~队长挑选3人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
       "needs": [
         "merlin",
         "percival",
@@ -805,6 +1612,56 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q4.team.4",
+      "step": "q4",
+      "name": "The Leader picks a team of 4 :leader:\n~~队长挑选4人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p7"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q4.team.5",
+      "step": "q4",
+      "name": "The Leader picks a team of 5 :leader:\n~~队长挑选5人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/leader.webp"
     },
@@ -825,6 +1682,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/talk.webp"
     },
     {
@@ -843,6 +1708,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/vote.webp"
     },
@@ -863,6 +1736,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -882,6 +1763,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/cards.webp"
     },
     {
@@ -891,6 +1780,14 @@
       "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
       "needs": [
         "lancelot-v2"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lance.webp"
     },
@@ -911,13 +1808,21 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/shuffle.webp"
     },
     {
-      "id": "q4.score",
+      "id": "q4.score.1",
       "step": "q4",
       "name": "Did the Quest succeed?\n~~任务成功了吗？~~",
-      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Fail:** red score marker. With 7 or more players this Quest needs 2 Fail cards to fail; with 5 or 6, one is enough.\n~~**失败：**放红色计分标记。7人及以上时，本任务需2张失败才算失败；5或6人局1张即可。~~",
+      "sub": "**All Success:** blue score marker on the Quest.\n~~**全部成功：**在该任务放蓝色计分标记。~~\n**Any Fail card:** red score marker.\n~~**出现任何失败：**放红色计分标记。~~",
       "needs": [
         "merlin",
         "percival",
@@ -929,6 +1834,35 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6"
+      ],
+      "image": "images/rows/fork.webp"
+    },
+    {
+      "id": "q4.score.2",
+      "step": "q4",
+      "name": "Did the Quest succeed? It takes 2 Fails\n~~任务成功了吗？需2张失败才算失败~~",
+      "sub": "**No Fail or 1 Fail:** it succeeds; blue score marker on the Quest.\n~~**没有失败或只有1张失败：**任务成功；在该任务放蓝色计分标记。~~\n**2 or more Fail cards:** red score marker.\n~~**2张或更多失败：**放红色计分标记。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/fork.webp"
     },
@@ -949,6 +1883,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -958,6 +1900,14 @@
       "sub": "That player hands over their loyalty card, then takes the Lady. Nobody who has held her can be examined.\n~~该玩家交出阵营卡，然后接过湖中仙女。持有过她的人不能被查验。~~",
       "needs": [
         "lady"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lady.webp"
     },
@@ -978,6 +1928,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/arrow.webp"
     },
     {
@@ -987,6 +1945,14 @@
       "sub": "Tap that Quest in the bar above; the team size must fit it. Quest 5 waits for 2 successes.\n~~点上方进度条里的该任务；队伍人数必须相符。第5次任务需等2次成功后才能进行。~~",
       "needs": [
         "targeting"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/target.webp"
     },
@@ -998,6 +1964,14 @@
       "needs": [
         "lancelot-v1"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
@@ -1008,13 +1982,21 @@
       "needs": [
         "lancelot-v2"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/lance.webp"
     },
     {
-      "id": "q5.team",
+      "id": "q5.team.3",
       "step": "q5",
-      "name": "The Leader picks the team :leader:\n~~队长挑选队伍 :leader:~~",
-      "sub": "3 with 5 players, 4 with 6 or 7, 5 with 8 to 10. The Leader hands out the Team tokens and may pick themselves.\n~~5人局3人，6或7人局4人，8至10人局5人。队长分发组队标记，可以选自己。~~",
+      "name": "The Leader picks a team of 3 :leader:\n~~队长挑选3人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
       "needs": [
         "merlin",
         "percival",
@@ -1026,6 +2008,56 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q5.team.4",
+      "step": "q5",
+      "name": "The Leader picks a team of 4 :leader:\n~~队长挑选4人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p6",
+        "p7"
+      ],
+      "image": "images/rows/leader.webp"
+    },
+    {
+      "id": "q5.team.5",
+      "step": "q5",
+      "name": "The Leader picks a team of 5 :leader:\n~~队长挑选5人的队伍 :leader:~~",
+      "sub": "Hands out the Team tokens; may pick themselves.\n~~分发组队标记；可以选自己。~~",
+      "needs": [
+        "merlin",
+        "percival",
+        "servant",
+        "lancelot-good",
+        "assassin",
+        "morgana",
+        "mordred",
+        "oberon",
+        "minion",
+        "lancelot-evil"
+      ],
+      "counts": [
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/leader.webp"
     },
@@ -1046,6 +2078,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/talk.webp"
     },
     {
@@ -1064,6 +2104,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/vote.webp"
     },
@@ -1084,6 +2132,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -1103,6 +2159,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/cards.webp"
     },
     {
@@ -1112,6 +2176,14 @@
       "sub": "By the side each holds after any switch.\n~~以转换后各自所属的阵营为准。~~",
       "needs": [
         "lancelot-v2"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/lance.webp"
     },
@@ -1132,6 +2204,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/shuffle.webp"
     },
     {
@@ -1150,6 +2230,14 @@
         "oberon",
         "minion",
         "lancelot-evil"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/fork.webp"
     },
@@ -1170,6 +2258,14 @@
         "minion",
         "lancelot-evil"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -1179,6 +2275,14 @@
       "sub": "No character cards are shown.\n~~不展示角色牌。~~",
       "needs": [
         "merlin"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/talk.webp"
     },
@@ -1190,6 +2294,14 @@
       "needs": [
         "merlin"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/dagger.webp"
     },
     {
@@ -1200,6 +2312,14 @@
       "needs": [
         "merlin"
       ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
+      ],
       "image": "images/rows/fork.webp"
     },
     {
@@ -1209,6 +2329,14 @@
       "sub": "Next game keeps the same characters.\n~~下一局保留相同的角色。~~",
       "needs": [
         "merlin"
+      ],
+      "counts": [
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10"
       ],
       "image": "images/rows/open.webp"
     }

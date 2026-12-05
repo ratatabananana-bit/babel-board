@@ -151,7 +151,8 @@
         "accent": { "enum": ["amber", "mint", "violet"], "default": "amber" },
         "hint": { "type": "string" },
         "band": { "type": "string" },
-        "phrase": { "type": "string", "description": "How the zone reads in a sentence, e.g. \"this race\"." }
+        "phrase": { "type": "string", "description": "How the zone reads in a sentence, e.g. \"this race\"." },
+        "exclusive": { "type": "string", "description": "3.6.0: a path into the items. Putting an item in this zone takes out the zone's other items with the same value there (one player count, one rule of a kind)." }
       }
     },
     "tab": {

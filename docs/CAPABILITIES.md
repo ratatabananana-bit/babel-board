@@ -6,7 +6,7 @@ features. The authoritative format is `modules/MODULE_SPEC.md`; the code map is
 `docs/ARCHITECTURE.md`. **Keep this file current: any change to blocks, sheet settings,
 saved state, zones, filters, limits or tools must be reflected here in the same commit.**
 
-Last synced with: app 3.5.0, module format 1, 2026-11-28.
+Last synced with: app 3.6.0, module format 1, 2026-12-05.
 
 ## 1. Data model
 
@@ -36,7 +36,7 @@ Cannot: counters on an item (HP, uses, charges), per-item notes, remembering whi
 
 ## 3. Zones and tracking (`ZoneState`)
 
-- Any number of zones, each with id, label, phrase, icon (fixed set of 10), accent (`amber`, `mint`, `violet`; may repeat), hint, band.
+- Any number of zones, each with id, label, phrase, icon (fixed set of 10), accent (`amber`, `mint`, `violet`; may repeat), hint, band, and (3.6.0) an `exclusive` path: an item put in the zone takes out the zone's other items with the same value there (one player count, one rule of a kind).
 - An item is in **at most one zone**. State is `{itemId: zoneId}`, insertion-ordered, saved per module in SharedPreferences; survives module updates, deleted on uninstall.
 - Operations: put (optionally before another item), remove, clear a zone (with Undo), clear all, move everything in several zones to one zone (`moveAll`, the `moveZone` checklist action), clear several zones (`clearZones`).
 - A filter rule `inZone` links collections through tracking: "items whose `monster` field names an item currently in the In play zone", so a lane of monster types drives a list of their cards.
@@ -117,7 +117,7 @@ and several flows (Scenario and Round). Gloomhaven-sized sets (1300 items) are t
 Since 3.3.0 a game's expansions fit as modules of their own (§6): new cards join the base
 gallery, a new phase slots into the base round, and each expansion can be switched off;
 two-sided tiles or cards get a flip picture. *Vale of Eternity: Curse* is the worked example.
-A social-deduction **night script** that changes with the roles in play fits too: one zone for
+A **player count** the flows follow fits since 3.6.0: count items in an `exclusive` zone, rows with a `counts` list and a second `inZone` rule. A social-deduction **night script** that changes with the roles in play fits too: one zone for
 "in this game", and a step whose `cardChecklist` lists script lines with
 `{"path": "needs", "inZone": "game"}`, each line naming the roles that make it appear. There
 is no NOT, so each line must read true whenever any of its roles is in. *Avalon* is the
@@ -129,6 +129,7 @@ branching scripts. Those still need new block types or a bigger state model.
 
 ## 9. Change log of capabilities
 
+- 3.6.0: zone `exclusive` path: putting an item in such a zone takes out its other items with the same value at that path. With player-count items in the zone and rows carrying a `counts` list filtered by `inZone`, a flow shows only the chosen count's numbers (*Avalon* 1.1.0: team sizes, the Quest 4 two-Fail rule, the deck to deal).
 - 3.5.0: `~~…~~` small runs in any marked-up text (sheet sections, effects, checklist rows, how lines, reminders, text blocks): 0.86 of the line's size, regular weight, muted colour; symbols, bold and italics work inside. A flow step's `emptyText` now takes the same markers. Made for a translation under each line: the *Avalon 阿瓦隆* module shows Chinese under every English line.
 - 3.4.0: gallery `filter` (a fixed filter, `inZone` included, applied before search, docks and groups) and `emptyText`, so a tab can be "the cards of the Fighters I tracked" as a picture grid (Tag Team's My cards / Their cards). List rows draw `:symbol:` and `*italics*` in plain sections too. A standalone `cardList` still ignores `columns`/`emptyText`. Also 3.4.0: `**bold**` runs in any text; a full-screen picture viewer (swipe between items, pinch/double-tap zoom, flip) replaces the zoom dialog, opened from the sheet's picture or straight from a gallery with `opens: picture`; wider gaps between paragraphs in `text` blocks and sheet sections.
 - 3.3.6: the store writes `.nomedia` in its folder and every module folder (existing installs too, on next launch); `tool/pack.dart` adds one to each zip and lists at least `minAppVersion` 3.3.6 in the index, because older apps refuse a zip holding that file.

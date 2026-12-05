@@ -1,12 +1,109 @@
 {
   "items": [
     {
+      "id": "p5",
+      "name": "5 players",
+      "team": "players",
+      "side": "Players",
+      "subtitle": "3 good, 2 evil",
+      "group": "players",
+      "image": "images/cards/p5.webp",
+      "table": [
+        "**3 good and 2 evil** characters, one card per player.",
+        "**Teams:** 2 · 3 · 2 · 3 · 3 for Quests 1 to 5.",
+        "**Every Quest** fails on 1 Fail card.",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers."
+      ],
+      "verified": true
+    },
+    {
+      "id": "p6",
+      "name": "6 players",
+      "team": "players",
+      "side": "Players",
+      "subtitle": "4 good, 2 evil",
+      "group": "players",
+      "image": "images/cards/p6.webp",
+      "table": [
+        "**4 good and 2 evil** characters, one card per player.",
+        "**Teams:** 2 · 3 · 4 · 3 · 4 for Quests 1 to 5.",
+        "**Every Quest** fails on 1 Fail card.",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers."
+      ],
+      "verified": true
+    },
+    {
+      "id": "p7",
+      "name": "7 players",
+      "team": "players",
+      "side": "Players",
+      "subtitle": "4 good, 3 evil",
+      "group": "players",
+      "image": "images/cards/p7.webp",
+      "table": [
+        "**4 good and 3 evil** characters, one card per player.",
+        "**Teams:** 2 · 3 · 3 · 4 · 4 for Quests 1 to 5.",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers."
+      ],
+      "verified": true
+    },
+    {
+      "id": "p8",
+      "name": "8 players",
+      "team": "players",
+      "side": "Players",
+      "subtitle": "5 good, 3 evil",
+      "group": "players",
+      "image": "images/cards/p8.webp",
+      "table": [
+        "**5 good and 3 evil** characters, one card per player.",
+        "**Teams:** 3 · 4 · 4 · 5 · 5 for Quests 1 to 5.",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers."
+      ],
+      "verified": true
+    },
+    {
+      "id": "p9",
+      "name": "9 players",
+      "team": "players",
+      "side": "Players",
+      "subtitle": "6 good, 3 evil",
+      "group": "players",
+      "image": "images/cards/p9.webp",
+      "table": [
+        "**6 good and 3 evil** characters, one card per player.",
+        "**Teams:** 3 · 4 · 4 · 5 · 5 for Quests 1 to 5.",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers."
+      ],
+      "verified": true
+    },
+    {
+      "id": "p10",
+      "name": "10 players",
+      "team": "players",
+      "side": "Players",
+      "subtitle": "6 good, 4 evil",
+      "group": "players",
+      "image": "images/cards/p10.webp",
+      "table": [
+        "**6 good and 4 evil** characters, one card per player.",
+        "**Teams:** 3 · 4 · 4 · 5 · 5 for Quests 1 to 5.",
+        "**Quest 4** fails only on 2 Fail cards; every other Quest on 1.",
+        "Pick one player count: picking another replaces it. Setup and Quests then show only its numbers."
+      ],
+      "verified": true
+    },
+    {
       "id": "merlin",
       "name": "Merlin",
       "team": "good",
       "side": "Good",
       "subtitle": "Core character",
-      "image": "images/roles/merlin.webp",
+      "image": "images/cards/merlin.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "1 card",
       "power": [
@@ -37,7 +134,8 @@
       "team": "good",
       "side": "Good",
       "subtitle": "Optional character",
-      "image": "images/roles/percival.webp",
+      "image": "images/cards/percival.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "1 card",
       "power": [
@@ -63,7 +161,8 @@
       "team": "good",
       "side": "Good",
       "subtitle": "Core character",
-      "image": "images/roles/servant.webp",
+      "image": "images/cards/servant.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "5 cards",
       "power": [
@@ -87,7 +186,8 @@
       "team": "good",
       "side": "Good",
       "subtitle": "Optional character",
-      "image": "images/roles/lancelot-good.webp",
+      "image": "images/cards/lancelot-good.webp",
+      "back": "images/cards/back.webp",
       "players": "7 or more players",
       "box": "1 card (Big Box and some editions)",
       "power": [
@@ -113,7 +213,8 @@
       "team": "evil",
       "side": "Evil",
       "subtitle": "Core character",
-      "image": "images/roles/assassin.webp",
+      "image": "images/cards/assassin.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "1 card",
       "power": [
@@ -142,7 +243,8 @@
       "team": "evil",
       "side": "Evil",
       "subtitle": "Optional character",
-      "image": "images/roles/morgana.webp",
+      "image": "images/cards/morgana.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "1 card",
       "power": [
@@ -167,7 +269,8 @@
       "team": "evil",
       "side": "Evil",
       "subtitle": "Optional character",
-      "image": "images/roles/mordred.webp",
+      "image": "images/cards/mordred.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "1 card",
       "power": [
@@ -193,7 +296,8 @@
       "team": "evil",
       "side": "Evil",
       "subtitle": "Optional character",
-      "image": "images/roles/oberon.webp",
+      "image": "images/cards/oberon.webp",
+      "back": "images/cards/back.webp",
       "players": "Best with 7 or more",
       "box": "1 card",
       "power": [
@@ -218,7 +322,8 @@
       "team": "evil",
       "side": "Evil",
       "subtitle": "Core character",
-      "image": "images/roles/minion.webp",
+      "image": "images/cards/minion.webp",
+      "back": "images/cards/back.webp",
       "players": "Any player count",
       "box": "3 cards",
       "power": [
@@ -243,7 +348,8 @@
       "team": "evil",
       "side": "Evil",
       "subtitle": "Optional character",
-      "image": "images/roles/lancelot-evil.webp",
+      "image": "images/cards/lancelot-evil.webp",
+      "back": "images/cards/back.webp",
       "players": "7 or more players",
       "box": "1 card (Big Box and some editions)",
       "power": [
@@ -269,7 +375,7 @@
       "team": "rule",
       "side": "Optional rules",
       "subtitle": "Optional rule",
-      "image": "images/roles/lady.webp",
+      "image": "images/cards/lady.webp",
       "players": "Best with 7 or more",
       "box": "1 token, 2 loyalty cards",
       "power": [
@@ -297,7 +403,8 @@
       "team": "rule",
       "side": "Optional rules",
       "subtitle": "Lancelot rule",
-      "image": "images/roles/lancelot-known.webp",
+      "image": "images/cards/lancelot-known.webp",
+      "group": "lancelot-rule",
       "players": "7 or more players",
       "box": "Both Lancelot cards",
       "power": [
@@ -319,7 +426,8 @@
       "team": "rule",
       "side": "Optional rules",
       "subtitle": "Lancelot rule",
-      "image": "images/roles/lancelot-v1.webp",
+      "image": "images/cards/lancelot-v1.webp",
+      "group": "lancelot-rule",
       "players": "7 or more players",
       "box": "6 allegiance cards",
       "power": [
@@ -345,7 +453,8 @@
       "team": "rule",
       "side": "Optional rules",
       "subtitle": "Lancelot rule",
-      "image": "images/roles/lancelot-v2.webp",
+      "image": "images/cards/lancelot-v2.webp",
+      "group": "lancelot-rule",
       "players": "7 or more players",
       "box": "7 allegiance cards",
       "power": [
@@ -371,7 +480,7 @@
       "team": "rule",
       "side": "Optional rules",
       "subtitle": "Optional rule",
-      "image": "images/roles/targeting.webp",
+      "image": "images/cards/targeting.webp",
       "players": "Any player count",
       "box": "No extra pieces",
       "power": [

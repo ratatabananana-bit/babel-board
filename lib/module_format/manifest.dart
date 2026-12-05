@@ -173,11 +173,17 @@ class ZoneSpec {
     this.hint,
     this.band,
     this.phrase,
+    this.exclusive,
   });
 
   final String id;
   final String label;
   final String icon;
+
+  /// 3.6.0: a path into the items. Putting an item in this zone takes out the zone's other
+  /// items whose value at this path equals its own, so one choice per group: one player
+  /// count, one Lancelot rule. Items with no value there are never pushed out.
+  final String? exclusive;
 
   /// `amber`, `mint` or `violet`.
   final String accent;
@@ -202,6 +208,7 @@ class ZoneSpec {
       hint: f.optText('hint'),
       band: f.optText('band'),
       phrase: f.optText('phrase'),
+      exclusive: f.optText('exclusive'),
     );
   }
 }

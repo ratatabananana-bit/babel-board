@@ -1,6 +1,6 @@
-# Updates: Tag Team and Avalon modules, app 3.5.0
+# Updates: Tag Team and Avalon modules, app 3.6.0
 
-What changed between 2026-10-26 and 2026-11-28, newest last. App releases are at
+What changed between 2026-10-26 and 2026-12-05, newest last. App releases are at
 https://github.com/ratatabananana-bit/babel-board/releases and modules at
 https://github.com/ratatabananana-bit/babel-board-modules. The previous round (expansions,
 Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
@@ -9,16 +9,16 @@ Vale of Eternity: Curse, app 3.3.0 to 3.3.2) is in the git history of this file.
 
 | Thing | Version | Where |
 |---|---|---|
-| Babel Board app | 3.5.0: tag `v3.5.0` pushed, arm64 APK as `BabelBoard.apk` in the repository root; the GitHub release page still to be made from the owner's account (3.4.0 is still Latest there) | `babel-board` master |
+| Babel Board app | 3.6.0: tag `v3.6.0` pushed, arm64 APK as `BabelBoard.apk` in the repository root; GitHub release pages for 3.5.0 and 3.6.0 still to be made from the owner's account (3.4.0 is still Latest there) | `babel-board` master |
 | Clank! Catacombs | 1.2.0, pictures from the local TTS mod (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity | 2.1.2 (repository lists app 3.3.6) | modules repository |
 | Vale of Eternity: Curse | 1.0.5 (repository lists app 3.3.6) | modules repository |
 | Magical Athlete | 1.0.1 (repository lists app 3.3.6) | modules repository |
 | Tag Team | 1.0.0 (needs app 3.4.0) | modules repository |
 | Tag Team: Arthur's Legacy | 1.0.0 (expansion, needs app 3.4.0) | modules repository |
-| Avalon | 1.0.0 (needs app 3.4.0); night script, Setup and Quests follow the characters and rules picked | modules repository |
-| Avalon 阿瓦隆 | 1.0.0 (needs app 3.5.0); the same with Chinese under every English line | modules repository |
-| Tests | 385 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
+| Avalon | 1.1.0 (needs app 3.6.0): TTS card art, a player-count pick that Setup and Quests follow | modules repository |
+| Avalon 阿瓦隆 | 1.1.0 (needs app 3.6.0), the same with Chinese under every English line | modules repository |
+| Tests | 386 passing; analyzer: one old unused import in `symbol_text_test.dart` | `flutter test` |
 
 ## App 3.3.3
 
@@ -195,6 +195,24 @@ side with the module's own; the owner picked per picture.
   mod's URLs to cache files; `build_tokens.js`, `build_symbols.js`, `build_tiles.js` and
   `build_icon.js` cut candidates into `theirs/`; `compare.js` draws the ours-vs-TTS sheets;
   `picks.json` and `apply.js` copy the picks into the module; `build_cards.js` writes the cards.
+
+## App 3.6.0 and Avalon 1.1.0
+
+- **Exclusive zones.** A zone may name an `exclusive` path: putting an item in it takes out the
+  zone's other items with the same value there. Avalon's six player-count cards and three
+  Lancelot rules carry a `group`, so picking 8 players drops 7 and one Lancelot rule replaces
+  another.
+- **Player count.** Avalon's Characters tab starts with six cards, 5 to 10 players, each
+  showing its good and evil split. Setup and every Quest list show only that count's numbers
+  (tableau, deck, team size, and the two-Fail rule on Quest 4 from 7 players): rows carry a
+  `counts` list and the steps filter on it with a second `inZone` rule. Nothing shows until a
+  count and characters are picked.
+- **TTS pictures.** Character cards and their back come from the TTS mod (Workshop
+  2161064765), cropped by `Workshop Item/avalon-src/tts.js`. The mod has no Lancelot, so his
+  cards, the three Lancelot rules, Targeting and the player counts are composed from its
+  loyalty cards, card backs and medallions. The owner took the TTS picture for every symbol,
+  row icon and the module icon (`tts-local/picks.json`). Build order: `images.js`, `tts.js`,
+  `build.js`; running `images.js` alone puts our drawn symbols back until `tts.js` runs.
 
 ## Known limits (unchanged)
 

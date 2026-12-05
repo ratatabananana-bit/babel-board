@@ -2,8 +2,8 @@
   "format": 1,
   "id": "avalon",
   "name": "Avalon",
-  "version": "1.0.0",
-  "minAppVersion": "3.4.0",
+  "version": "1.1.0",
+  "minAppVersion": "3.6.0",
   "icon": "images/icon.webp",
   "players": "5-10",
   "source": "The Resistance: Avalon rulebook and the Avalon Big Box rulebook (Indie Boards & Cards), read through rulespal.com and rules.dized.com (2026-11-27). Night script and rules in our own words. Pictures drawn for this module. Personal use only.",
@@ -12,7 +12,9 @@
       "items": "data/characters.json",
       "titleField": "name",
       "subtitleField": "subtitle",
-      "imageShape": "square",
+      "imageShape": "card",
+      "cardAspect": 0.7,
+      "backImageField": "back",
       "sheet": {
         "chips": [
           {
@@ -27,6 +29,10 @@
           }
         ],
         "sections": [
+          {
+            "label": "At this table",
+            "path": "table"
+          },
           {
             "label": "Power",
             "path": "power"
@@ -98,7 +104,8 @@
     "success": "images/symbols/success.webp",
     "fail": "images/symbols/fail.webp",
     "leader": "images/symbols/leader.webp",
-    "lady": "images/symbols/lady.webp"
+    "lady": "images/symbols/lady.webp",
+    "players": "images/symbols/leader.webp"
   },
   "zones": [
     {
@@ -107,7 +114,8 @@
       "phrase": "this game",
       "icon": "star",
       "accent": "violet",
-      "hint": "Characters and rules you play with",
+      "hint": "Player count, characters and rules you play with",
+      "exclusive": "group",
       "band": "In game"
     }
   ],
@@ -141,6 +149,10 @@
             "position": "bottom",
             "allLabel": "All",
             "options": [
+              {
+                "value": "players",
+                "label": "Players"
+              },
               {
                 "value": "good",
                 "label": "Good",
@@ -185,12 +197,12 @@
             "summary": "Lay out the board and pieces, choose the characters, and deal one to each player.",
             "listTitle": "Before the night",
             "how": [
-              "Good and evil by player count: 3 and 2 (5 players), 4 and 2 (6), 4 and 3 (7), 5 and 3 (8), 6 and 3 (9), 6 and 4 (10).",
+              "Pick the player count in Characters (one of the cards at the top): the numbers in this list follow it.",
               "Add one special character at a time. Morgana needs Percival; Percival with 5 players wants Mordred or Morgana too; Lancelot and the Lady of the Lake suit 7 or more players.",
               "The players agree on the characters in the open, so everybody knows which ones are in the game.",
               "Optional rules (Lady of the Lake, a Lancelot rule, Targeting) go In this game too; their rows then show here and in Quests."
             ],
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
             "cardChecklist": {
               "collection": "rows",
               "filter": {
@@ -201,6 +213,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -263,14 +279,14 @@
             "id": "q1",
             "title": "Quest 1",
             "short": "Q1",
-            "summary": "Team of 2 (5 to 7 players) or 3 (8 to 10).",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.",
             "listTitle": "Quest 1",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game."
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -283,6 +299,10 @@
                   {
                     "path": "needs",
                     "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
+                    "inZone": "game"
                   }
                 ]
               },
@@ -294,14 +314,14 @@
             "id": "q2",
             "title": "Quest 2",
             "short": "Q2",
-            "summary": "Team of 3 (5 to 7 players) or 4 (8 to 10).",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.",
             "listTitle": "Quest 2",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game."
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -314,6 +334,10 @@
                   {
                     "path": "needs",
                     "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
+                    "inZone": "game"
                   }
                 ]
               },
@@ -325,14 +349,14 @@
             "id": "q3",
             "title": "Quest 3",
             "short": "Q3",
-            "summary": "Team of 2 (5 players), 4 (6), 3 (7) or 4 (8 to 10).",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.",
             "listTitle": "Quest 3",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game."
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -345,6 +369,10 @@
                   {
                     "path": "needs",
                     "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
+                    "inZone": "game"
                   }
                 ]
               },
@@ -356,15 +384,14 @@
             "id": "q4",
             "title": "Quest 4",
             "short": "Q4",
-            "summary": "Team of 3 (5 or 6 players), 4 (7) or 5 (8 to 10). With 7 or more players it fails only on 2 Fail cards.",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.",
             "listTitle": "Quest 4",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
-              "**Quest 4 with 7 or more players:** it fails only if at least 2 Fail cards are revealed.",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game."
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -377,6 +404,10 @@
                   {
                     "path": "needs",
                     "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
+                    "inZone": "game"
                   }
                 ]
               },
@@ -388,14 +419,14 @@
             "id": "q5",
             "title": "Quest 5",
             "short": "Q5",
-            "summary": "Team of 3 (5 players), 4 (6 or 7) or 5 (8 to 10).",
+            "summary": "Pick a team, vote on it, and the team plays Quest cards.",
             "listTitle": "Quest 5",
-            "emptyText": "Choose this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
+            "emptyText": "Choose the player count and this game's characters first: in Characters, swipe left on each one (or open it and tap In this game). This list then fills in with what they need.",
             "how": [
               "The Leader proposes; the whole table decides. Good outnumbers Evil, so Good can turn down any team it doesn't trust.",
               "Rejected teams pass the lead one player to the left each time, so a Quest can see up to 5 Leaders. The 5th rejection on one Quest hands Evil the game.",
               "Only the team plays Quest cards. Hand each member one Success and one Fail; they play one and return the other face down.",
-              "Rows for optional rules (Lady of the Lake, Lancelot, Targeting) show only when that rule is In this game."
+              "The team size and the Fails needed follow the player count you picked; rows for optional rules show only when that rule is In this game."
             ],
             "cardChecklist": {
               "collection": "rows",
@@ -407,6 +438,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -438,6 +473,10 @@
                   },
                   {
                     "path": "needs",
+                    "inZone": "game"
+                  },
+                  {
+                    "path": "counts",
                     "inZone": "game"
                   }
                 ]
@@ -479,7 +518,7 @@
             "type": "entry",
             "label": "Player counts",
             "summary": "Sides and team sizes, 5 to 10 players",
-            "image": "images/roles/servant.webp",
+            "image": "images/cards/p7.webp",
             "block": {
               "type": "text",
               "title": "Player counts",
@@ -501,7 +540,7 @@
             "type": "entry",
             "label": "Choosing characters",
             "summary": "Which special characters to add",
-            "image": "images/roles/merlin.webp",
+            "image": "images/cards/merlin.webp",
             "block": {
               "type": "text",
               "title": "Choosing characters",
@@ -594,7 +633,7 @@
             "type": "entry",
             "label": "End of the game",
             "summary": "Three Quests, the Assassin",
-            "image": "images/roles/assassin.webp",
+            "image": "images/cards/assassin.webp",
             "block": {
               "type": "text",
               "title": "End of the game",
@@ -611,7 +650,7 @@
             "type": "entry",
             "label": "Lady of the Lake",
             "summary": "Checking a player's loyalty, 7+ players",
-            "image": "images/roles/lady.webp",
+            "image": "images/cards/lady.webp",
             "block": {
               "type": "text",
               "title": "Lady of the Lake",
@@ -633,7 +672,7 @@
             "type": "entry",
             "label": "Lancelot",
             "summary": "The three ways to play the Lancelots",
-            "image": "images/roles/lancelot-good.webp",
+            "image": "images/cards/lancelot-good.webp",
             "block": {
               "type": "text",
               "title": "Lancelot",
@@ -652,7 +691,7 @@
             "type": "entry",
             "label": "Targeting",
             "summary": "The Leader picks the Quest",
-            "image": "images/roles/targeting.webp",
+            "image": "images/cards/targeting.webp",
             "block": {
               "type": "text",
               "title": "Targeting",
@@ -668,7 +707,7 @@
             "type": "entry",
             "label": "Questions",
             "summary": "Can the Leader be evil? and more",
-            "image": "images/roles/minion.webp",
+            "image": "images/cards/minion.webp",
             "block": {
               "type": "text",
               "title": "Questions",
@@ -688,7 +727,7 @@
             "type": "entry",
             "label": "Tips",
             "summary": "For both sides",
-            "image": "images/roles/percival.webp",
+            "image": "images/cards/percival.webp",
             "block": {
               "type": "text",
               "title": "Tips",

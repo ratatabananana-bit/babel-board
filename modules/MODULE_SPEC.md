@@ -59,7 +59,7 @@ An image value is either an `https://…` link or a relative path inside the mod
 | `format` | Always `1`. |
 | `id` | Lowercase letters, digits, `-`, `_`, `.`. Saved progress is kept per id: never change it. |
 | `name`, `version` | Shown in the Library. Raise `version` (`1.0.1`, `1.1.0`…) for every update. |
-| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs, `"3.5.0"` for `~~small~~` runs. |
+| `minAppVersion` | `"3.0.0"`, or `"3.2.0"` when the module uses `hub`, gallery `groups` / `tileSubtitle` / `searchKeyboard`, `inZone`, `moveZone` / `clearZones` or several flows, `"3.3.0"` for an expansion (`expands`, see Expansions) or a `backImageField`, or `"3.3.3"` for an `italic` section or `*italic*` runs or `:name#3:` numbered symbols in text, `"3.3.4"` for symbols inside chip `text`, `"3.4.0"` for a gallery `filter` / `emptyText` / `opens` or `**bold**` runs, `"3.5.0"` for `~~small~~` runs, `"3.6.0"` for a zone `exclusive` path. |
 | `icon` | Round game icon (square picture works best). |
 | `players`, `source` | Free text. |
 | `collections` | Lists of items, see below. |
@@ -179,6 +179,12 @@ viewer: pinch to zoom, flip button for a back picture), name, subtitle, then:
 An item is in at most one zone. `accent` is `amber`, `mint` or `violet` (the only colors for
 tracking). `hint` shows in the lane header, `band` on tracked pictures (default: label),
 `phrase` is how the zone reads in a sentence ("Add to this race"; default: label).
+
+`exclusive` (3.6.0) is a path into the items: putting an item in the zone takes out the zone's
+other items with the same value there, so the zone holds one per group. Give the player-count
+cards `"group": "players"` and the zone `"exclusive": "group"`, and picking 8 players drops 7.
+Items with no value at the path are never pushed out. *Avalon* uses it for the player count
+and for its three Lancelot rules.
 
 Icons (tabs and zones): `cards`, `hand`, `flag`, `run`, `race`, `table`, `grid`, `book`,
 `list`, `star`.
